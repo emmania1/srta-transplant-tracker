@@ -1,7 +1,7 @@
 {
   "source": "Google News RSS search (news.google.com/rss/search)",
   "tag": "Live",
-  "fetched_at": "2026-11-25T01:42:57+00:00",
+  "fetched_at": "2026-11-30T04:00:04+00:00",
   "lookback_days": 90,
   "groups": [
     {
@@ -41,6 +41,50 @@
   "errors": [],
   "items": [
     {
+      "headline": "Organ procurement company sues hospital to force donation against a family's wishes",
+      "source": "Live Action",
+      "date": "2026-11-27T19:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFlTTUYzWnMzQTJmeElzX0FJRFVtZW1jcnZQSTEwaTZJLXdsYW5vTzI4eUtqelZDXzFhdWhTTXdNY3VPYXhpaTNlaWlBWGk4c0dTVjI5S0VJQjRySmxJNTltRlMwNGVnZDJrUl9EVGEyTEM2MDNkY01aeHNmaV9IekstS0ItQlZwVU1FTWY2bk4?oc=5",
+      "tags": [
+        "volumes"
+      ],
+      "first_seen": "2026-11-30T04:00:04+00:00",
+      "publisher_url": "https://www.liveaction.org/news/organ-procurement-company-sues-hospital-donation-wishes"
+    },
+    {
+      "headline": "'Extremely disturbing' organ donation rules allow harvesting from living people",
+      "source": "Live Action",
+      "date": "2026-11-27T15:00:01+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnZjMS15OGZuR3RHbHdmY0hFcmZFdGlpY0hhTWc1YXhyOGhoNzM4Q2YzeEZ0S3JadXBJbDkyZlRtVG5tcDBrbUNPbjhmUlpLY2dUNVY4dVRVeWNvejF2WTdpX3R4bXA0UG1STTZCb0lQYU85bXNwWmhvbHJtaU1CSHRtbWFVcm9ZTUZBZDZwRmk?oc=5",
+      "tags": [
+        "opo_regulation"
+      ],
+      "first_seen": "2026-11-30T04:00:04+00:00",
+      "publisher_url": "https://www.liveaction.org/news/extremely-disturbing-organ-donation-rules-living-people"
+    },
+    {
+      "headline": "TransMedics to equip organ transport fleet with Gogo satellite connectivity",
+      "source": "AirMed&Rescue",
+      "date": "2026-11-27T10:06:58+00:00",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ3JSQXlvRDZjUUNrR0Y0eXZHWTgyblZwUUZSMkhQcFRIQ1NqaG42RzBwWHJUYXhDMXhPVjJ2cy1VSXp2R1NqeHc2U2MtZV9LNEpwOVl1Vmo2UW90V3k0aWhROF9qbTFHN3FXUHEtXzJoSENLb2xQWDB5amRCdkE5NUtfS0Y5VzBtQ3NWUFZuMDZxSkdScm56SWotUF92SVdCQnAzRTEtUGk5RWMxUUVLeQ?oc=5",
+      "tags": [
+        "competitors"
+      ],
+      "first_seen": "2026-11-30T04:00:04+00:00",
+      "publisher_url": "https://www.airmedandrescue.com/latest/news/transmedics-equip-organ-transport-fleet-gogo-satellite-connectivity"
+    },
+    {
+      "headline": "Arkansas nonprofit organ donation group sues attorney general\u2019s office over its demand for records",
+      "source": "The Arkansas Democrat-Gazette",
+      "date": "2026-11-27T01:30:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSGlqM2k0cnlGOEdlbmhiZWREREotVUpxMXlhZHJEdkVmMzZkaUZ5bG9rUi1uNjdYeUJsZnp1RU1Db3lOaUFVOEZYSVgydlhSSEEwVkFVWTBFcEM5SjJmRTMyTUZEVEdqQmk1dnF1Z0FoX3BqM3RGTmZOSVNid1AzMVFFcGU5MjZqVUNCMDctX3dEVE5iNzlUVWxDWENPZlUtaUE?oc=5",
+      "tags": [
+        "volumes"
+      ],
+      "first_seen": "2026-11-30T04:00:04+00:00",
+      "publisher_url": "https://www.arkansasonline.com/news/2026/nov/26/arkansas-organ-donation-group-sues-attorney-general/"
+    },
+    {
       "headline": "Organ-Procurement Organization Sues to Force Family to Donate Woman\u2019s Organs",
       "source": "LifeNews.com",
       "date": "2026-11-24T21:41:00+00:00",
@@ -64,6 +108,28 @@
       "publisher_url": "https://www.instagram.com/p/DgI3xFgl3WX/"
     },
     {
+      "headline": "Do Organ-Procurement Organizations Own Donors\u2019 Bodies?",
+      "source": "National Review",
+      "date": "2026-11-24T17:46:45+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdXBIb1RZNkh3OWtUdGtnQ2dUbHNfWllWc2YxVFlCeGlCUGNMOVg3WXRhV1pYb3J3N2JkYW9PTXhraUY2UEVJVTBOdGJfR3h2NC1ZWXZUN1JnLWgwcHZVcVhuWXdIN1Zzc0JpckNzbzhWUkh3Q1ZmemJxX3gyNFh4NWNYSlFoMkxSS3l4QnlYa2oxQXhz?oc=5",
+      "tags": [
+        "volumes"
+      ],
+      "first_seen": "2026-11-30T04:00:04+00:00",
+      "publisher_url": "https://www.nationalreview.com/corner/do-organ-procurement-organizations-own-donors-bodies"
+    },
+    {
+      "headline": "North Texas hospital sued for refusing to allow organ transplants from brain-dead woman",
+      "source": "CBS News",
+      "date": "2026-11-24T02:18:52+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdkJDVjlVQmJiTTZod3dGYWN3MDdoTXVCUEl5c0hZVS1EeEQ0Mnd5b1JacGtuM3NZNG5hYjNISmlwZUZXb0tlMkUxaG92UEZmLW9JLVEzTFc5LUZ6d1M3WVM1bTRtc0RWbklhUHlKaUNoNWJwaGoyLUFVSkM0OUJKZHg5WVpETFdTYm9vc1B2VHpZMHo3TFVNQ3V0WE9DQmZLQ3RmWlFSX1BETmN2a2FCcnJHQ1VaRVA1eEdESEgwSEk?oc=5",
+      "tags": [
+        "volumes"
+      ],
+      "first_seen": "2026-11-30T04:00:04+00:00",
+      "publisher_url": "https://www.cbsnews.com/texas/news/north-texas-hospital-sued-for-refusing-to-allow-organ-transplants-from-brain-dead-woman/"
+    },
+    {
       "headline": "Janashakthi Life backs int\u2019l half marathon to promote organ donation awareness",
       "source": "Hiru News",
       "date": "2026-11-23T06:31:59+00:00",
@@ -73,6 +139,17 @@
       ],
       "first_seen": "2026-11-25T00:51:46+00:00",
       "publisher_url": "https://hirunews.lk/goldfmnews/502401/janashakthi-life-backs-intl-half-marathon-to-promote-organ-donation-awareness"
+    },
+    {
+      "headline": "New Organ Transplant Rule Allows Organ Procurement Surgeons to Cause Brain Death",
+      "source": "National Review",
+      "date": "2026-11-23T01:33:17+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLS1xdGNQbEFMNjlMd1ZKak1FQmZFZjFiVUZGSTI1WXdDeldiR2ZWYThYRVIyOUVqZ296aFdBdzc1OVRyRi1QbU9xdUlzaHJnVUdUU0c3d2g2NEJfRFowY0cyWlgxX3EwSGdtM0tuQzVsalhkSlRmanN3cndPTFV3VkFLRURZakJfdGl4aEhLQUhsbGlfUzdfU21hTTZKYUNNT1d0WU9UZ1g5TUpDSmRIcmo1bDJMNXpSdEE?oc=5",
+      "tags": [
+        "opo_regulation"
+      ],
+      "first_seen": "2026-11-30T04:00:04+00:00",
+      "publisher_url": "https://www.nationalreview.com/corner/new-organ-transplant-rule-allows-organ-procurement-surgeons-to-cause-brain-death"
     },
     {
       "headline": "TransMedics, Inc. Recalls OCS Heart Instrumentation Tool Set Recall",
@@ -674,6 +751,17 @@
       "publisher_url": "https://www.marketscreener.com/news/strata-critical-medical-inc-reiterates-earnings-guidance-for-the-year-2026-ce785ed9dc89fe24"
     },
     {
+      "headline": "CMS can now more clearly move to shut down organ procurement organizations deemed an immediate threat to patient safety",
+      "source": "Medical Daily",
+      "date": "2026-11-03T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdEpYQ1ZIVUNiT1RUWmlxREZvcEZjeDZUeFh0OWVnd2NyY3oxQUxYQi15TlBCczZlQ2pMWTd1cVFSeWMzMGtQNm1Bc0ZqbFh3UllITDk1anRiTlJWdW1hem4xeGtWM3ZuSnBUcEpOMmNjOEJRSkpvYkt1OFJJckg0bmthbDNhRWZma1dB?oc=5",
+      "tags": [
+        "volumes"
+      ],
+      "first_seen": "2026-11-30T04:00:04+00:00",
+      "publisher_url": "https://www.medicaldaily.com/cms-rule-unsafe-organ-procurement-organizations-480731"
+    },
+    {
       "headline": "Earnings To Watch: Strata Critical Medical Inc (SRTA) Q3 2026 -- GF Value Sees 30% Upside",
       "source": "Yahoo Finance",
       "date": "2026-11-02T12:39:26+00:00",
@@ -851,6 +939,17 @@
       ],
       "first_seen": "2026-11-09T02:28:04+00:00",
       "publisher_url": "https://pluang.com/en/news-feed/transmedics-pilih-gogo-galileo-hdx-untuk-armada-transportasi-organ"
+    },
+    {
+      "headline": "TransMedics selects Gogo connectivity for organ transport fleet",
+      "source": "Investing.com",
+      "date": "2026-10-27T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQak14aWVxZ2FFZld3YXotX2g1NVRUdXJRYXJRdFBlZjNVVWU0bW9yR2dhUFRXU0N1RHhHVXd1NWFPZjRyamluZElISnIwQ3VWZWVzZTVOOEtrTGtSZEllY0hEUWFmS09Fa1o0X0o3bWowT082NXloV2FsSkdjd0RHb0ZkX2ZhZ3ZybDMxQ0k0M0QyNXBSLUp1YWJfOXVXcG1ubDlIYlB6WGRqR3hoWDdMZGZiSXVXOU1lN0FUSw?oc=5",
+      "tags": [
+        "competitors"
+      ],
+      "first_seen": "2026-11-30T04:00:04+00:00",
+      "publisher_url": "https://www.investing.com/news/company-news/transmedics-selects-gogo-connectivity-for-organ-transport-fleet-93CH-4975050"
     },
     {
       "headline": "HHS's Kidney Care Plan Puts Hospitals in the Spotlight: A Policy Playbook for Transplant Centers and Donor Hospitals",
@@ -1038,6 +1137,17 @@
       ],
       "first_seen": "2026-10-26T01:02:39+00:00",
       "publisher_url": "https://en.sggp.org.vn/practical-policies-needed-to-support-organ-donors-and-streamline-coordination-post130403.html"
+    },
+    {
+      "headline": "See your patient population more clearly with the UNOS SDOH Report",
+      "source": "UNOS",
+      "date": "2026-10-19T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNDZacTl5WENDamZHbWhZbUJsRnhIOEM4SUV4R0NTTVBUZWpwckQydG8xMDBFZmM4eTAtckZEMGhFR2ZIeUZoS3gyUEx3azdMSnFCeGY1U3dzOEFWRUYxTXZoalZ5ZFl5cjRERC1qLTkwMzZzOWtBQ19YV09tNmVnZVd6SHlmNXhGTEp1QldqM2o1azg?oc=5",
+      "tags": [
+        "volumes"
+      ],
+      "first_seen": "2026-11-30T04:00:04+00:00",
+      "publisher_url": "https://unos.org/news/see-your-patient-population-more-clearly-with-the-unos-sdoh-report/"
     },
     {
       "headline": "Form 144 Strata Critical Medical For: 18 October By Investing.com",
@@ -1638,61 +1748,6 @@
       ],
       "first_seen": "2026-10-26T01:02:39+00:00",
       "publisher_url": "https://www.yahoo.com/news/us/articles/doj-probes-organ-procurement-groups-194619052.html"
-    },
-    {
-      "headline": "Rosen Law Firm Announces Investigation of Breaches of Fiduciary Duties by the Directors and Officers of TransMedics Group, Inc. - TMDX",
-      "source": "PR Newswire",
-      "date": "2026-08-31T07:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPYU1oR2dmZnBBZlhYYi1Welp2UkR5TWtvMDU3UEltTTZ3YjN0RkE1OTU2N0dkSklTNksyWUpOdzY5ZGtVZDZKRzNPVWRtM2w1WmVHdklKSkxmZWhpaHNpeU5PVi1zN2pPczZNUnNQMHZJYWNwSlVKMy1ZU0toS0hpMk1kZEEzTlNQRFdlWjJXa2R3a2hyMkVfTDVMUG1sU0RaNVh4VHFlT0JuNDZkcGJnLWhhaWJMTzRGQUEwR1VZOVd0VXRqME5uNC1NR3FpcUhNMjVERW5DOEE0d0RmT1RBVnVEYXVzejR3UXF0ckxSZ3BhUm5ST3pSWkFLam5BaVA4cXBLMUhEWjU1Z0g2R2Jsa0Q1c2o5Zw?oc=5",
-      "tags": [
-        "competitors"
-      ],
-      "first_seen": "2026-10-07T19:16:34+00:00",
-      "publisher_url": "https://www.prnewswire.com/news-releases/rosen-law-firm-announces-investigation-of-breaches-of-fiduciary-duties-by-the-directors-and-officers-of-transmedics-group-inc--tmdx-302865499.html"
-    },
-    {
-      "headline": "Rosen Law investigates TransMedics Group for po...",
-      "source": "Pluang",
-      "date": "2026-08-31T07:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ0UxLVNtMTRBYU5fMERzaElKZmNveWxPdW8xWkl6aVE5QzU3czZaYnBRTG9VbjJid1pDOXE2WmtCQUtPV0F2YllmQjh1Y3l3TlBMdHk4cllBNmJrLVJYdkROYlFoMDhpT2hWb1U2Mk9zRk9ad0hsTk84LUpzbXNuUzlJTng3bGtnNjRTakdsTkVkbmkycFFDRC1vRkZCWjI1SHp2VTlyTnY?oc=5",
-      "tags": [
-        "competitors"
-      ],
-      "first_seen": "2026-10-07T19:16:34+00:00",
-      "publisher_url": "https://pluang.com/en/news-feed/firma-hukum-rosen-investigasi-pelanggaran-tugas-fidusia-transmedics-group"
-    },
-    {
-      "headline": "TransMedics to present at two major healthcare investor conferences in September 2026",
-      "source": "Pluang",
-      "date": "2026-08-31T07:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb193NXhSRVYxMWZwMHZlRTRWdGNKUE50Zkg1RlE3cENHeVE5OWktWnA3dGVXWWg3Z1pnWFFCSnpiczRCNkpWMWJaRkNTUjdYRlpHY0tLcE9EcEF5VkluSmV2TkI2aVd6R1BCNUlzcFA3bmlOTHhTVUNWR2hpTlJmcHN6X2pNQUdDZTV3?oc=5",
-      "tags": [
-        "competitors"
-      ],
-      "first_seen": "2026-10-07T19:20:35+00:00",
-      "publisher_url": "https://pluang.com/en/news-feed/transmedics-ikut-konferensi-investor-september-2026"
-    },
-    {
-      "headline": "TransMedics to Present at Upcoming September Investor Conferences",
-      "source": "PR Newswire",
-      "date": "2026-08-31T07:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNGc2Rl9KTURsZmNiYmFzV2pDTXNtZGU1WjJwaDVrRzJUN1k2ZHZJS2RlSnE0X0ZlNVdVYmFUVG14U2tnb1l4WllleFZIdjVKT0k1eVhoVGpxRkZTbDhEaVRlSHlLLU5WY1NkXzBDdmo4cF94Sjg2VWhZMkFOZENzdkMzSEZ4alN3ZkV4ZzZJdkZYVU15SE5mZEhEYl9nRWR3Y2JvRXlOWW44eDh6M0tKRDVCblROcFVUZTk5YU1B?oc=5",
-      "tags": [
-        "competitors"
-      ],
-      "first_seen": "2026-10-19T00:55:57+00:00",
-      "publisher_url": "https://www.prnewswire.com/news-releases/transmedics-to-present-at-upcoming-september-investor-conferences-302865120.html"
-    },
-    {
-      "headline": "Game-changing transplant technology",
-      "source": "www.hospitalnews.com",
-      "date": "2026-08-30T07:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZMWtGaFdkYk53N2p5NWlSQ296VHFaM3dDc0RiZ29VVVlUb0xycExZYzRpV2tjUWJoS1JWQzB3aHpVWmhxU2Z2QWZlNEUzazR0Q2w2SVpjNVdkVjJkX3Q1WGJMSFJvWEVtVFBZQWtHVkpoTnc?oc=5",
-      "tags": [
-        "competitors"
-      ],
-      "first_seen": "2026-10-07T19:16:34+00:00",
-      "publisher_url": "https://www.hospitalnews.com/game-changing-transplant-technology/"
     }
   ]
 }

@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-11-25T01:45:14+00:00",
+  "generated_at": "2026-11-30T04:02:07+00:00",
   "price": {
-    "close": 4.96,
-    "date": "2026-11-23",
-    "week_ago_close": 5.42,
-    "week_ago_date": "2026-11-16",
-    "change_1w_pct": -8.5,
+    "close": 4.8,
+    "date": "2026-11-27",
+    "week_ago_close": 4.56,
+    "week_ago_date": "2026-11-20",
+    "change_1w_pct": 5.3,
     "stale": false
   },
   "prices": {
     "tickers": {
       "SRTA": {
-        "close": 4.96,
-        "date": "2026-11-23",
-        "week_ago_close": 5.42,
-        "week_ago_date": "2026-11-16",
-        "change_1w_pct": -8.5,
+        "close": 4.8,
+        "date": "2026-11-27",
+        "week_ago_close": 4.56,
+        "week_ago_date": "2026-11-20",
+        "change_1w_pct": 5.3,
         "stale": false
       },
       "TMDX": {
-        "close": 92.73,
-        "date": "2026-11-23",
-        "week_ago_close": 92.21,
-        "week_ago_date": "2026-11-16",
-        "change_1w_pct": 0.6,
+        "close": 96.18,
+        "date": "2026-11-27",
+        "week_ago_close": 85.25,
+        "week_ago_date": "2026-11-20",
+        "change_1w_pct": 12.8,
         "stale": false
       },
       "JOBY": {
-        "close": 3.85,
-        "date": "2026-11-23",
-        "week_ago_close": 4.72,
-        "week_ago_date": "2026-11-16",
-        "change_1w_pct": -18.4,
+        "close": 4.05,
+        "date": "2026-11-27",
+        "week_ago_close": 3.6,
+        "week_ago_date": "2026-11-20",
+        "change_1w_pct": 12.5,
         "stale": false
       }
     },
@@ -44,18 +44,14 @@
       "cap_source": "SRTA Q2 2026 10-Q (filed 2026-08-04): up to $35.0M additional consideration (cash or JOBY shares at Joby's election) + up to $10.0M indemnity holdbacks",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1779128/000162828026052256/srta-20260630.htm",
       "tag": "Manual",
-      "value": 9317000,
-      "value_week_ago": 11422400,
-      "change_1w_pct": -18.4,
-      "price_date": "2026-11-23"
+      "value": 9801000,
+      "value_week_ago": 8712000,
+      "change_1w_pct": 12.5,
+      "price_date": "2026-11-27"
     },
     "relative_3m": {
-      "base_date": "2026-08-24",
+      "base_date": "2026-08-28",
       "dates": [
-        "2026-08-24",
-        "2026-08-25",
-        "2026-08-26",
-        "2026-08-27",
         "2026-08-28",
         "2026-08-31",
         "2026-09-01",
@@ -116,13 +112,12 @@
         "2026-11-18",
         "2026-11-19",
         "2026-11-20",
-        "2026-11-23"
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27"
       ],
       "SRTA": [
-        100.0,
-        103.69,
-        102.51,
-        103.35,
         100.0,
         94.81,
         89.95,
@@ -183,81 +178,83 @@
         83.08,
         80.9,
         76.38,
-        83.08
+        83.08,
+        80.15,
+        80.74,
+        80.4
       ],
       "TMDX": [
         100.0,
-        100.0,
-        98.53,
-        98.02,
-        94.48,
-        90.67,
-        87.86,
-        90.05,
+        95.97,
+        93.0,
+        95.32,
+        98.36,
+        101.75,
+        99.82,
+        97.7,
+        96.17,
         92.93,
-        96.13,
-        94.31,
-        92.31,
-        90.85,
-        87.8,
-        91.73,
-        94.11,
+        97.09,
+        99.62,
+        99.02,
+        98.0,
+        97.73,
+        98.71,
+        99.59,
+        98.38,
+        94.88,
+        96.45,
         93.55,
-        92.59,
-        92.33,
-        93.26,
-        94.09,
-        92.95,
-        89.64,
-        91.12,
-        88.39,
-        89.82,
-        89.16,
-        84.02,
-        85.25,
-        88.66,
-        85.77,
-        86.61,
-        84.4,
-        83.19,
-        83.51,
-        84.55,
-        80.68,
-        81.75,
-        75.62,
-        76.5,
-        79.86,
-        77.35,
-        76.99,
-        75.58,
-        75.46,
-        74.5,
-        71.47,
-        71.71,
-        70.5,
-        71.23,
-        71.94,
-        77.73,
-        73.7,
-        94.27,
-        100.2,
-        97.16,
-        98.3,
-        98.29,
-        97.63,
-        98.51,
-        100.33,
-        103.02,
-        100.45,
-        91.08,
-        99.07
+        95.07,
+        94.37,
+        88.93,
+        90.24,
+        93.85,
+        90.78,
+        91.68,
+        89.34,
+        88.06,
+        88.4,
+        89.49,
+        85.4,
+        86.53,
+        80.04,
+        80.97,
+        84.53,
+        81.87,
+        81.49,
+        80.0,
+        79.87,
+        78.85,
+        75.65,
+        75.9,
+        74.62,
+        75.39,
+        76.15,
+        82.27,
+        78.01,
+        99.79,
+        106.06,
+        102.84,
+        104.05,
+        104.04,
+        103.34,
+        104.27,
+        106.2,
+        109.05,
+        106.32,
+        96.4,
+        104.86,
+        105.64,
+        106.71,
+        108.76
       ],
-      "srta_minus_tmdx_pts": -16.0
+      "srta_minus_tmdx_pts": -28.4
     },
     "source": "Yahoo Finance chart API (query1.finance.yahoo.com/v8/finance/chart)"
   },
   "health": {
-    "checked_at": "2026-11-25T01:45:14+00:00",
+    "checked_at": "2026-11-30T04:02:07+00:00",
     "ok": true,
     "issues": [],
     "notices": [],
@@ -283,8 +280,8 @@
   },
   "optn": {
     "status": "ok",
-    "data_as_of": "2026-11-25",
-    "raw_file": "2026-11-25_optn_metrics_tx_weekly_deceased_all.csv, 2026-11-25_optn_metrics_tx_weekly_deceased_heart.csv, 2026-11-25_optn_metrics_tx_weekly_deceased_kidney.csv, 2026-11-25_optn_metrics_tx_weekly_deceased_liver.csv, 2026-11-25_optn_metrics_tx_weekly_deceased_lung.csv",
+    "data_as_of": "2026-11-30",
+    "raw_file": "2026-11-30_optn_metrics_tx_weekly_deceased_all.csv, 2026-11-30_optn_metrics_tx_weekly_deceased_heart.csv, 2026-11-30_optn_metrics_tx_weekly_deceased_kidney.csv, 2026-11-30_optn_metrics_tx_weekly_deceased_liver.csv, 2026-11-30_optn_metrics_tx_weekly_deceased_lung.csv",
     "new_data_this_week": true,
     "organs": {
       "hll": {
@@ -883,7 +880,7 @@
     "prior_year": 2025
   },
   "regions": {
-    "data_as_of": "2026-11-25",
+    "data_as_of": "2026-11-30",
     "regions": {
       "1": {
         "latest_week": {
@@ -1237,14 +1234,14 @@
     "yoy_note": "True YoY appears once a snapshot through 2025-10-31 exists; snapshots are saved monthly from 2026-08-31."
   },
   "news": {
-    "new_items_7d": 7,
+    "new_items_7d": 9,
     "by_category": {
       "strata": 0,
-      "volumes": 2,
-      "opo_regulation": 2,
-      "competitors": 4,
+      "volumes": 6,
+      "opo_regulation": 3,
+      "competitors": 1,
       "tech_logistics": 0,
-      "analyst": 2,
+      "analyst": 0,
       "opinion": 0
     },
     "labels": {
@@ -1258,25 +1255,13 @@
     },
     "top_headlines": [
       {
-        "headline": "Stifel raises TransMedics stock price target on mixed results",
-        "source": "Investing.com",
-        "date": "2026-11-20",
-        "url": "https://www.investing.com/news/analyst-ratings/stifel-raises-transmedics-stock-price-target-on-mixed-results-93CH-5041978",
-        "google_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUHdEekZ2SzRNbFQ2SnlwWTY2SFJMMk5RS1VkLTgwQ0hxNTgtLVZxS0lzZXk3ZFVwRlpEQmdYRVI3V1BzU0FFRVFwbE1ZMVBXMEJRTVpqeV9tSGlROGZxT1lrNmFEMmdZWmZHbXNhMXh3WVd5WWZPVmhUdTBENGtOZkFvWmJ1Sm9SdDNpcE1jRmRsWGI5cEw1d1BBWVhDYWc1WmFEV3dfRzI3UmQxZUNpUkxQVWQyUXlCbHNfZWd3?oc=5",
+        "headline": "'Extremely disturbing' organ donation rules allow harvesting from living people",
+        "source": "Live Action",
+        "date": "2026-11-27",
+        "url": "https://www.liveaction.org/news/extremely-disturbing-organ-donation-rules-living-people",
+        "google_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnZjMS15OGZuR3RHbHdmY0hFcmZFdGlpY0hhTWc1YXhyOGhoNzM4Q2YzeEZ0S3JadXBJbDkyZlRtVG5tcDBrbUNPbjhmUlpLY2dUNVY4dVRVeWNvejF2WTdpX3R4bXA0UG1STTZCb0lQYU85bXNwWmhvbHJtaU1CSHRtbWFVcm9ZTUZBZDZwRmk?oc=5",
         "tags": [
-          "analyst",
-          "competitors"
-        ]
-      },
-      {
-        "headline": "Stifel maintains TransMedics Group at Hold, raises price target to $80 from $70",
-        "source": "TradingView",
-        "date": "2026-11-20",
-        "url": "https://www.tradingview.com/news/tradingview:74eb7cf87411b:0-stifel-maintains-transmedics-group-at-hold-raises-price-target-to-80-from-70/",
-        "google_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeXZON2lhNXRvNjFKMmVfclFXT3BqMEh2cGRRMGdremJKZk9SS3FuZUdEMnFnQ3dVa1JFdGRMenBaR2psbGlQZGdzOVZxaXZmdU1tZ09OX3VCQUg1X0FpZXdlbFhBYjdncDNhM0J1MlNUODQ1ZkNGa1hmN2JDYVdPanFZSUlxUlJEWVAzcTk0R3d1WElQN3VyMTA1eUc0OW1oZ0JyYTJGUXA1UTVQcFNSZlgyVG5Nb3lOU0VTUHlQY3Q2S0h3RzA4RzBENkhiTWhjZ1VsQg?oc=5",
-        "tags": [
-          "analyst",
-          "competitors"
+          "opo_regulation"
         ]
       },
       {
@@ -1289,10 +1274,20 @@
           "opo_regulation",
           "volumes"
         ]
+      },
+      {
+        "headline": "Organ procurement company sues hospital to force donation against a family's wishes",
+        "source": "Live Action",
+        "date": "2026-11-27",
+        "url": "https://www.liveaction.org/news/organ-procurement-company-sues-hospital-donation-wishes",
+        "google_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFlTTUYzWnMzQTJmeElzX0FJRFVtZW1jcnZQSTEwaTZJLXdsYW5vTzI4eUtqelZDXzFhdWhTTXdNY3VPYXhpaTNlaWlBWGk4c0dTVjI5S0VJQjRySmxJNTltRlMwNGVnZDJrUl9EVGEyTEM2MDNkY01aeHNmaV9IekstS0ItQlZwVU1FTWY2bk4?oc=5",
+        "tags": [
+          "volumes"
+        ]
       }
     ],
     "none_text": null,
-    "fetched_at": "2026-11-25T01:42:57+00:00"
+    "fetched_at": "2026-11-30T04:00:04+00:00"
   },
   "issue_line": null,
   "bullets": [
@@ -1629,9 +1624,9 @@
     "note": "Est. organ-miles = transplants x estimated average distance. Distance is an estimate from OPTN distance bands (band midpoints), and compares the current year to date with the full prior year because OPTN's distance reports are annual; volume compares the same weeks."
   },
   "core_label": "Heart + liver + lung (Strata's core flying organs)",
-  "news_line": "7 new news items this week \u2014 Transplant volumes / donation 2, OPO & regulation 2, Competitors & industry 4, Analyst actions (SRTA / TMDX) 2.",
+  "news_line": "9 new news items this week \u2014 Transplant volumes / donation 6, OPO & regulation 3, Competitors & industry 1.",
   "markdown_lines": [
-    "*SRTA Transplant Tracker \u2014 week of Nov 25, 2026* \u00b7 SRTA $4.96 (\u25bc 8.5% 1-wk) \u00b7 TMDX $92.73 (\u25b2 0.6% 1-wk)",
+    "*SRTA Transplant Tracker \u2014 week of Nov 30, 2026* \u00b7 SRTA $4.80 (\u25b2 5.3% 1-wk) \u00b7 TMDX $96.18 (\u25b2 12.8% 1-wk)",
     "\u2022 *Flying demand:* est. organ-miles roughly flat (\u22120.8%) YTD: volume +3.8%, but est. avg distance \u22124.5% (lung \u22127.0%, liver \u22123.5%, heart \u22121.3%). (data through Oct 31, 2026)",
     "\u2022 *Volumes:* Heart + liver + lung (Strata's core flying organs) fell 0.3% over the last 4 weeks vs. last year; by organ, heart and kidney fell 6.4% and 4.7%; liver and lung were roughly flat (+1.4%, +1.4%). (data through Nov 18, 2026)",
     "\u2022 *Quarter:* Q3 heart+liver+lung \u25b2 5.2% YoY; \u25bc 5.8% vs Q2 (typical Q2\u2192Q3: \u25bc 4.2%); Q4 to date \u25bc 1.0% YoY. (data through Sep 30, 2026)",
@@ -1640,9 +1635,9 @@
     "\u2022 *Regions:* biggest moves over the last 4 weeks vs. last year: Northwest (Region 6) \u25b2 14.3%, Central Plains (Region 8) \u25bc 12.5%, South Central (Region 4) \u25bc 9.9%. (data through Nov 18, 2026)",
     "\u2022 *Signals:* Volumes flat for heart+liver+lung, liver and lung; down for heart and kidney \u00b7 Long trips (251+ NM) flat for heart and kidney; shorter for liver and lung \u00b7 DCD share rising \u00b7 Discard rate rising.",
     "*Top headlines:*",
-    "  \u2013 <https://www.investing.com/news/analyst-ratings/stifel-raises-transmedics-stock-price-target-on-mixed-results-93CH-5041978|Stifel raises TransMedics stock price target on mixed results> (Investing.com, Nov 20, 2026)",
-    "  \u2013 <https://www.tradingview.com/news/tradingview:74eb7cf87411b:0-stifel-maintains-transmedics-group-at-hold-raises-price-target-to-80-from-70/|Stifel maintains TransMedics Group at Hold, raises price target to $80 from $70> (TradingView, Nov 20, 2026)",
+    "  \u2013 <https://www.liveaction.org/news/extremely-disturbing-organ-donation-rules-living-people|'Extremely disturbing' organ donation rules allow harvesting from living people> (Live Action, Nov 27, 2026)",
     "  \u2013 <https://www.lifenews.com/2026/11/24/organ-procurement-organization-sues-to-force-family-to-donate-womans-organs/|Organ-Procurement Organization Sues to Force Family to Donate Woman\u2019s Organs> (LifeNews.com, Nov 24, 2026)",
+    "  \u2013 <https://www.liveaction.org/news/organ-procurement-company-sues-hospital-donation-wishes|Organ procurement company sues hospital to force donation against a family's wishes> (Live Action, Nov 27, 2026)",
     "Dashboard: https://emmania1.github.io/srta-transplant-tracker/"
   ]
 }
