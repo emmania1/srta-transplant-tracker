@@ -38,7 +38,13 @@
       "label": "Opinion"
     }
   ],
-  "errors": [],
+  "errors": [
+    "strata: HTTP Error 503: Service Unavailable",
+    "volumes: HTTP Error 503: Service Unavailable",
+    "opo_regulation: HTTP Error 503: Service Unavailable",
+    "competitors: HTTP Error 503: Service Unavailable",
+    "tech_logistics: HTTP Error 503: Service Unavailable"
+  ],
   "items": [
     {
       "headline": "Organ procurement company sues hospital to force donation against a family's wishes",
@@ -1659,95 +1665,6 @@
       ],
       "first_seen": "2026-10-19T00:55:57+00:00",
       "publisher_url": "https://www.wfsb.com/video/2026/09/08/eyewitness-news-extra-speaking-with-ceos-rebellion-group-xvivo-scientific-animation/"
-    },
-    {
-      "headline": "Law firm probes TransMedics officers for possib...",
-      "source": "Pluang",
-      "date": "2026-09-07T07:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTF9NemdtaWp2Y3lYZGV0MVJxT090OE45S0l5RzhRYy0zUkxyRnZ5blBrZV9GZ3E0VzB5Q0dNcDdaVUgxaXBZZkliZUEtNDZFVF9kQW80OFloaFRGdmgwaUtsNnJ4OEotQkxMVVVQSFhybWdmd19WN0ZyU3VCUk9LanN3OFNWbXhIN2tUNG80VzFEZw?oc=5",
-      "tags": [
-        "competitors"
-      ],
-      "first_seen": "2026-10-07T19:16:34+00:00",
-      "publisher_url": "https://pluang.com/en/news-feed/apakah-insider-transmedics-group-melanggar-tugas-fidusia"
-    },
-    {
-      "headline": "Did TransMedics Group, Inc. Insiders Breach their Fiduciary Duties to Shareholders?",
-      "source": "Morningstar",
-      "date": "2026-09-07T07:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSVJ1ckd0S2FLOXZxRjFadjJJRmVPd1hReEVrSTRwNUUzVE5taUNyOVJiVWNlRGVCSnc4dFlrMUlyR3IwcDVvS0M1emt4bHV2N1ZzQUhFSVVGNkYyVVUtNWR5X1JVaF9LcHFOQUJCRFhiQXFQeXR3dkxvS1VNNWhBQmcyMnpSdUxtUnFrU0Q3Y0N5X1duQ2VXcHNEaU5fSW4yT0tNSmstdmZtTld4V3JGT0F2ZkJIb3NvYU9ZdGNsTjlmcy10eC01QzNLNWkwWWpZa0FOaW1XU1c?oc=5",
-      "tags": [
-        "competitors"
-      ],
-      "first_seen": "2026-10-27T20:50:57+00:00",
-      "publisher_url": "https://www.morningstar.com/news/pr-newswire/20260907ny41601/did-transmedics-group-inc-insiders-breach-their-fiduciary-duties-to-shareholders"
-    },
-    {
-      "headline": "Marion County Fire Rescue paramedic remembered for life of service and final act of organ donation",
-      "source": "WCJB | TV20",
-      "date": "2026-09-04T07:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT3VZSWlYbGNNS0xHV0NKbE9wUnZCS1ppVlpYVEJrNTFaMUlhcEJnLTZ2RzBDS1dFSHNsdnVWNVhvbTlOMzlRWXlQMjN6NHpoNUx2bjhsSjBIVFhiX3JzeEk5UkUxUE9FcExWS1E4eE5mekJhNGNIVTQ3NzhRMzlNbWpWbXE5SFFQRmFIRHFFV3BCYVhOazFZSnkyUDltSHp6SmtJaXUtNGZtYWszbWh0bUtiQ19Ub1lf0gHMAUFVX3lxTE9GRWVjaDZxR0czVFVIYnA0c01yM3JJTWN5UTVKTGJZUjQtb1hVMnRPaS1QdmZBMGltQWFRUDh6bHlwblBQdWZqdTNWZ1l4MlJMdG1CWWIwX0p0S1UwNUhFS1ZiYm56UGNNNkxwak96UDNSeXhXRWFvS0FYQnlFaDhKVThoSXcwR0hmMWlVS1d0cDBqdDgyU3JTeGUtLXBWZkZBZU13MzNKMF9UVGlPOTd4cjhXTjYyTFJKZ2ZTY3YzRXItMGwzN2dBUk9XUw?oc=5",
-      "tags": [
-        "volumes"
-      ],
-      "first_seen": "2026-10-12T02:09:48+00:00",
-      "publisher_url": "https://www.wcjb.com/2026/09/04/marion-county-fire-rescue-paramedic-remembered-life-service-final-act-organ-donation/"
-    },
-    {
-      "headline": "Why Is TransMedics (TMDX) Up 10.2% Since Last Earnings Report?",
-      "source": "Yahoo Finance",
-      "date": "2026-09-03T07:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNODdrQ0pqejJTeUE3WUxuRnVsLUgzbUxPUWhXRHJFSEdYYTZBcWFXc3V6aEE4eEU2QUpIWGlGTnBLZGx3WU1WUThpXzlRUXdtZjR6cVhNUVczdWxENHlreTRPc1RsTU9RTExCSVBSaHNLbjByaTNWUEMzNGdjZDNCOGZXZWFrUlVPLXdCNkZTNEJ3RlR3?oc=5",
-      "tags": [
-        "competitors"
-      ],
-      "first_seen": "2026-10-07T19:16:34+00:00",
-      "publisher_url": "https://finance.yahoo.com/markets/stocks/articles/why-transmedics-tmdx-10-2-153026726.html"
-    },
-    {
-      "headline": "Is TMDX Stock Worth Buying as Growth Meets Rising Margin Pressure?",
-      "source": "Yahoo Finance",
-      "date": "2026-09-03T07:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLTAyV25NMVJWcmhkZmNUbU1MSmxMNXByeTd0akg1WmR1WE11TVZ4VmMyQ05hbGMzWklLUkxSaVhYM0dUdjhnMzlyaTJSYjRzUGR4cmZVZnQ1aXRBQ3BoRUtjaXByaElnLUJkdXVNbXVRQVhYZXBCZ1JYT0VZeEl1VFVDRE5WY1FmSHk5YUZoWUJGU3VyQ2NPZGotaw?oc=5",
-      "tags": [
-        "competitors"
-      ],
-      "first_seen": "2026-10-07T19:16:34+00:00",
-      "publisher_url": "https://finance.yahoo.com/markets/stocks/articles/tmdx-stock-worth-buying-growth-180000821.html"
-    },
-    {
-      "headline": "DOJ Opens Fraud Probe Into Organ Procurement Groups",
-      "source": "Newsmax",
-      "date": "2026-09-03T07:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVHZSWmNlSlhtY19Cc2FWRmFFVXBnb0pfd1FZcFBOOWtUb2NPVEpYR1B2WEstMGNuN1VZVGRnNmU1bG9hdkVfRUQweDRsdVN1c2dTSFp4cDFtdEI5N0gyeV9ScEloLThDd1V3SkM4dWxZSVZTeGFlTnRXX29OSHpON190TjNWbG42?oc=5",
-      "tags": [
-        "volumes"
-      ],
-      "first_seen": "2026-10-08T21:37:23+00:00",
-      "publisher_url": "https://www.newsmax.com/newsfront/doj-fraud-organ-donation/2026/09/03/id/1268297/"
-    },
-    {
-      "headline": "Strata Critical Medical (SRTA) Edges Down to $5.37, Holding Range Between Support and Resistance - Triple MA Cross",
-      "source": "https://www.siam.in/",
-      "date": "2026-09-03T07:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNy16UjYzdFh3RWczRTRtT0ZmMS16TTR2UmJxUGxnN1JadVlmMHF4Z0E2NE5UNVhXUDNRNWpxZEpULXVfRWdZTVJ3UE9UVzF6eDJRX2k0OVl4dlNzT2pVdVk5N25YWU5uLU9VSi1nS0ZtR3ZmN0U2ajZPQkJFTGV5R3ZIMXRfMDBxcC1kc3B3UVE2ekM1S2lTUW5oOWFXNkFOZGhKbHBSRGxKMmhCaHh1OEVrOEhhVDllSVFmM0I4eEoxbkhyZ01Xa1FFZWw4c0VY?oc=5",
-      "tags": [
-        "strata"
-      ],
-      "first_seen": "2026-10-19T00:55:57+00:00",
-      "publisher_url": "https://www.siam.in/aticles-market/Strata-Critical-Medical-SRTA-Edges-Down-to-537-Holding-Range-Between-Support-and-Resistance-54-15315"
-    },
-    {
-      "headline": "DOJ Probes Organ Procurement Groups for Fraud",
-      "source": "Yahoo",
-      "date": "2026-09-03T07:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORVc4TjcwS3BxODFBYU5NMnVXYkkyZ0xUODVnTEhaMEtYaGVPTlBscUlDblVSbHhrSC1rT1BxUHdyYjZBMk16dGppWUVlbHl3YlZkZi1UYW16OVRGamxtc0RaUU9XQzZkbS1lVDZHZUg5bWhXazVhWUFYUjlpOU1KSWlxdFd1LUMyS25NQXNxVnl0eWc?oc=5",
-      "tags": [
-        "opo_regulation",
-        "volumes"
-      ],
-      "first_seen": "2026-10-26T01:02:39+00:00",
-      "publisher_url": "https://www.yahoo.com/news/us/articles/doj-probes-organ-procurement-groups-194619052.html"
     }
   ]
 }

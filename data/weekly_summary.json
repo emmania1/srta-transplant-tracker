@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-11-30T04:02:07+00:00",
+  "generated_at": "2026-12-07T04:17:03+00:00",
   "price": {
-    "close": 4.8,
-    "date": "2026-11-27",
-    "week_ago_close": 4.56,
-    "week_ago_date": "2026-11-20",
-    "change_1w_pct": 5.3,
+    "close": 4.84,
+    "date": "2026-12-04",
+    "week_ago_close": 4.8,
+    "week_ago_date": "2026-11-27",
+    "change_1w_pct": 0.8,
     "stale": false
   },
   "prices": {
     "tickers": {
       "SRTA": {
-        "close": 4.8,
-        "date": "2026-11-27",
-        "week_ago_close": 4.56,
-        "week_ago_date": "2026-11-20",
-        "change_1w_pct": 5.3,
+        "close": 4.84,
+        "date": "2026-12-04",
+        "week_ago_close": 4.8,
+        "week_ago_date": "2026-11-27",
+        "change_1w_pct": 0.8,
         "stale": false
       },
       "TMDX": {
-        "close": 96.18,
-        "date": "2026-11-27",
-        "week_ago_close": 85.25,
-        "week_ago_date": "2026-11-20",
-        "change_1w_pct": 12.8,
+        "close": 98.37,
+        "date": "2026-12-04",
+        "week_ago_close": 96.18,
+        "week_ago_date": "2026-11-27",
+        "change_1w_pct": 2.3,
         "stale": false
       },
       "JOBY": {
-        "close": 4.05,
-        "date": "2026-11-27",
-        "week_ago_close": 3.6,
-        "week_ago_date": "2026-11-20",
-        "change_1w_pct": 12.5,
+        "close": 3.74,
+        "date": "2026-12-04",
+        "week_ago_close": 4.05,
+        "week_ago_date": "2026-11-27",
+        "change_1w_pct": -7.7,
         "stale": false
       }
     },
@@ -44,19 +44,14 @@
       "cap_source": "SRTA Q2 2026 10-Q (filed 2026-08-04): up to $35.0M additional consideration (cash or JOBY shares at Joby's election) + up to $10.0M indemnity holdbacks",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1779128/000162828026052256/srta-20260630.htm",
       "tag": "Manual",
-      "value": 9801000,
-      "value_week_ago": 8712000,
-      "change_1w_pct": 12.5,
-      "price_date": "2026-11-27"
+      "value": 9050800,
+      "value_week_ago": 9801000,
+      "change_1w_pct": -7.7,
+      "price_date": "2026-12-04"
     },
     "relative_3m": {
-      "base_date": "2026-08-28",
+      "base_date": "2026-09-04",
       "dates": [
-        "2026-08-28",
-        "2026-08-31",
-        "2026-09-01",
-        "2026-09-02",
-        "2026-09-03",
         "2026-09-04",
         "2026-09-08",
         "2026-09-09",
@@ -115,148 +110,155 @@
         "2026-11-23",
         "2026-11-24",
         "2026-11-25",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
       ],
       "SRTA": [
         100.0,
-        94.81,
-        89.95,
-        90.28,
-        89.95,
-        89.11,
-        88.94,
-        87.44,
-        85.93,
-        87.02,
-        89.78,
-        88.61,
-        87.44,
-        90.12,
-        89.45,
-        90.45,
-        91.79,
-        90.12,
-        88.27,
-        89.28,
-        87.6,
-        85.43,
-        85.59,
-        80.9,
-        79.23,
-        80.57,
-        79.56,
-        78.39,
-        74.87,
-        75.88,
-        76.05,
-        74.54,
-        71.69,
-        72.7,
-        76.05,
-        76.05,
-        78.56,
-        79.23,
-        78.89,
-        78.06,
-        79.73,
-        79.06,
-        79.73,
-        79.56,
-        74.37,
-        71.69,
-        74.37,
-        87.44,
-        88.11,
-        93.13,
-        101.34,
-        100.84,
-        100.67,
-        96.65,
-        92.29,
+        99.81,
+        98.12,
+        96.43,
+        97.65,
+        100.75,
+        99.44,
+        98.12,
+        101.13,
+        100.38,
+        101.5,
+        103.01,
+        101.13,
+        99.06,
+        100.19,
+        98.31,
+        95.86,
+        96.05,
         90.79,
-        87.77,
-        83.08,
-        80.9,
-        76.38,
-        83.08,
-        80.15,
-        80.74,
-        80.4
+        88.91,
+        90.41,
+        89.29,
+        87.97,
+        84.02,
+        85.15,
+        85.34,
+        83.65,
+        80.45,
+        81.58,
+        85.34,
+        85.34,
+        88.16,
+        88.91,
+        88.53,
+        87.59,
+        89.47,
+        88.72,
+        89.47,
+        89.29,
+        83.46,
+        80.45,
+        83.46,
+        98.12,
+        98.87,
+        104.51,
+        113.72,
+        113.16,
+        112.97,
+        108.46,
+        103.57,
+        101.88,
+        98.5,
+        93.23,
+        90.79,
+        85.71,
+        93.23,
+        89.94,
+        90.6,
+        90.23,
+        90.41,
+        98.12,
+        98.87,
+        97.56,
+        90.98
       ],
       "TMDX": [
         100.0,
-        95.97,
-        93.0,
-        95.32,
-        98.36,
-        101.75,
-        99.82,
-        97.7,
-        96.17,
-        92.93,
-        97.09,
-        99.62,
-        99.02,
-        98.0,
-        97.73,
-        98.71,
-        99.59,
-        98.38,
-        94.88,
-        96.45,
-        93.55,
-        95.07,
-        94.37,
-        88.93,
-        90.24,
-        93.85,
-        90.78,
-        91.68,
-        89.34,
-        88.06,
-        88.4,
-        89.49,
-        85.4,
-        86.53,
-        80.04,
-        80.97,
-        84.53,
-        81.87,
-        81.49,
-        80.0,
-        79.87,
-        78.85,
-        75.65,
-        75.9,
-        74.62,
-        75.39,
-        76.15,
-        82.27,
-        78.01,
-        99.79,
-        106.06,
-        102.84,
-        104.05,
-        104.04,
-        103.34,
-        104.27,
-        106.2,
-        109.05,
-        106.32,
-        96.4,
-        104.86,
-        105.64,
-        106.71,
-        108.76
+        98.1,
+        96.02,
+        94.51,
+        91.33,
+        95.42,
+        97.9,
+        97.31,
+        96.31,
+        96.04,
+        97.01,
+        97.88,
+        96.69,
+        93.24,
+        94.79,
+        91.94,
+        93.43,
+        92.74,
+        87.4,
+        88.68,
+        92.23,
+        89.22,
+        90.1,
+        87.8,
+        86.54,
+        86.87,
+        87.95,
+        83.93,
+        85.04,
+        78.66,
+        79.57,
+        83.07,
+        80.46,
+        80.08,
+        78.62,
+        78.5,
+        77.49,
+        74.35,
+        74.59,
+        73.34,
+        74.09,
+        74.84,
+        80.86,
+        76.66,
+        98.07,
+        104.23,
+        101.07,
+        102.26,
+        102.24,
+        101.56,
+        102.48,
+        104.37,
+        107.17,
+        104.49,
+        94.74,
+        103.06,
+        103.82,
+        104.87,
+        106.89,
+        106.66,
+        107.42,
+        107.15,
+        106.43,
+        109.32
       ],
-      "srta_minus_tmdx_pts": -28.4
+      "srta_minus_tmdx_pts": -18.3
     },
     "source": "Yahoo Finance chart API (query1.finance.yahoo.com/v8/finance/chart)"
   },
   "health": {
-    "checked_at": "2026-11-30T04:02:07+00:00",
-    "ok": true,
-    "issues": [],
+    "checked_at": "2026-12-07T04:17:03+00:00",
+    "ok": false,
+    "issues": [
+      "News: 5 keyword query(ies) failed (strata, volumes, opo_regulation, competitors, tech_logistics)."
+    ],
     "notices": [],
     "thresholds": {
       "_note": "Fetcher health thresholds. A breach shows a warning banner on the page and a 'Data issue:' line at the top of summary/latest.md. The page keeps showing the last good data.",
@@ -280,169 +282,201 @@
   },
   "optn": {
     "status": "ok",
-    "data_as_of": "2026-11-30",
-    "raw_file": "2026-11-30_optn_metrics_tx_weekly_deceased_all.csv, 2026-11-30_optn_metrics_tx_weekly_deceased_heart.csv, 2026-11-30_optn_metrics_tx_weekly_deceased_kidney.csv, 2026-11-30_optn_metrics_tx_weekly_deceased_liver.csv, 2026-11-30_optn_metrics_tx_weekly_deceased_lung.csv",
+    "data_as_of": "2026-12-07",
+    "raw_file": "2026-12-07_optn_metrics_tx_weekly_deceased_all.csv, 2026-12-07_optn_metrics_tx_weekly_deceased_heart.csv, 2026-12-07_optn_metrics_tx_weekly_deceased_kidney.csv, 2026-12-07_optn_metrics_tx_weekly_deceased_liver.csv, 2026-12-07_optn_metrics_tx_weekly_deceased_lung.csv",
     "new_data_this_week": true,
     "organs": {
       "hll": {
         "latest_week": {
-          "week_start": "2026-11-12",
-          "week_end": "2026-11-18",
-          "iso_week": 46,
-          "count": 380,
-          "prior_year_count": 395,
-          "yoy_pct": -3.8
+          "week_start": "2026-11-19",
+          "week_end": "2026-11-25",
+          "iso_week": 47,
+          "count": 369,
+          "prior_year_count": 387,
+          "yoy_pct": -4.7
         },
         "trailing_4wk": {
           "weeks": [
-            "2026-W43",
             "2026-W44",
             "2026-W45",
-            "2026-W46"
+            "2026-W46",
+            "2026-W47"
           ],
-          "total": 1516,
-          "prior_year_total": 1521,
-          "yoy_pct": -0.3
+          "total": 1530,
+          "prior_year_total": 1543,
+          "yoy_pct": -0.8
         },
         "ytd": {
-          "through_iso_week": 46,
+          "through_iso_week": 47,
           "year": 2026,
-          "total": 18093,
-          "prior_year_total": 17467,
-          "yoy_pct": 3.6,
-          "weeks_covered": 46,
-          "prior_weeks_covered": 46
+          "total": 18462,
+          "prior_year_total": 17854,
+          "yoy_pct": 3.4,
+          "weeks_covered": 47,
+          "prior_weeks_covered": 47
         }
       },
       "heart": {
         "latest_week": {
-          "week_start": "2026-11-12",
-          "week_end": "2026-11-18",
-          "iso_week": 46,
-          "count": 81,
-          "prior_year_count": 88,
-          "yoy_pct": -8.0
+          "week_start": "2026-11-19",
+          "week_end": "2026-11-25",
+          "iso_week": 47,
+          "count": 76,
+          "prior_year_count": 84,
+          "yoy_pct": -9.5
         },
         "trailing_4wk": {
           "weeks": [
-            "2026-W43",
             "2026-W44",
             "2026-W45",
-            "2026-W46"
+            "2026-W46",
+            "2026-W47"
           ],
-          "total": 321,
-          "prior_year_total": 343,
-          "yoy_pct": -6.4
+          "total": 323,
+          "prior_year_total": 337,
+          "yoy_pct": -4.2
         },
         "ytd": {
-          "through_iso_week": 46,
+          "through_iso_week": 47,
           "year": 2026,
-          "total": 4014,
-          "prior_year_total": 4075,
-          "yoy_pct": -1.5,
-          "weeks_covered": 46,
-          "prior_weeks_covered": 46
+          "total": 4090,
+          "prior_year_total": 4159,
+          "yoy_pct": -1.7,
+          "weeks_covered": 47,
+          "prior_weeks_covered": 47
         }
       },
       "liver": {
         "latest_week": {
-          "week_start": "2026-11-12",
-          "week_end": "2026-11-18",
-          "iso_week": 46,
-          "count": 230,
-          "prior_year_count": 237,
-          "yoy_pct": -3.0
+          "week_start": "2026-11-19",
+          "week_end": "2026-11-25",
+          "iso_week": 47,
+          "count": 221,
+          "prior_year_count": 236,
+          "yoy_pct": -6.4
         },
         "trailing_4wk": {
           "weeks": [
-            "2026-W43",
             "2026-W44",
             "2026-W45",
-            "2026-W46"
+            "2026-W46",
+            "2026-W47"
           ],
           "total": 913,
-          "prior_year_total": 900,
-          "yoy_pct": 1.4
+          "prior_year_total": 920,
+          "yoy_pct": -0.8
         },
         "ytd": {
-          "through_iso_week": 46,
+          "through_iso_week": 47,
           "year": 2026,
-          "total": 10870,
-          "prior_year_total": 10291,
-          "yoy_pct": 5.6,
-          "weeks_covered": 46,
-          "prior_weeks_covered": 46
+          "total": 11091,
+          "prior_year_total": 10527,
+          "yoy_pct": 5.4,
+          "weeks_covered": 47,
+          "prior_weeks_covered": 47
         }
       },
       "lung": {
         "latest_week": {
-          "week_start": "2026-11-12",
-          "week_end": "2026-11-18",
-          "iso_week": 46,
-          "count": 69,
-          "prior_year_count": 70,
-          "yoy_pct": -1.4
+          "week_start": "2026-11-19",
+          "week_end": "2026-11-25",
+          "iso_week": 47,
+          "count": 72,
+          "prior_year_count": 67,
+          "yoy_pct": 7.5
         },
         "trailing_4wk": {
           "weeks": [
-            "2026-W43",
             "2026-W44",
             "2026-W45",
-            "2026-W46"
+            "2026-W46",
+            "2026-W47"
           ],
-          "total": 282,
-          "prior_year_total": 278,
-          "yoy_pct": 1.4
+          "total": 294,
+          "prior_year_total": 286,
+          "yoy_pct": 2.8
         },
         "ytd": {
-          "through_iso_week": 46,
+          "through_iso_week": 47,
           "year": 2026,
-          "total": 3209,
-          "prior_year_total": 3101,
-          "yoy_pct": 3.5,
-          "weeks_covered": 46,
-          "prior_weeks_covered": 46
+          "total": 3281,
+          "prior_year_total": 3168,
+          "yoy_pct": 3.6,
+          "weeks_covered": 47,
+          "prior_weeks_covered": 47
         }
       },
       "kidney": {
         "latest_week": {
-          "week_start": "2026-11-12",
-          "week_end": "2026-11-18",
-          "iso_week": 46,
-          "count": 394,
-          "prior_year_count": 418,
-          "yoy_pct": -5.7
+          "week_start": "2026-11-19",
+          "week_end": "2026-11-25",
+          "iso_week": 47,
+          "count": 359,
+          "prior_year_count": 404,
+          "yoy_pct": -11.1
         },
         "trailing_4wk": {
           "weeks": [
-            "2026-W43",
             "2026-W44",
             "2026-W45",
-            "2026-W46"
+            "2026-W46",
+            "2026-W47"
           ],
-          "total": 1567,
-          "prior_year_total": 1644,
-          "yoy_pct": -4.7
+          "total": 1565,
+          "prior_year_total": 1619,
+          "yoy_pct": -3.3
         },
         "ytd": {
-          "through_iso_week": 46,
+          "through_iso_week": 47,
           "year": 2026,
-          "total": 18732,
-          "prior_year_total": 19496,
-          "yoy_pct": -3.9,
-          "weeks_covered": 46,
-          "prior_weeks_covered": 46
+          "total": 19091,
+          "prior_year_total": 19900,
+          "yoy_pct": -4.1,
+          "weeks_covered": 47,
+          "prior_weeks_covered": 47
         }
       }
     },
     "all_organs": {
       "latest_week": {
+        "week_start": "2026-11-19",
+        "week_end": "2026-11-25",
+        "iso_week": 47,
+        "count": 730,
+        "prior_year_count": 795,
+        "yoy_pct": -8.2
+      },
+      "trailing_4wk": {
+        "weeks": [
+          "2026-W44",
+          "2026-W45",
+          "2026-W46",
+          "2026-W47"
+        ],
+        "total": 3113,
+        "prior_year_total": 3178,
+        "yoy_pct": -2.0
+      },
+      "ytd": {
+        "through_iso_week": 47,
+        "year": 2026,
+        "total": 37739,
+        "prior_year_total": 37986,
+        "yoy_pct": -0.7,
+        "weeks_covered": 47,
+        "prior_weeks_covered": 47
+      }
+    }
+  },
+  "donors": {
+    "metrics": {
+      "latest_week": {
         "week_start": "2026-11-12",
         "week_end": "2026-11-18",
         "iso_week": 46,
-        "count": 781,
-        "prior_year_count": 818,
-        "yoy_pct": -4.5
+        "count": 300,
+        "prior_year_count": 328,
+        "yoy_pct": -8.5
       },
       "trailing_4wk": {
         "weeks": [
@@ -451,58 +485,26 @@
           "2026-W45",
           "2026-W46"
         ],
-        "total": 3101,
-        "prior_year_total": 3181,
-        "yoy_pct": -2.5
+        "total": 1229,
+        "prior_year_total": 1253,
+        "yoy_pct": -1.9
       },
       "ytd": {
         "through_iso_week": 46,
         "year": 2026,
-        "total": 37009,
-        "prior_year_total": 37191,
-        "yoy_pct": -0.5,
+        "total": 14682,
+        "prior_year_total": 14726,
+        "yoy_pct": -0.3,
         "weeks_covered": 46,
         "prior_weeks_covered": 46
-      }
-    }
-  },
-  "donors": {
-    "metrics": {
-      "latest_week": {
-        "week_start": "2026-11-05",
-        "week_end": "2026-11-11",
-        "iso_week": 45,
-        "count": 312,
-        "prior_year_count": 338,
-        "yoy_pct": -7.7
-      },
-      "trailing_4wk": {
-        "weeks": [
-          "2026-W42",
-          "2026-W43",
-          "2026-W44",
-          "2026-W45"
-        ],
-        "total": 1220,
-        "prior_year_total": 1229,
-        "yoy_pct": -0.7
-      },
-      "ytd": {
-        "through_iso_week": 45,
-        "year": 2026,
-        "total": 14381,
-        "prior_year_total": 14398,
-        "yoy_pct": -0.1,
-        "weeks_covered": 45,
-        "prior_weeks_covered": 45
       }
     },
     "discard": {
       "year": 2026,
-      "through": "November 16",
-      "discard_rate_pct": 20.51,
-      "prior_year_discard_rate_pct": 19.71,
-      "change_pts": 0.8
+      "through": "November 23",
+      "discard_rate_pct": 20.48,
+      "prior_year_discard_rate_pct": 19.73,
+      "change_pts": 0.75
     }
   },
   "signals": {
@@ -547,27 +549,27 @@
     },
     "volumes": {
       "hll": {
-        "value": -0.3,
+        "value": -0.8,
         "unit": "%",
         "label": "flat"
       },
       "heart": {
-        "value": -6.4,
+        "value": -4.2,
         "unit": "%",
         "label": "down"
       },
       "liver": {
-        "value": 1.4,
+        "value": -0.8,
         "unit": "%",
         "label": "flat"
       },
       "lung": {
-        "value": 1.4,
+        "value": 2.8,
         "unit": "%",
-        "label": "flat"
+        "label": "up"
       },
       "kidney": {
-        "value": -4.7,
+        "value": -3.3,
         "unit": "%",
         "label": "down"
       }
@@ -602,192 +604,192 @@
       "basis": "2026 YTD (Jan 1\u2013Oct 31) vs 2025 full year"
     },
     "discard_rate": {
-      "value": 0.8,
+      "value": 0.75,
       "unit": "pts",
-      "current": 20.51,
+      "current": 20.48,
       "label": "rising",
-      "basis": "YTD through November 16 vs same period last year"
+      "basis": "YTD through November 23 vs same period last year"
     }
   },
   "waitlist": {
     "all": {
       "latest_week": {
-        "week_start": "2026-11-12",
-        "week_end": "2026-11-18",
-        "iso_week": 46,
-        "count": 1642,
-        "prior_year_count": 1730,
-        "yoy_pct": -5.1
+        "week_start": "2026-11-19",
+        "week_end": "2026-11-25",
+        "iso_week": 47,
+        "count": 1826,
+        "prior_year_count": 1836,
+        "yoy_pct": -0.5
       },
       "trailing_4wk": {
         "weeks": [
-          "2026-W43",
           "2026-W44",
           "2026-W45",
-          "2026-W46"
+          "2026-W46",
+          "2026-W47"
         ],
-        "total": 6545,
-        "prior_year_total": 6663,
-        "yoy_pct": -1.8
+        "total": 6777,
+        "prior_year_total": 6774,
+        "yoy_pct": 0.0
       },
       "ytd": {
-        "through_iso_week": 46,
+        "through_iso_week": 47,
         "year": 2026,
-        "total": 72682,
-        "prior_year_total": 72467,
+        "total": 74508,
+        "prior_year_total": 74303,
         "yoy_pct": 0.3,
-        "weeks_covered": 46,
-        "prior_weeks_covered": 46
+        "weeks_covered": 47,
+        "prior_weeks_covered": 47
       }
     },
     "heart": {
       "latest_week": {
-        "week_start": "2026-11-12",
-        "week_end": "2026-11-18",
-        "iso_week": 46,
-        "count": 128,
-        "prior_year_count": 114,
-        "yoy_pct": 12.3
+        "week_start": "2026-11-19",
+        "week_end": "2026-11-25",
+        "iso_week": 47,
+        "count": 136,
+        "prior_year_count": 130,
+        "yoy_pct": 4.6
       },
       "trailing_4wk": {
         "weeks": [
-          "2026-W43",
           "2026-W44",
           "2026-W45",
-          "2026-W46"
+          "2026-W46",
+          "2026-W47"
         ],
-        "total": 465,
-        "prior_year_total": 493,
-        "yoy_pct": -5.7
+        "total": 484,
+        "prior_year_total": 496,
+        "yoy_pct": -2.4
       },
       "ytd": {
-        "through_iso_week": 46,
+        "through_iso_week": 47,
         "year": 2026,
-        "total": 5267,
-        "prior_year_total": 5431,
-        "yoy_pct": -3.0,
-        "weeks_covered": 46,
-        "prior_weeks_covered": 46
+        "total": 5403,
+        "prior_year_total": 5561,
+        "yoy_pct": -2.8,
+        "weeks_covered": 47,
+        "prior_weeks_covered": 47
       }
     },
     "kidney": {
       "latest_week": {
-        "week_start": "2026-11-12",
-        "week_end": "2026-11-18",
-        "iso_week": 46,
-        "count": 1089,
-        "prior_year_count": 1195,
-        "yoy_pct": -8.9
+        "week_start": "2026-11-19",
+        "week_end": "2026-11-25",
+        "iso_week": 47,
+        "count": 1174,
+        "prior_year_count": 1264,
+        "yoy_pct": -7.1
       },
       "trailing_4wk": {
         "weeks": [
-          "2026-W43",
           "2026-W44",
           "2026-W45",
-          "2026-W46"
+          "2026-W46",
+          "2026-W47"
         ],
-        "total": 4432,
-        "prior_year_total": 4537,
-        "yoy_pct": -2.3
+        "total": 4527,
+        "prior_year_total": 4630,
+        "yoy_pct": -2.2
       },
       "ytd": {
-        "through_iso_week": 46,
+        "through_iso_week": 47,
         "year": 2026,
-        "total": 48276,
-        "prior_year_total": 48737,
-        "yoy_pct": -0.9,
-        "weeks_covered": 46,
-        "prior_weeks_covered": 46
+        "total": 49450,
+        "prior_year_total": 50001,
+        "yoy_pct": -1.1,
+        "weeks_covered": 47,
+        "prior_weeks_covered": 47
       }
     },
     "liver": {
       "latest_week": {
-        "week_start": "2026-11-12",
-        "week_end": "2026-11-18",
-        "iso_week": 46,
-        "count": 314,
-        "prior_year_count": 322,
-        "yoy_pct": -2.5
+        "week_start": "2026-11-19",
+        "week_end": "2026-11-25",
+        "iso_week": 47,
+        "count": 392,
+        "prior_year_count": 334,
+        "yoy_pct": 17.4
       },
       "trailing_4wk": {
         "weeks": [
-          "2026-W43",
           "2026-W44",
           "2026-W45",
-          "2026-W46"
+          "2026-W46",
+          "2026-W47"
         ],
-        "total": 1291,
+        "total": 1358,
         "prior_year_total": 1255,
-        "yoy_pct": 2.9
+        "yoy_pct": 8.2
       },
       "ytd": {
-        "through_iso_week": 46,
+        "through_iso_week": 47,
         "year": 2026,
-        "total": 15027,
-        "prior_year_total": 14286,
-        "yoy_pct": 5.2,
-        "weeks_covered": 46,
-        "prior_weeks_covered": 46
+        "total": 15419,
+        "prior_year_total": 14620,
+        "yoy_pct": 5.5,
+        "weeks_covered": 47,
+        "prior_weeks_covered": 47
       }
     },
     "lung": {
       "latest_week": {
-        "week_start": "2026-11-12",
-        "week_end": "2026-11-18",
-        "iso_week": 46,
-        "count": 98,
-        "prior_year_count": 89,
-        "yoy_pct": 10.1
+        "week_start": "2026-11-19",
+        "week_end": "2026-11-25",
+        "iso_week": 47,
+        "count": 109,
+        "prior_year_count": 92,
+        "yoy_pct": 18.5
       },
       "trailing_4wk": {
         "weeks": [
-          "2026-W43",
           "2026-W44",
           "2026-W45",
-          "2026-W46"
+          "2026-W46",
+          "2026-W47"
         ],
-        "total": 311,
-        "prior_year_total": 325,
-        "yoy_pct": -4.3
+        "total": 357,
+        "prior_year_total": 341,
+        "yoy_pct": 4.7
       },
       "ytd": {
-        "through_iso_week": 46,
+        "through_iso_week": 47,
         "year": 2026,
-        "total": 3570,
-        "prior_year_total": 3472,
-        "yoy_pct": 2.8,
-        "weeks_covered": 46,
-        "prior_weeks_covered": 46
+        "total": 3679,
+        "prior_year_total": 3564,
+        "yoy_pct": 3.2,
+        "weeks_covered": 47,
+        "prior_weeks_covered": 47
       }
     },
     "hll": {
       "latest_week": {
-        "week_start": "2026-11-12",
-        "week_end": "2026-11-18",
-        "iso_week": 46,
-        "count": 540,
-        "prior_year_count": 525,
-        "yoy_pct": 2.9
+        "week_start": "2026-11-19",
+        "week_end": "2026-11-25",
+        "iso_week": 47,
+        "count": 637,
+        "prior_year_count": 556,
+        "yoy_pct": 14.6
       },
       "trailing_4wk": {
         "weeks": [
-          "2026-W43",
           "2026-W44",
           "2026-W45",
-          "2026-W46"
+          "2026-W46",
+          "2026-W47"
         ],
-        "total": 2067,
-        "prior_year_total": 2073,
-        "yoy_pct": -0.3
+        "total": 2199,
+        "prior_year_total": 2092,
+        "yoy_pct": 5.1
       },
       "ytd": {
-        "through_iso_week": 46,
+        "through_iso_week": 47,
         "year": 2026,
-        "total": 23864,
-        "prior_year_total": 23189,
-        "yoy_pct": 2.9,
-        "weeks_covered": 46,
-        "prior_weeks_covered": 46
+        "total": 24501,
+        "prior_year_total": 23745,
+        "yoy_pct": 3.2,
+        "weeks_covered": 47,
+        "prior_weeks_covered": 47
       }
     }
   },
@@ -880,336 +882,336 @@
     "prior_year": 2025
   },
   "regions": {
-    "data_as_of": "2026-11-30",
+    "data_as_of": "2026-12-07",
     "regions": {
       "1": {
         "latest_week": {
-          "week_start": "2026-11-12",
-          "week_end": "2026-11-18",
-          "iso_week": 46,
-          "count": 30,
-          "prior_year_count": 38,
-          "yoy_pct": -21.1
+          "week_start": "2026-11-19",
+          "week_end": "2026-11-25",
+          "iso_week": 47,
+          "count": 20,
+          "prior_year_count": 46,
+          "yoy_pct": -56.5
         },
         "trailing_4wk": {
           "weeks": [
-            "2026-W43",
             "2026-W44",
             "2026-W45",
-            "2026-W46"
+            "2026-W46",
+            "2026-W47"
           ],
-          "total": 115,
-          "prior_year_total": 121,
-          "yoy_pct": -5.0
+          "total": 112,
+          "prior_year_total": 143,
+          "yoy_pct": -21.7
         },
         "ytd": {
-          "through_iso_week": 46,
+          "through_iso_week": 47,
           "year": 2026,
-          "total": 1397,
-          "prior_year_total": 1516,
-          "yoy_pct": -7.8,
-          "weeks_covered": 46,
-          "prior_weeks_covered": 46
+          "total": 1417,
+          "prior_year_total": 1562,
+          "yoy_pct": -9.3,
+          "weeks_covered": 47,
+          "prior_weeks_covered": 47
         }
       },
       "2": {
         "latest_week": {
-          "week_start": "2026-11-12",
-          "week_end": "2026-11-18",
-          "iso_week": 46,
-          "count": 81,
-          "prior_year_count": 91,
-          "yoy_pct": -11.0
+          "week_start": "2026-11-19",
+          "week_end": "2026-11-25",
+          "iso_week": 47,
+          "count": 83,
+          "prior_year_count": 94,
+          "yoy_pct": -11.7
         },
         "trailing_4wk": {
           "weeks": [
-            "2026-W43",
             "2026-W44",
             "2026-W45",
-            "2026-W46"
+            "2026-W46",
+            "2026-W47"
           ],
-          "total": 309,
-          "prior_year_total": 325,
-          "yoy_pct": -4.9
+          "total": 318,
+          "prior_year_total": 328,
+          "yoy_pct": -3.0
         },
         "ytd": {
-          "through_iso_week": 46,
+          "through_iso_week": 47,
           "year": 2026,
-          "total": 3890,
-          "prior_year_total": 3897,
-          "yoy_pct": -0.2,
-          "weeks_covered": 46,
-          "prior_weeks_covered": 46
+          "total": 3973,
+          "prior_year_total": 3991,
+          "yoy_pct": -0.5,
+          "weeks_covered": 47,
+          "prior_weeks_covered": 47
         }
       },
       "3": {
         "latest_week": {
-          "week_start": "2026-11-12",
-          "week_end": "2026-11-18",
-          "iso_week": 46,
-          "count": 124,
-          "prior_year_count": 105,
-          "yoy_pct": 18.1
+          "week_start": "2026-11-19",
+          "week_end": "2026-11-25",
+          "iso_week": 47,
+          "count": 106,
+          "prior_year_count": 125,
+          "yoy_pct": -15.2
         },
         "trailing_4wk": {
           "weeks": [
-            "2026-W43",
             "2026-W44",
             "2026-W45",
-            "2026-W46"
+            "2026-W46",
+            "2026-W47"
           ],
-          "total": 465,
-          "prior_year_total": 491,
-          "yoy_pct": -5.3
+          "total": 475,
+          "prior_year_total": 482,
+          "yoy_pct": -1.5
         },
         "ytd": {
-          "through_iso_week": 46,
+          "through_iso_week": 47,
           "year": 2026,
-          "total": 5516,
-          "prior_year_total": 5292,
-          "yoy_pct": 4.2,
-          "weeks_covered": 46,
-          "prior_weeks_covered": 46
+          "total": 5622,
+          "prior_year_total": 5417,
+          "yoy_pct": 3.8,
+          "weeks_covered": 47,
+          "prior_weeks_covered": 47
         }
       },
       "4": {
         "latest_week": {
-          "week_start": "2026-11-12",
-          "week_end": "2026-11-18",
-          "iso_week": 46,
-          "count": 68,
-          "prior_year_count": 84,
-          "yoy_pct": -19.0
+          "week_start": "2026-11-19",
+          "week_end": "2026-11-25",
+          "iso_week": 47,
+          "count": 77,
+          "prior_year_count": 88,
+          "yoy_pct": -12.5
         },
         "trailing_4wk": {
           "weeks": [
-            "2026-W43",
             "2026-W44",
             "2026-W45",
-            "2026-W46"
+            "2026-W46",
+            "2026-W47"
           ],
-          "total": 292,
-          "prior_year_total": 324,
-          "yoy_pct": -9.9
+          "total": 283,
+          "prior_year_total": 336,
+          "yoy_pct": -15.8
         },
         "ytd": {
-          "through_iso_week": 46,
+          "through_iso_week": 47,
           "year": 2026,
-          "total": 3680,
-          "prior_year_total": 3690,
-          "yoy_pct": -0.3,
-          "weeks_covered": 46,
-          "prior_weeks_covered": 46
+          "total": 3757,
+          "prior_year_total": 3778,
+          "yoy_pct": -0.6,
+          "weeks_covered": 47,
+          "prior_weeks_covered": 47
         }
       },
       "5": {
         "latest_week": {
-          "week_start": "2026-11-12",
-          "week_end": "2026-11-18",
-          "iso_week": 46,
-          "count": 129,
-          "prior_year_count": 123,
-          "yoy_pct": 4.9
+          "week_start": "2026-11-19",
+          "week_end": "2026-11-25",
+          "iso_week": 47,
+          "count": 121,
+          "prior_year_count": 117,
+          "yoy_pct": 3.4
         },
         "trailing_4wk": {
           "weeks": [
-            "2026-W43",
             "2026-W44",
             "2026-W45",
-            "2026-W46"
+            "2026-W46",
+            "2026-W47"
           ],
-          "total": 500,
-          "prior_year_total": 471,
-          "yoy_pct": 6.2
+          "total": 502,
+          "prior_year_total": 479,
+          "yoy_pct": 4.8
         },
         "ytd": {
-          "through_iso_week": 46,
+          "through_iso_week": 47,
           "year": 2026,
-          "total": 5848,
-          "prior_year_total": 5885,
-          "yoy_pct": -0.6,
-          "weeks_covered": 46,
-          "prior_weeks_covered": 46
+          "total": 5969,
+          "prior_year_total": 6002,
+          "yoy_pct": -0.5,
+          "weeks_covered": 47,
+          "prior_weeks_covered": 47
         }
       },
       "6": {
         "latest_week": {
-          "week_start": "2026-11-12",
-          "week_end": "2026-11-18",
-          "iso_week": 46,
-          "count": 31,
-          "prior_year_count": 17,
-          "yoy_pct": 82.4
+          "week_start": "2026-11-19",
+          "week_end": "2026-11-25",
+          "iso_week": 47,
+          "count": 17,
+          "prior_year_count": 19,
+          "yoy_pct": -10.5
         },
         "trailing_4wk": {
           "weeks": [
-            "2026-W43",
             "2026-W44",
             "2026-W45",
-            "2026-W46"
+            "2026-W46",
+            "2026-W47"
           ],
-          "total": 104,
-          "prior_year_total": 91,
-          "yoy_pct": 14.3
+          "total": 105,
+          "prior_year_total": 85,
+          "yoy_pct": 23.5
         },
         "ytd": {
-          "through_iso_week": 46,
+          "through_iso_week": 47,
           "year": 2026,
-          "total": 1125,
-          "prior_year_total": 1166,
-          "yoy_pct": -3.5,
-          "weeks_covered": 46,
-          "prior_weeks_covered": 46
+          "total": 1142,
+          "prior_year_total": 1185,
+          "yoy_pct": -3.6,
+          "weeks_covered": 47,
+          "prior_weeks_covered": 47
         }
       },
       "7": {
         "latest_week": {
-          "week_start": "2026-11-12",
-          "week_end": "2026-11-18",
-          "iso_week": 46,
-          "count": 70,
-          "prior_year_count": 90,
-          "yoy_pct": -22.2
+          "week_start": "2026-11-19",
+          "week_end": "2026-11-25",
+          "iso_week": 47,
+          "count": 64,
+          "prior_year_count": 56,
+          "yoy_pct": 14.3
         },
         "trailing_4wk": {
           "weeks": [
-            "2026-W43",
             "2026-W44",
             "2026-W45",
-            "2026-W46"
+            "2026-W46",
+            "2026-W47"
           ],
           "total": 288,
-          "prior_year_total": 293,
-          "yoy_pct": -1.7
+          "prior_year_total": 283,
+          "yoy_pct": 1.8
         },
         "ytd": {
-          "through_iso_week": 46,
+          "through_iso_week": 47,
           "year": 2026,
-          "total": 3227,
-          "prior_year_total": 3230,
-          "yoy_pct": -0.1,
-          "weeks_covered": 46,
-          "prior_weeks_covered": 46
+          "total": 3291,
+          "prior_year_total": 3286,
+          "yoy_pct": 0.2,
+          "weeks_covered": 47,
+          "prior_weeks_covered": 47
         }
       },
       "8": {
         "latest_week": {
-          "week_start": "2026-11-12",
-          "week_end": "2026-11-18",
-          "iso_week": 46,
-          "count": 34,
-          "prior_year_count": 53,
-          "yoy_pct": -35.8
+          "week_start": "2026-11-19",
+          "week_end": "2026-11-25",
+          "iso_week": 47,
+          "count": 37,
+          "prior_year_count": 49,
+          "yoy_pct": -24.5
         },
         "trailing_4wk": {
           "weeks": [
-            "2026-W43",
             "2026-W44",
             "2026-W45",
-            "2026-W46"
+            "2026-W46",
+            "2026-W47"
           ],
-          "total": 154,
-          "prior_year_total": 176,
-          "yoy_pct": -12.5
+          "total": 148,
+          "prior_year_total": 189,
+          "yoy_pct": -21.7
         },
         "ytd": {
-          "through_iso_week": 46,
+          "through_iso_week": 47,
           "year": 2026,
-          "total": 2088,
-          "prior_year_total": 2050,
-          "yoy_pct": 1.9,
-          "weeks_covered": 46,
-          "prior_weeks_covered": 46
+          "total": 2125,
+          "prior_year_total": 2099,
+          "yoy_pct": 1.2,
+          "weeks_covered": 47,
+          "prior_weeks_covered": 47
         }
       },
       "9": {
         "latest_week": {
-          "week_start": "2026-11-12",
-          "week_end": "2026-11-18",
-          "iso_week": 46,
-          "count": 58,
-          "prior_year_count": 62,
-          "yoy_pct": -6.5
+          "week_start": "2026-11-19",
+          "week_end": "2026-11-25",
+          "iso_week": 47,
+          "count": 46,
+          "prior_year_count": 43,
+          "yoy_pct": 7.0
         },
         "trailing_4wk": {
           "weeks": [
-            "2026-W43",
             "2026-W44",
             "2026-W45",
-            "2026-W46"
+            "2026-W46",
+            "2026-W47"
           ],
-          "total": 218,
-          "prior_year_total": 222,
-          "yoy_pct": -1.8
+          "total": 216,
+          "prior_year_total": 203,
+          "yoy_pct": 6.4
         },
         "ytd": {
-          "through_iso_week": 46,
+          "through_iso_week": 47,
           "year": 2026,
-          "total": 2542,
-          "prior_year_total": 2645,
-          "yoy_pct": -3.9,
-          "weeks_covered": 46,
-          "prior_weeks_covered": 46
+          "total": 2588,
+          "prior_year_total": 2688,
+          "yoy_pct": -3.7,
+          "weeks_covered": 47,
+          "prior_weeks_covered": 47
         }
       },
       "10": {
         "latest_week": {
-          "week_start": "2026-11-12",
-          "week_end": "2026-11-18",
-          "iso_week": 46,
-          "count": 52,
-          "prior_year_count": 71,
-          "yoy_pct": -26.8
+          "week_start": "2026-11-19",
+          "week_end": "2026-11-25",
+          "iso_week": 47,
+          "count": 64,
+          "prior_year_count": 66,
+          "yoy_pct": -3.0
         },
         "trailing_4wk": {
           "weeks": [
-            "2026-W43",
             "2026-W44",
             "2026-W45",
-            "2026-W46"
+            "2026-W46",
+            "2026-W47"
           ],
-          "total": 251,
-          "prior_year_total": 269,
-          "yoy_pct": -6.7
+          "total": 259,
+          "prior_year_total": 263,
+          "yoy_pct": -1.5
         },
         "ytd": {
-          "through_iso_week": 46,
+          "through_iso_week": 47,
           "year": 2026,
-          "total": 2977,
-          "prior_year_total": 3050,
+          "total": 3041,
+          "prior_year_total": 3116,
           "yoy_pct": -2.4,
-          "weeks_covered": 46,
-          "prior_weeks_covered": 46
+          "weeks_covered": 47,
+          "prior_weeks_covered": 47
         }
       },
       "11": {
         "latest_week": {
-          "week_start": "2026-11-12",
-          "week_end": "2026-11-18",
-          "iso_week": 46,
-          "count": 104,
-          "prior_year_count": 84,
-          "yoy_pct": 23.8
+          "week_start": "2026-11-19",
+          "week_end": "2026-11-25",
+          "iso_week": 47,
+          "count": 95,
+          "prior_year_count": 92,
+          "yoy_pct": 3.3
         },
         "trailing_4wk": {
           "weeks": [
-            "2026-W43",
             "2026-W44",
             "2026-W45",
-            "2026-W46"
+            "2026-W46",
+            "2026-W47"
           ],
-          "total": 405,
-          "prior_year_total": 398,
-          "yoy_pct": 1.8
+          "total": 407,
+          "prior_year_total": 387,
+          "yoy_pct": 5.2
         },
         "ytd": {
-          "through_iso_week": 46,
+          "through_iso_week": 47,
           "year": 2026,
-          "total": 4719,
-          "prior_year_total": 4770,
-          "yoy_pct": -1.1,
-          "weeks_covered": 46,
-          "prior_weeks_covered": 46
+          "total": 4814,
+          "prior_year_total": 4862,
+          "yoy_pct": -1.0,
+          "weeks_covered": 47,
+          "prior_weeks_covered": 47
         }
       }
     },
@@ -1234,12 +1236,12 @@
     "yoy_note": "True YoY appears once a snapshot through 2025-10-31 exists; snapshots are saved monthly from 2026-08-31."
   },
   "news": {
-    "new_items_7d": 9,
+    "new_items_7d": 0,
     "by_category": {
       "strata": 0,
-      "volumes": 6,
-      "opo_regulation": 3,
-      "competitors": 1,
+      "volumes": 0,
+      "opo_regulation": 0,
+      "competitors": 0,
       "tech_logistics": 0,
       "analyst": 0,
       "opinion": 0
@@ -1289,22 +1291,22 @@
     "none_text": null,
     "fetched_at": "2026-11-30T04:00:04+00:00"
   },
-  "issue_line": null,
+  "issue_line": "Data issue: News: 5 keyword query(ies) failed (strata, volumes, opo_regulation, competitors, tech_logistics).",
   "bullets": [
     "Flying demand: est. organ-miles roughly flat (\u22120.8%) YTD: volume +3.8%, but est. avg distance \u22124.5% (lung \u22127.0%, liver \u22123.5%, heart \u22121.3%).",
-    "Volumes: Heart + liver + lung (Strata's core flying organs) fell 0.3% over the last 4 weeks vs. last year; by organ, heart and kidney fell 6.4% and 4.7%; liver and lung were roughly flat (+1.4%, +1.4%).",
-    "Quarter: Q3 heart+liver+lung \u25b2 5.2% YoY; \u25bc 5.8% vs Q2 (typical Q2\u2192Q3: \u25bc 4.2%); Q4 to date \u25bc 1.0% YoY.",
-    "Donors: Deceased donors recovered fell 0.7% over the last 4 weeks vs. last year, and 20.5% of recovered organs have been discarded so far this year (19.7% a year earlier). DCD donors are 53.8% of deceased donors so far this year, up from 49.2% in 2025.",
-    "Waitlist: Heart+liver+lung waitlist additions were roughly flat (-0.3%) over the last 4 weeks vs. last year; by organ, heart, lung and kidney fell 5.7%, 4.3% and 2.3%; liver rose 2.9%.",
-    "Regions: biggest moves over the last 4 weeks vs. last year: Northwest (Region 6) \u25b2 14.3%, Central Plains (Region 8) \u25bc 12.5%, South Central (Region 4) \u25bc 9.9%."
+    "Volumes: Heart + liver + lung (Strata's core flying organs) fell 0.8% over the last 4 weeks vs. last year; by organ, heart and kidney fell 4.2% and 3.3%; liver was roughly flat (-0.8%); lung rose 2.8%.",
+    "Quarter: Q3 heart+liver+lung \u25b2 5.2% YoY; \u25bc 5.8% vs Q2 (typical Q2\u2192Q3: \u25bc 4.2%); Q4 to date \u25bc 1.5% YoY.",
+    "Donors: Deceased donors recovered fell 1.9% over the last 4 weeks vs. last year, and 20.5% of recovered organs have been discarded so far this year (19.7% a year earlier). DCD donors are 53.8% of deceased donors so far this year, up from 49.2% in 2025.",
+    "Waitlist: Heart+liver+lung waitlist additions rose (+5.1%) over the last 4 weeks vs. last year; by organ, heart and kidney fell 2.4% and 2.2%; liver and lung rose 8.2% and 4.7%.",
+    "Regions: biggest moves over the last 4 weeks vs. last year: Northwest (Region 6) \u25b2 23.5%, New England (Region 1) \u25bc 21.7%, Central Plains (Region 8) \u25bc 21.7%."
   ],
   "this_week": [
     "Flying demand: est. organ-miles roughly flat (\u22120.8%) YTD: volume +3.8%, but est. avg distance \u22124.5% (lung \u22127.0%, liver \u22123.5%, heart \u22121.3%).",
-    "Volumes: Heart + liver + lung (Strata's core flying organs) fell 0.3% over the last 4 weeks vs. last year; by organ, heart and kidney fell 6.4% and 4.7%; liver and lung were roughly flat (+1.4%, +1.4%).",
-    "Quarter: Q3 heart+liver+lung \u25b2 5.2% YoY; \u25bc 5.8% vs Q2 (typical Q2\u2192Q3: \u25bc 4.2%); Q4 to date \u25bc 1.0% YoY.",
-    "Donors: Deceased donors recovered fell 0.7% over the last 4 weeks vs. last year, and 20.5% of recovered organs have been discarded so far this year (19.7% a year earlier). DCD donors are 53.8% of deceased donors so far this year, up from 49.2% in 2025.",
-    "Waitlist: Heart+liver+lung waitlist additions were roughly flat (-0.3%) over the last 4 weeks vs. last year; by organ, heart, lung and kidney fell 5.7%, 4.3% and 2.3%; liver rose 2.9%.",
-    "Regions: biggest moves over the last 4 weeks vs. last year: Northwest (Region 6) \u25b2 14.3%, Central Plains (Region 8) \u25bc 12.5%, South Central (Region 4) \u25bc 9.9%."
+    "Volumes: Heart + liver + lung (Strata's core flying organs) fell 0.8% over the last 4 weeks vs. last year; by organ, heart and kidney fell 4.2% and 3.3%; liver was roughly flat (-0.8%); lung rose 2.8%.",
+    "Quarter: Q3 heart+liver+lung \u25b2 5.2% YoY; \u25bc 5.8% vs Q2 (typical Q2\u2192Q3: \u25bc 4.2%); Q4 to date \u25bc 1.5% YoY.",
+    "Donors: Deceased donors recovered fell 1.9% over the last 4 weeks vs. last year, and 20.5% of recovered organs have been discarded so far this year (19.7% a year earlier). DCD donors are 53.8% of deceased donors so far this year, up from 49.2% in 2025.",
+    "Waitlist: Heart+liver+lung waitlist additions rose (+5.1%) over the last 4 weeks vs. last year; by organ, heart and kidney fell 2.4% and 2.2%; liver and lung rose 8.2% and 4.7%.",
+    "Regions: biggest moves over the last 4 weeks vs. last year: Northwest (Region 6) \u25b2 23.5%, New England (Region 1) \u25bc 21.7%, Central Plains (Region 8) \u25bc 21.7%."
   ],
   "this_week_items": [
     {
@@ -1315,43 +1317,43 @@
     },
     {
       "label": "Volumes",
-      "text": "Heart + liver + lung (Strata's core flying organs) fell 0.3% over the last 4 weeks vs. last year; by organ, heart and kidney fell 6.4% and 4.7%; liver and lung were roughly flat (+1.4%, +1.4%).",
-      "through": "Nov 18, 2026",
+      "text": "Heart + liver + lung (Strata's core flying organs) fell 0.8% over the last 4 weeks vs. last year; by organ, heart and kidney fell 4.2% and 3.3%; liver was roughly flat (-0.8%); lung rose 2.8%.",
+      "through": "Nov 25, 2026",
       "page": true
     },
     {
       "label": "Quarter",
-      "text": "Q3 heart+liver+lung \u25b2 5.2% YoY; \u25bc 5.8% vs Q2 (typical Q2\u2192Q3: \u25bc 4.2%); Q4 to date \u25bc 1.0% YoY.",
+      "text": "Q3 heart+liver+lung \u25b2 5.2% YoY; \u25bc 5.8% vs Q2 (typical Q2\u2192Q3: \u25bc 4.2%); Q4 to date \u25bc 1.5% YoY.",
       "through": "Sep 30, 2026",
       "page": true
     },
     {
       "label": "Donors",
-      "text": "Deceased donors recovered fell 0.7% over the last 4 weeks vs. last year, and 20.5% of recovered organs have been discarded so far this year (19.7% a year earlier). DCD donors are 53.8% of deceased donors so far this year, up from 49.2% in 2025.",
-      "through": "Nov 11, 2026",
+      "text": "Deceased donors recovered fell 1.9% over the last 4 weeks vs. last year, and 20.5% of recovered organs have been discarded so far this year (19.7% a year earlier). DCD donors are 53.8% of deceased donors so far this year, up from 49.2% in 2025.",
+      "through": "Nov 18, 2026",
       "page": true
     },
     {
       "label": "Waitlist",
-      "text": "Heart+liver+lung waitlist additions were roughly flat (-0.3%) over the last 4 weeks vs. last year; by organ, heart, lung and kidney fell 5.7%, 4.3% and 2.3%; liver rose 2.9%.",
-      "through": "Nov 18, 2026",
+      "text": "Heart+liver+lung waitlist additions rose (+5.1%) over the last 4 weeks vs. last year; by organ, heart and kidney fell 2.4% and 2.2%; liver and lung rose 8.2% and 4.7%.",
+      "through": "Nov 25, 2026",
       "page": true
     },
     {
       "label": "Regions",
-      "text": "biggest moves over the last 4 weeks vs. last year: Northwest (Region 6) \u25b2 14.3%, Central Plains (Region 8) \u25bc 12.5%, South Central (Region 4) \u25bc 9.9%.",
-      "through": "Nov 18, 2026",
+      "text": "biggest moves over the last 4 weeks vs. last year: Northwest (Region 6) \u25b2 23.5%, New England (Region 1) \u25bc 21.7%, Central Plains (Region 8) \u25bc 21.7%.",
+      "through": "Nov 25, 2026",
       "page": true
     },
     {
       "label": "Signals",
-      "text": "Volumes flat for heart+liver+lung, liver and lung; down for heart and kidney \u00b7 Long trips (251+ NM) flat for heart and kidney; shorter for liver and lung \u00b7 DCD share rising \u00b7 Discard rate rising.",
+      "text": "Volumes flat for heart+liver+lung and liver; down for heart and kidney; up for lung \u00b7 Long trips (251+ NM) flat for heart and kidney; shorter for liver and lung \u00b7 DCD share rising \u00b7 Discard rate rising.",
       "through": null,
       "page": false
     }
   ],
   "quarterly": {
-    "last_complete_day": "2026-11-18",
+    "last_complete_day": "2026-11-25",
     "organs": {
       "hll": {
         "quarter": "Q3 2026",
@@ -1390,12 +1392,12 @@
         "qtd": {
           "quarter": "Q4 2026",
           "start": "2026-10-01",
-          "through": "2026-11-18",
-          "days": 49,
-          "complete_weeks": 7,
-          "total": 2677.0,
-          "prior_year_total": 2705.0,
-          "yoy_pct": -1.0,
+          "through": "2026-11-25",
+          "days": 56,
+          "complete_weeks": 8,
+          "total": 3046.0,
+          "prior_year_total": 3092.0,
+          "yoy_pct": -1.5,
           "shown": true
         }
       },
@@ -1436,12 +1438,12 @@
         "qtd": {
           "quarter": "Q4 2026",
           "start": "2026-10-01",
-          "through": "2026-11-18",
-          "days": 49,
-          "complete_weeks": 7,
-          "total": 582.0,
-          "prior_year_total": 614.0,
-          "yoy_pct": -5.2,
+          "through": "2026-11-25",
+          "days": 56,
+          "complete_weeks": 8,
+          "total": 658.0,
+          "prior_year_total": 698.0,
+          "yoy_pct": -5.7,
           "shown": true
         }
       },
@@ -1482,12 +1484,12 @@
         "qtd": {
           "quarter": "Q4 2026",
           "start": "2026-10-01",
-          "through": "2026-11-18",
-          "days": 49,
-          "complete_weeks": 7,
-          "total": 1617.0,
-          "prior_year_total": 1591.0,
-          "yoy_pct": 1.6,
+          "through": "2026-11-25",
+          "days": 56,
+          "complete_weeks": 8,
+          "total": 1838.0,
+          "prior_year_total": 1827.0,
+          "yoy_pct": 0.6,
           "shown": true
         }
       },
@@ -1528,12 +1530,12 @@
         "qtd": {
           "quarter": "Q4 2026",
           "start": "2026-10-01",
-          "through": "2026-11-18",
-          "days": 49,
-          "complete_weeks": 7,
-          "total": 478.0,
-          "prior_year_total": 500.0,
-          "yoy_pct": -4.4,
+          "through": "2026-11-25",
+          "days": 56,
+          "complete_weeks": 8,
+          "total": 550.0,
+          "prior_year_total": 567.0,
+          "yoy_pct": -3.0,
           "shown": true
         }
       },
@@ -1574,12 +1576,12 @@
         "qtd": {
           "quarter": "Q4 2026",
           "start": "2026-10-01",
-          "through": "2026-11-18",
-          "days": 49,
-          "complete_weeks": 7,
-          "total": 2774.0,
-          "prior_year_total": 2892.0,
-          "yoy_pct": -4.1,
+          "through": "2026-11-25",
+          "days": 56,
+          "complete_weeks": 8,
+          "total": 3133.0,
+          "prior_year_total": 3296.0,
+          "yoy_pct": -4.9,
           "shown": true
         }
       }
@@ -1624,20 +1626,20 @@
     "note": "Est. organ-miles = transplants x estimated average distance. Distance is an estimate from OPTN distance bands (band midpoints), and compares the current year to date with the full prior year because OPTN's distance reports are annual; volume compares the same weeks."
   },
   "core_label": "Heart + liver + lung (Strata's core flying organs)",
-  "news_line": "9 new news items this week \u2014 Transplant volumes / donation 6, OPO & regulation 3, Competitors & industry 1.",
+  "news_line": "No new news items matched the keyword groups this week.",
   "markdown_lines": [
-    "*SRTA Transplant Tracker \u2014 week of Nov 30, 2026* \u00b7 SRTA $4.80 (\u25b2 5.3% 1-wk) \u00b7 TMDX $96.18 (\u25b2 12.8% 1-wk)",
+    "\u26a0\ufe0f Data issue: News: 5 keyword query(ies) failed (strata, volumes, opo_regulation, competitors, tech_logistics).",
+    "*SRTA Transplant Tracker \u2014 week of Dec 7, 2026* \u00b7 SRTA $4.84 (\u25b2 0.8% 1-wk) \u00b7 TMDX $98.37 (\u25b2 2.3% 1-wk)",
     "\u2022 *Flying demand:* est. organ-miles roughly flat (\u22120.8%) YTD: volume +3.8%, but est. avg distance \u22124.5% (lung \u22127.0%, liver \u22123.5%, heart \u22121.3%). (data through Oct 31, 2026)",
-    "\u2022 *Volumes:* Heart + liver + lung (Strata's core flying organs) fell 0.3% over the last 4 weeks vs. last year; by organ, heart and kidney fell 6.4% and 4.7%; liver and lung were roughly flat (+1.4%, +1.4%). (data through Nov 18, 2026)",
-    "\u2022 *Quarter:* Q3 heart+liver+lung \u25b2 5.2% YoY; \u25bc 5.8% vs Q2 (typical Q2\u2192Q3: \u25bc 4.2%); Q4 to date \u25bc 1.0% YoY. (data through Sep 30, 2026)",
-    "\u2022 *Donors:* Deceased donors recovered fell 0.7% over the last 4 weeks vs. last year, and 20.5% of recovered organs have been discarded so far this year (19.7% a year earlier). DCD donors are 53.8% of deceased donors so far this year, up from 49.2% in 2025. (data through Nov 11, 2026)",
-    "\u2022 *Waitlist:* Heart+liver+lung waitlist additions were roughly flat (-0.3%) over the last 4 weeks vs. last year; by organ, heart, lung and kidney fell 5.7%, 4.3% and 2.3%; liver rose 2.9%. (data through Nov 18, 2026)",
-    "\u2022 *Regions:* biggest moves over the last 4 weeks vs. last year: Northwest (Region 6) \u25b2 14.3%, Central Plains (Region 8) \u25bc 12.5%, South Central (Region 4) \u25bc 9.9%. (data through Nov 18, 2026)",
-    "\u2022 *Signals:* Volumes flat for heart+liver+lung, liver and lung; down for heart and kidney \u00b7 Long trips (251+ NM) flat for heart and kidney; shorter for liver and lung \u00b7 DCD share rising \u00b7 Discard rate rising.",
+    "\u2022 *Volumes:* Heart + liver + lung (Strata's core flying organs) fell 0.8% over the last 4 weeks vs. last year; by organ, heart and kidney fell 4.2% and 3.3%; liver was roughly flat (-0.8%); lung rose 2.8%. (data through Nov 25, 2026)",
+    "\u2022 *Quarter:* Q3 heart+liver+lung \u25b2 5.2% YoY; \u25bc 5.8% vs Q2 (typical Q2\u2192Q3: \u25bc 4.2%); Q4 to date \u25bc 1.5% YoY. (data through Sep 30, 2026)",
+    "\u2022 *Donors:* Deceased donors recovered fell 1.9% over the last 4 weeks vs. last year, and 20.5% of recovered organs have been discarded so far this year (19.7% a year earlier). DCD donors are 53.8% of deceased donors so far this year, up from 49.2% in 2025. (data through Nov 18, 2026)",
+    "\u2022 *Waitlist:* Heart+liver+lung waitlist additions rose (+5.1%) over the last 4 weeks vs. last year; by organ, heart and kidney fell 2.4% and 2.2%; liver and lung rose 8.2% and 4.7%. (data through Nov 25, 2026)",
+    "\u2022 *Regions:* biggest moves over the last 4 weeks vs. last year: Northwest (Region 6) \u25b2 23.5%, New England (Region 1) \u25bc 21.7%, Central Plains (Region 8) \u25bc 21.7%. (data through Nov 25, 2026)",
+    "\u2022 *Signals:* Volumes flat for heart+liver+lung and liver; down for heart and kidney; up for lung \u00b7 Long trips (251+ NM) flat for heart and kidney; shorter for liver and lung \u00b7 DCD share rising \u00b7 Discard rate rising.",
     "*Top headlines:*",
     "  \u2013 <https://www.liveaction.org/news/extremely-disturbing-organ-donation-rules-living-people|'Extremely disturbing' organ donation rules allow harvesting from living people> (Live Action, Nov 27, 2026)",
     "  \u2013 <https://www.lifenews.com/2026/11/24/organ-procurement-organization-sues-to-force-family-to-donate-womans-organs/|Organ-Procurement Organization Sues to Force Family to Donate Woman\u2019s Organs> (LifeNews.com, Nov 24, 2026)",
-    "  \u2013 <https://www.liveaction.org/news/organ-procurement-company-sues-hospital-donation-wishes|Organ procurement company sues hospital to force donation against a family's wishes> (Live Action, Nov 27, 2026)",
     "Dashboard: https://emmania1.github.io/srta-transplant-tracker/"
   ]
 }
