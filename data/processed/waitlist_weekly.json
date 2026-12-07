@@ -2,7 +2,7 @@
   "title": "Weekly waitlist additions by organ (national)",
   "source": "OPTN metrics dashboard, Transplant Details > Download Data (insights.unos.org/OPTN-metrics), fetched by scripts/fetch_optn.py",
   "tag": "Live",
-  "ingested_at": "2026-12-07T04:17:03+00:00",
+  "ingested_at": "2026-12-07T18:36:28+00:00",
   "organs": {
     "all": [
       {
@@ -1221,7 +1221,7 @@
         "week": 18,
         "week_start": "2026-04-30",
         "week_end": "2026-05-06",
-        "count": 1647
+        "count": 1648
       },
       {
         "yr": 2026,
@@ -1305,7 +1305,7 @@
         "week": 30,
         "week_start": "2026-07-23",
         "week_end": "2026-07-29",
-        "count": 1621
+        "count": 1620
       },
       {
         "yr": 2026,
@@ -1417,7 +1417,7 @@
         "week": 46,
         "week_start": "2026-11-12",
         "week_end": "2026-11-18",
-        "count": 1642
+        "count": 1641
       },
       {
         "yr": 2026,
@@ -1425,6 +1425,13 @@
         "week_start": "2026-11-19",
         "week_end": "2026-11-25",
         "count": 1826
+      },
+      {
+        "yr": 2026,
+        "week": 48,
+        "week_start": "2026-11-26",
+        "week_end": "2026-12-02",
+        "count": 983
       }
     ],
     "heart": [
@@ -2848,6 +2855,13 @@
         "week_start": "2026-11-19",
         "week_end": "2026-11-25",
         "count": 136
+      },
+      {
+        "yr": 2026,
+        "week": 48,
+        "week_start": "2026-11-26",
+        "week_end": "2026-12-02",
+        "count": 79
       }
     ],
     "kidney": [
@@ -4067,7 +4081,7 @@
         "week": 18,
         "week_start": "2026-04-30",
         "week_end": "2026-05-06",
-        "count": 1129
+        "count": 1130
       },
       {
         "yr": 2026,
@@ -4151,7 +4165,7 @@
         "week": 30,
         "week_start": "2026-07-23",
         "week_end": "2026-07-29",
-        "count": 1074
+        "count": 1073
       },
       {
         "yr": 2026,
@@ -4263,7 +4277,7 @@
         "week": 46,
         "week_start": "2026-11-12",
         "week_end": "2026-11-18",
-        "count": 1089
+        "count": 1088
       },
       {
         "yr": 2026,
@@ -4271,6 +4285,13 @@
         "week_start": "2026-11-19",
         "week_end": "2026-11-25",
         "count": 1174
+      },
+      {
+        "yr": 2026,
+        "week": 48,
+        "week_start": "2026-11-26",
+        "week_end": "2026-12-02",
+        "count": 666
       }
     ],
     "liver": [
@@ -5694,6 +5715,13 @@
         "week_start": "2026-11-19",
         "week_end": "2026-11-25",
         "count": 392
+      },
+      {
+        "yr": 2026,
+        "week": 48,
+        "week_start": "2026-11-26",
+        "week_end": "2026-12-02",
+        "count": 173
       }
     ],
     "lung": [
@@ -7117,6 +7145,13 @@
         "week_start": "2026-11-19",
         "week_end": "2026-11-25",
         "count": 109
+      },
+      {
+        "yr": 2026,
+        "week": 48,
+        "week_start": "2026-11-26",
+        "week_end": "2026-12-02",
+        "count": 56
       }
     ],
     "hll": [
@@ -8540,24 +8575,31 @@
         "week_start": "2026-11-19",
         "week_end": "2026-11-25",
         "count": 637
+      },
+      {
+        "yr": 2026,
+        "week": 48,
+        "week_start": "2026-11-26",
+        "week_end": "2026-12-02",
+        "count": 308
       }
     ]
   },
   "excluded_incomplete_weeks": {
     "all": [
-      "2026-W48"
+      "2026-W49"
     ],
     "heart": [
-      "2026-W48"
+      "2026-W49"
     ],
     "kidney": [
-      "2026-W48"
+      "2026-W49"
     ],
     "liver": [
-      "2026-W48"
+      "2026-W49"
     ],
     "lung": [
-      "2026-W48"
+      "2026-W49"
     ]
   },
   "raw_file": "2026-12-07_optn_metrics_wl_weekly_lung.csv, 2026-12-07_optn_metrics_wl_weekly_liver.csv, 2026-12-07_optn_metrics_wl_weekly_kidney.csv, 2026-12-07_optn_metrics_wl_weekly_heart.csv, 2026-12-07_optn_metrics_wl_weekly_all.csv",

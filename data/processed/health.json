@@ -1,9 +1,7 @@
 {
-  "checked_at": "2026-12-07T04:17:03+00:00",
-  "ok": false,
-  "issues": [
-    "News: 5 keyword query(ies) failed (strata, volumes, opo_regulation, competitors, tech_logistics)."
-  ],
+  "checked_at": "2026-12-07T18:36:29+00:00",
+  "ok": true,
+  "issues": [],
   "notices": [],
   "thresholds": {
     "_note": "Fetcher health thresholds. A breach shows a warning banner on the page and a 'Data issue:' line at the top of summary/latest.md. The page keeps showing the last good data.",

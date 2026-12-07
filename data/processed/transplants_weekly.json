@@ -2,7 +2,7 @@
   "title": "Weekly deceased-donor transplants by organ",
   "source": "OPTN metrics dashboard, Transplant Details > Download Data (insights.unos.org/OPTN-metrics), fetched by scripts/fetch_optn.py",
   "tag": "Live",
-  "ingested_at": "2026-12-07T04:17:03+00:00",
+  "ingested_at": "2026-12-07T18:36:28+00:00",
   "organs": {
     "all": [
       {
@@ -1242,14 +1242,14 @@
         "week": 21,
         "week_start": "2026-05-21",
         "week_end": "2026-05-27",
-        "count": 939
+        "count": 938
       },
       {
         "yr": 2026,
         "week": 22,
         "week_start": "2026-05-28",
         "week_end": "2026-06-03",
-        "count": 907
+        "count": 908
       },
       {
         "yr": 2026,
@@ -1417,7 +1417,7 @@
         "week": 46,
         "week_start": "2026-11-12",
         "week_end": "2026-11-18",
-        "count": 781
+        "count": 779
       },
       {
         "yr": 2026,
@@ -1425,6 +1425,13 @@
         "week_start": "2026-11-19",
         "week_end": "2026-11-25",
         "count": 730
+      },
+      {
+        "yr": 2026,
+        "week": 48,
+        "week_start": "2026-11-26",
+        "week_end": "2026-12-02",
+        "count": 635
       }
     ],
     "heart": [
@@ -2840,7 +2847,7 @@
         "week": 46,
         "week_start": "2026-11-12",
         "week_end": "2026-11-18",
-        "count": 81
+        "count": 80
       },
       {
         "yr": 2026,
@@ -2848,6 +2855,13 @@
         "week_start": "2026-11-19",
         "week_end": "2026-11-25",
         "count": 76
+      },
+      {
+        "yr": 2026,
+        "week": 48,
+        "week_start": "2026-11-26",
+        "week_end": "2026-12-02",
+        "count": 68
       }
     ],
     "kidney": [
@@ -4088,14 +4102,14 @@
         "week": 21,
         "week_start": "2026-05-21",
         "week_end": "2026-05-27",
-        "count": 473
+        "count": 472
       },
       {
         "yr": 2026,
         "week": 22,
         "week_start": "2026-05-28",
         "week_end": "2026-06-03",
-        "count": 464
+        "count": 465
       },
       {
         "yr": 2026,
@@ -4271,6 +4285,13 @@
         "week_start": "2026-11-19",
         "week_end": "2026-11-25",
         "count": 359
+      },
+      {
+        "yr": 2026,
+        "week": 48,
+        "week_start": "2026-11-26",
+        "week_end": "2026-12-02",
+        "count": 313
       }
     ],
     "liver": [
@@ -5694,6 +5715,13 @@
         "week_start": "2026-11-19",
         "week_end": "2026-11-25",
         "count": 221
+      },
+      {
+        "yr": 2026,
+        "week": 48,
+        "week_start": "2026-11-26",
+        "week_end": "2026-12-02",
+        "count": 193
       }
     ],
     "lung": [
@@ -7109,7 +7137,7 @@
         "week": 46,
         "week_start": "2026-11-12",
         "week_end": "2026-11-18",
-        "count": 69
+        "count": 68
       },
       {
         "yr": 2026,
@@ -7117,6 +7145,13 @@
         "week_start": "2026-11-19",
         "week_end": "2026-11-25",
         "count": 72
+      },
+      {
+        "yr": 2026,
+        "week": 48,
+        "week_start": "2026-11-26",
+        "week_end": "2026-12-02",
+        "count": 59
       }
     ],
     "hll": [
@@ -8532,7 +8567,7 @@
         "week": 46,
         "week_start": "2026-11-12",
         "week_end": "2026-11-18",
-        "count": 380
+        "count": 378
       },
       {
         "yr": 2026,
@@ -8540,24 +8575,31 @@
         "week_start": "2026-11-19",
         "week_end": "2026-11-25",
         "count": 369
+      },
+      {
+        "yr": 2026,
+        "week": 48,
+        "week_start": "2026-11-26",
+        "week_end": "2026-12-02",
+        "count": 320
       }
     ]
   },
   "excluded_incomplete_weeks": {
     "all": [
-      "2026-W48"
+      "2026-W49"
     ],
     "heart": [
-      "2026-W48"
+      "2026-W49"
     ],
     "kidney": [
-      "2026-W48"
+      "2026-W49"
     ],
     "liver": [
-      "2026-W48"
+      "2026-W49"
     ],
     "lung": [
-      "2026-W48"
+      "2026-W49"
     ]
   },
   "raw_file": "2026-12-07_optn_metrics_tx_weekly_deceased_all.csv, 2026-12-07_optn_metrics_tx_weekly_deceased_heart.csv, 2026-12-07_optn_metrics_tx_weekly_deceased_kidney.csv, 2026-12-07_optn_metrics_tx_weekly_deceased_liver.csv, 2026-12-07_optn_metrics_tx_weekly_deceased_lung.csv",

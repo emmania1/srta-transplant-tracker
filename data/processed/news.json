@@ -1,7 +1,7 @@
 {
   "source": "Google News RSS search (news.google.com/rss/search)",
   "tag": "Live",
-  "fetched_at": "2026-11-30T04:00:04+00:00",
+  "fetched_at": "2026-12-07T18:34:12+00:00",
   "lookback_days": 90,
   "groups": [
     {
@@ -38,14 +38,120 @@
       "label": "Opinion"
     }
   ],
-  "errors": [
-    "strata: HTTP Error 503: Service Unavailable",
-    "volumes: HTTP Error 503: Service Unavailable",
-    "opo_regulation: HTTP Error 503: Service Unavailable",
-    "competitors: HTTP Error 503: Service Unavailable",
-    "tech_logistics: HTTP Error 503: Service Unavailable"
-  ],
+  "errors": [],
   "items": [
+    {
+      "headline": "Senate Health Committee Approves Bill Requiring Organ Groups to Use Donors' Most Recent Status",
+      "source": "On New Jersey",
+      "date": "2026-12-07T14:28:23+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNHB1ZDdpWWJudi05Zmh4cjR3RlN4SVcxcjZjNHhIelFoZ3BxZGdMLTlSMU13T1VXRFZHb0sxUEpudmh2M0JZUU9BR2NmMkRRNURuVEpRSmJBYmVlX2lRLTZVQlZCZUlCc3YwUnU4MmNjM0x6VmlXMHZ0eHBMeWFJbjhCUUF5MXV6MWI1cTBvei1odkROSHFfTC1iOTRhcC1NOHJvN2ZJdnhzMERCc1oxV1FSMEs5UQ?oc=5",
+      "tags": [
+        "volumes"
+      ],
+      "first_seen": "2026-12-07T18:34:12+00:00"
+    },
+    {
+      "headline": "Adenosine-lidocaine cardioplegia impairs pig heart recovery before normothermic regional perfusion",
+      "source": "Bioengineer.org",
+      "date": "2026-12-07T07:32:04+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVTRyUHlNMXhrUXdfUnlVNDVlTTVMeGRyenlrSFlCZVFKaHU3SjY5azVuajhxWV9vSzdVZFVyQVUtck1CUmRyTlFzYUxoQ2c3TWRpb2l5Ykx2Ti16YUtFZlJ3MmhqYlZQQ3BTQUR2LTcwTGU0VEFrdW9RTmVFbnRYNm5pNHBlOHNoU3lqZzNHa3FycGJEV0dvTXptZy1YX1ROV1EzbFJDcm81WlNyTnJUUG5aa3VYOWM4bkR0Qms0Y3g?oc=5",
+      "tags": [
+        "volumes"
+      ],
+      "first_seen": "2026-12-07T18:34:12+00:00"
+    },
+    {
+      "headline": "TMDX Dec 2026 86.000 call (TMDX261224C00086000) Seasonal returns chart",
+      "source": "Yahoo Finance UK",
+      "date": "2026-12-06T23:37:35+00:00",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DN3BEWmVheFJPUm42ZkZQMlVGMmdEeUw1emdWYk90aVVTMmpPQ1pRVkZDZXRzaGwwTU1BNzNFR3VmdmF5OTFobm85TWVRWlAzWm5EWW1WcUZObmJ1M2FkVlBObkxGN1NZNkRqN3RPOGV3ZllXc1E?oc=5",
+      "tags": [
+        "competitors"
+      ],
+      "first_seen": "2026-12-07T18:34:12+00:00"
+    },
+    {
+      "headline": "Evidence Insufficient for Universal Transfer of Organ Donors to Centralized Care Units",
+      "source": "Bioengineer.org",
+      "date": "2026-12-06T22:06:49+00:00",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWFA5NzFXU0ZuX0h4S0VyYTZrVHp2R3ZzOV9JOFV0Q3pSaUwybzBNbWExY3ZGUnFGa3VwXzhPb2drbmplaHQ2Y3hiX20yYUNwRmhjZVZrdXh4dlJuYUkwcy1ORjByV1FCU2hKNjE1WGVvV3NXdUVsSTdod3ZBNG1NeU1WRXZWaFVRN2MwUEFlMkduTVhqVHFMS0haU2d3RXYzNFJzZEs1QTRFbUYwWC1aMg?oc=5",
+      "tags": [
+        "volumes"
+      ],
+      "first_seen": "2026-12-07T18:34:12+00:00"
+    },
+    {
+      "headline": "TransMedics Group Inc (8T8.DU) Seasonal returns chart",
+      "source": "Yahoo Finance Australia",
+      "date": "2026-12-04T17:14:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTeGZGaVd3UUxKZ3ZoLVUyYUZKcVpMeF9LbG1BbUtERm5tNVJKRF9wNDNlS2VCWUpnc0s4dDJ6b1ptRjlDZFl2UlFiWE1JQmMwaW4wSTFZeHZ3S3E0ek5CVDlFeDI?oc=5",
+      "tags": [
+        "competitors"
+      ],
+      "first_seen": "2026-12-07T18:34:12+00:00"
+    },
+    {
+      "headline": "TMDX Dec 2026 120.000 put (TMDX261218P00120000) Seasonal returns chart",
+      "source": "Yahoo Finance UK",
+      "date": "2026-12-04T16:22:20+00:00",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MTDVBdWJhVlZ2OHlMdW5jdWVMRDczZ2JyQmFCNi1OSjJrcmNFWThJZ3FIZExfV3BELUVxWm8zVlZhUnhTWGdEYVkwdlhhNnVWVEwtM2RZWG12S0NFa3ZxSlVhTmYwMDh5RTZjN2NnVkljX2VxR3c?oc=5",
+      "tags": [
+        "competitors"
+      ],
+      "first_seen": "2026-12-07T18:34:12+00:00"
+    },
+    {
+      "headline": "XVIVO Appoints Josefine Grane as New Chief Financial Officer",
+      "source": "Yahoo! Finance Canada",
+      "date": "2026-12-03T15:58:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdzV2dUlCSEx4cVNWb3o0UVEwYjhEbHJRQkdMV2NvQlliZVJNTWdTTXZfWkdqaEZQRk5wT3FVV0JqTzNzUmk5S19fQWREaEMwOVk0UTE0ZlNRLTVCSUZQNWxxWF81TnZ4WE1jdzBmMHpzXzdVY1h6MDhqMHZYQnFtYUllVzlCSks1WDUzZg?oc=5",
+      "tags": [
+        "competitors"
+      ],
+      "first_seen": "2026-12-07T18:34:12+00:00"
+    },
+    {
+      "headline": "LifeShare Records 274 Organ Donors in Oklahoma",
+      "source": "Wisevoter",
+      "date": "2026-12-02T16:06:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYmZJTG1TUFhZN2hyc1FnaUpFU3NRM1FVN0dkQUdfbm5xRVBhTk9hd20xUXJzM0FPa1VMTzJCWHExNzR0XzROUnBDdi1BeEF0bExLV2d6V2VQZ0lpMGVHX3dPVjdMVk1yclVNWjh1cmZYazAzbmRuX0F5Ti1zUV9QZmJtUnhYQjczd19iZ2dCRHE5Zw?oc=5",
+      "tags": [
+        "volumes"
+      ],
+      "first_seen": "2026-12-07T18:34:12+00:00"
+    },
+    {
+      "headline": "TransMedics Group, Inc. (TMDX) options chain",
+      "source": "Yahoo Finance UK",
+      "date": "2026-12-02T11:30:34+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU3Y0R3J4NUF5bm9DZnVKRUw1bGVCeEZqNFhrTU1LZVRzbWYyLWVQUDk2Tkhqb3Z1X0d2WS1IX0F6clZNVVRxYm0xNWJQdEZRY3pwOW5idVZ1LVNGRDYxV1JfOW16VkhMelhpVVQ5ZmxpN0VITm9yZlJHZnQ3SzBoV2U5U3ktRVI4QVlySEROZTNkQQ?oc=5",
+      "tags": [
+        "competitors"
+      ],
+      "first_seen": "2026-12-07T18:34:12+00:00"
+    },
+    {
+      "headline": "TMDX: 2027 growth catalysts span heart, lung, kidney and Europe, with long-term margins targeted near 30%",
+      "source": "TradingView",
+      "date": "2026-12-01T22:42:47+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPU29vak1wbmlUZ0F4LXZNazRKeWQ1TkJQLWlIMDU0RVRwQktrLTR5UDNpbVBqRE5zRVlWMERFSUpxaGxqM2pFUi1keHRQdjk1NWV3TkhOaFZhX0VqNXFmckRBU1RCTkpQV1B4U2hRbTBQV1g1U2RLZTZsc0RaRjVzUFJ5UjRIdFJ3dGtocElRaFVyM1Vtd2ZEcENjdEJnV0hac296LTlST3drVGp5bk43YVUtS3ZOV1RaN1p2akxjb3VTZEZtMXczckZfZmdlZmlHb1NuUW15UlVaY0hJY3dDa0V3RjJob0R0SXItVlZyRDRlZkdsNTJJTFdnZVhhYnNRREtibzgwMlRDTlNoSVNNR2gxV0RJZw?oc=5",
+      "tags": [
+        "competitors"
+      ],
+      "first_seen": "2026-12-07T18:34:12+00:00"
+    },
+    {
+      "headline": "Strata critical medical co-CEO buys $25k in company stock",
+      "source": "Investing.com Canada",
+      "date": "2026-12-01T14:11:31+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTEZRTlhkYTBoS3M0ZWJaUTBIem5QVmd0QVg5Y2p4S1pKMFM4d0V5R19pT0UxSERvbTFseTlWektuM2I1MkZ2d1FIV3VnRFFkemgyczdXUHFuMHpKOHhwM0htNlQ2eVZaVjZvZWJjVG84aUFibUxoc0phVnM3d1VhX0Fsdl94blQ0dHpCQzhlQnR2UzBKbUpJUlRKVmh6a3NPWlpsWWY0NHlnRHc4dW13bXIwa1FheVU?oc=5",
+      "tags": [
+        "strata"
+      ],
+      "first_seen": "2026-12-07T18:34:12+00:00",
+      "publisher_url": null,
+      "resolve_error": "HTTP Error 429: Too Many Requests"
+    },
     {
       "headline": "Organ procurement company sues hospital to force donation against a family's wishes",
       "source": "Live Action",
@@ -204,6 +310,16 @@
       "publisher_url": "https://www.marketscreener.com/news/spouse-of-xvivo-perfusion-board-member-buys-shares-for-sek0-25m-ce785ed3d98cff23"
     },
     {
+      "headline": "The US Transplant System Is Struggling, and This New Proposal Won't Help",
+      "source": "Townhall",
+      "date": "2026-11-18T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2o4YjZFTDhjdGx4Sy1LeFB5dGJ0SUZjY0JHUzlSZXFXT0pPWlRCcG9lSERQb21IVEt3SkRHLTZ4NU5tUU1ZWVRNOTVfTC0wWjdzeUVhd0hMbWtTMGlKdUtCWEhSX0FsQ1AzMktZN0tuaWdnNWJFS3dMLXNtN1lIaGctZFJ4R0VxcTRvSw?oc=5",
+      "tags": [
+        "volumes"
+      ],
+      "first_seen": "2026-12-07T18:34:12+00:00"
+    },
+    {
       "headline": "TransMedics at Jefferies healthcare conference: growth runway expands",
       "source": "Investing.com",
       "date": "2026-11-17T13:03:08+00:00",
@@ -253,7 +369,8 @@
       "date": "2026-11-14T02:20:23+00:00",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSmRHM2RpWEZFMnh5b2pTMFplYmFIQTB1Vm0zR2c1VmRfclVCUkpQTGREeWJnci1ONTNsNVh0NXBqdk0yMzBkeGZPYlpWVUhmRGQ4blF6dUZvTno4VWFFREJkS3M3WWg0TWdXal92QUtudmxVRVowazBwLVVUUnFjSnFhb1Y4SlVVSms4QXgteFJKb2xzaENVQ04xNGNFcXlTekNPX0FDRXFxWC1WUmJHQUpOb3NFVElWQ0FtaVFhUFNxVVo3RjFtdC1Raw?oc=5",
       "tags": [
-        "opo_regulation"
+        "opo_regulation",
+        "volumes"
       ],
       "first_seen": "2026-11-16T02:36:45+00:00",
       "publisher_url": "https://www.aamc.org/advocacy-policy/washington-highlights/cms-finalizes-changes-organ-procurement-organization-conditions-coverage"
@@ -525,6 +642,16 @@
       "publisher_url": "https://www.benzinga.com/trading-ideas/movers/26/11/62988477/moderna-jfrog-transmedics-ubiquiti-and-other-big-stocks-moving-higher-on-friday"
     },
     {
+      "headline": "TransMedics Group Q3 Earnings Call Highlights",
+      "source": "TradingView",
+      "date": "2026-11-06T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ1FfNlVaSW9uSnFMY3VQN1FZWkNDT1pXc21vb2dmNzRPSXB4Z0U0QTdjZUpfZnFBMGlHR2ZfN09JMXF3WlNzeGxHOUNQWlJmajdDQllDRGNCRnB6NzFPQzlBMF9wRTNFSVQzMFJhOVR5T3NXLVpQM2Nfdlg2c2FlSkNRdFJ0NGFLTnZoc2h3T1A3MHUyVEJweWRyS3VTYjJKOVp2a0F0VTRFdw?oc=5",
+      "tags": [
+        "competitors"
+      ],
+      "first_seen": "2026-12-07T18:34:12+00:00"
+    },
+    {
       "headline": "TransMedics (TMDX) Q3 2026 Earnings Call Transcript",
       "source": "The Globe and Mail",
       "date": "2026-11-06T06:49:10+00:00",
@@ -768,6 +895,16 @@
       "publisher_url": "https://www.medicaldaily.com/cms-rule-unsafe-organ-procurement-organizations-480731"
     },
     {
+      "headline": "Strata Critical Medical Reports Revenue Up 50%",
+      "source": "Wisevoter",
+      "date": "2026-11-03T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb1VjWi1OZ1ZTX3Y3R0RLNGR4eVlEUU80akhsbmM2OTFiUGpzeTFjTVNraEpTaTlZQURORUNMUFpJd2ZERS1YMXVZbmFYVFBUMVhINlVVS3E0a1lWblRDRVBxam5HMWNaelBhRmp2UVVLbl82OWI0dUhKV2FIM1V1NG5WMGRERDBa?oc=5",
+      "tags": [
+        "strata"
+      ],
+      "first_seen": "2026-12-07T18:34:12+00:00"
+    },
+    {
       "headline": "Earnings To Watch: Strata Critical Medical Inc (SRTA) Q3 2026 -- GF Value Sees 30% Upside",
       "source": "Yahoo Finance",
       "date": "2026-11-02T12:39:26+00:00",
@@ -843,6 +980,16 @@
       ],
       "first_seen": "2026-11-02T02:10:45+00:00",
       "publisher_url": "https://www.tradingview.com/news/tradingview:14a26f625d9f8:0-tmdx-q3-26-earnings-revenue-estimate-is-178-05m-usd/"
+    },
+    {
+      "headline": "TransMedics to Present at Upcoming Investor Conferences",
+      "source": "PR Newswire",
+      "date": "2026-10-29T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkxEZklIeVFXSzR3cVJGbkdtUEJQc28temx2RkZIb2lWNUwyRDJfZmsyMVJBVndpNmZxdTVla0V3X1ktRjJuR2QtYkpkTG1WU3huOGVXRTFDV1I0dUFfaDNDVEZveG95TV9kUUpFNElZWS1rMFhzeGM1RWRGdmFTSkQwWFlCUHdpQmh0aWF1d3hXTUNGUGVENldxMTdWUHU4TVVPcFpFQUc0N2Z1VUFjQw?oc=5",
+      "tags": [
+        "competitors"
+      ],
+      "first_seen": "2026-12-07T18:34:12+00:00"
     },
     {
       "headline": "TransMedics Faces A Margin Test As PAD Aviation And Kidney Spending Hit Results",
@@ -956,6 +1103,16 @@
       ],
       "first_seen": "2026-11-30T04:00:04+00:00",
       "publisher_url": "https://www.investing.com/news/company-news/transmedics-selects-gogo-connectivity-for-organ-transport-fleet-93CH-4975050"
+    },
+    {
+      "headline": "TransMedics selects Gogo Galileo HDX for organ transport",
+      "source": "AeroMorning.com",
+      "date": "2026-10-27T07:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdW5iYkU2MVo0RFh3WHRUR0sxS0pRN01iamdseDF0R1Y1ck1lbURVMWNGQzc4b2JOSXVEZTNOLUViLUswc1Vsc05wRjR3UGxMT3Q5SDBhZmxPTHd5NkFOcjJJd0tNUENnQkhKZUYtWHoxc2dZT2pfMGZJQ3U0c2VoYWFndm5LTDNFQVR0cA?oc=5",
+      "tags": [
+        "competitors"
+      ],
+      "first_seen": "2026-12-07T18:34:12+00:00"
     },
     {
       "headline": "HHS's Kidney Care Plan Puts Hospitals in the Spotlight: A Policy Playbook for Transplant Centers and Donor Hospitals",
@@ -1654,17 +1811,6 @@
       ],
       "first_seen": "2026-11-02T02:10:45+00:00",
       "publisher_url": "https://www.tradingview.com/news/seekingalpha:e8d512068094b:0-transmedics-appoints-new-finance-chief/"
-    },
-    {
-      "headline": "Eyewitness News Extra: Speaking with CEOs of Rebellion Group and XVIVO Scientific Animation",
-      "source": "WFSB",
-      "date": "2026-09-08T07:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObFZmLTB6XzdxM3l4OVdRNDdjNzlFM0FpQ29wdndKbDhONEZScXVtaVBGOG9jTV9JQ29sVzBsNTkwRmsxV043MklnX2V3WndfbmNTalYtS1lYamMxWjRTLTk4OC1xVlE0VThaelZjWG91VURkbkZuYlBZZEJveW5jV3NMOU9YSEYtbl9pNTZhcW5ncnRFa2lDZWF0eDRJb0E2SkNWbkV5bF9WQkstei1SMDJMa293b19mdHpfNTJZQQ?oc=5",
-      "tags": [
-        "competitors"
-      ],
-      "first_seen": "2026-10-19T00:55:57+00:00",
-      "publisher_url": "https://www.wfsb.com/video/2026/09/08/eyewitness-news-extra-speaking-with-ceos-rebellion-group-xvivo-scientific-animation/"
     }
   ]
 }

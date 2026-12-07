@@ -1,16 +1,12 @@
 {
   "source": "Yahoo Finance chart API (query1.finance.yahoo.com/v8/finance/chart)",
   "tag": "Live",
-  "fetched_at": "2026-12-07T04:05:31+00:00",
+  "fetched_at": "2026-12-07T18:34:11+00:00",
   "tickers": {
     "SRTA": {
       "status": "ok",
-      "fetched_at": "2026-12-07T04:05:31+00:00",
+      "fetched_at": "2026-12-07T18:34:11+00:00",
       "history": [
-        {
-          "date": "2026-06-05",
-          "close": 5.79
-        },
         {
           "date": "2026-06-08",
           "close": 5.87
@@ -514,17 +510,17 @@
         {
           "date": "2026-12-04",
           "close": 4.84
+        },
+        {
+          "date": "2026-12-07",
+          "close": 4.69
         }
       ]
     },
     "TMDX": {
       "status": "ok",
-      "fetched_at": "2026-12-07T04:05:31+00:00",
+      "fetched_at": "2026-12-07T18:34:11+00:00",
       "history": [
-        {
-          "date": "2026-06-05",
-          "close": 69.43
-        },
         {
           "date": "2026-06-08",
           "close": 71.14
@@ -1028,17 +1024,17 @@
         {
           "date": "2026-12-04",
           "close": 98.37
+        },
+        {
+          "date": "2026-12-07",
+          "close": 92.8725
         }
       ]
     },
     "JOBY": {
       "status": "ok",
-      "fetched_at": "2026-12-07T04:05:31+00:00",
+      "fetched_at": "2026-12-07T18:34:11+00:00",
       "history": [
-        {
-          "date": "2026-06-05",
-          "close": 9.55
-        },
         {
           "date": "2026-06-08",
           "close": 9.7
@@ -1542,6 +1538,10 @@
         {
           "date": "2026-12-04",
           "close": 3.74
+        },
+        {
+          "date": "2026-12-07",
+          "close": 3.655
         }
       ]
     }
