@@ -9,6 +9,7 @@ digest can count genuinely new items.
 import difflib
 import email.utils
 import json
+import random
 import re
 import sys
 import time
@@ -137,18 +138,31 @@ def make_filter(cfg):
     return keep
 
 
-def fetch_group(group, days):
+def fetch_group(group, days, sleep=time.sleep):
     out = []
-    for terms in group.get("queries") or [group["terms"]]:
+    for n, terms in enumerate(group.get("queries") or [group["terms"]]):
+        if n:  # pause between a group's own queries too
+            sleep(round(random.uniform(*QUERY_PAUSE), 1))
         out.extend(fetch_query(group, terms, days))
     return out
 
 
-RETRY_WAITS = (5, 20, 60)  # seconds between attempts on 429 / 5xx (Google News throttles shared CI IPs)
+# Back-off on HTTP 429 / 5xx. Google News throttles GitHub's shared runner IPs (Nov 30 and Dec 7 2026:
+# every attempt 503/429 for ~9 minutes), so waits are long and jittered so retries don't line up.
+RETRY_WAITS = (10, 30, 90)       # base seconds between attempts within one query
+JITTER = (0.75, 1.5)             # each wait is multiplied by a random factor in this range
+QUERY_PAUSE = (2.0, 5.0)         # seconds between consecutive RSS queries
+FINAL_PASS_PAUSE = 120           # base seconds before re-trying the groups that failed
+RSS_HEADERS = {**BROWSER_UA, "Accept": "application/rss+xml, application/xml;q=0.9, */*;q=0.8",
+               "Accept-Language": "en-US,en;q=0.9"}
 
 
-def get_with_retry(req, waits=RETRY_WAITS, sleep=time.sleep):
-    """GET with back-off on HTTP 429 and 5xx; other errors (and the last attempt's) are raised."""
+def jittered(base, rng=random):
+    return round(base * rng.uniform(*JITTER), 1)
+
+
+def get_with_retry(req, waits=RETRY_WAITS, sleep=time.sleep, rng=random):
+    """GET with jittered back-off on HTTP 429 and 5xx; other errors (and the last attempt's) are raised."""
     for i in range(len(waits) + 1):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
@@ -156,15 +170,53 @@ def get_with_retry(req, waits=RETRY_WAITS, sleep=time.sleep):
         except urllib.error.HTTPError as e:
             if i == len(waits) or not (e.code == 429 or 500 <= e.code < 600):
                 raise
-            print(f"  HTTP {e.code}; retrying in {waits[i]}s", file=sys.stderr)
-            sleep(waits[i])
+            wait = jittered(waits[i], rng)
+            print(f"  HTTP {e.code}; retrying in {wait}s", file=sys.stderr)
+            sleep(wait)
+
+
+def fetch_all_groups(groups, days, fetch=None, sleep=time.sleep, rng=random, final_pause=FINAL_PASS_PAUSE):
+    """Fetch every group; groups that still fail after their retries get one more try at the end of
+    the run (after a pause), and only then are recorded as errors. Returns (fresh_items, errors)."""
+    fetch = fetch or fetch_group
+    fresh, failed = [], []
+
+    def attempt(g, label=""):
+        try:
+            got = fetch(g, days)
+            print(f"{g['id']}: {len(got)} items{label}")
+            fresh.extend(got)
+            return None
+        except Exception as e:  # noqa: BLE001
+            print(f"{g['id']}: FAILED{label} {e}", file=sys.stderr)
+            return e
+
+    for n, g in enumerate(groups):
+        if n:
+            sleep(round(rng.uniform(*QUERY_PAUSE), 1))
+        err = attempt(g)
+        if err is not None:
+            failed.append(g)
+    errors = []
+    if failed:
+        wait = jittered(final_pause, rng)
+        print(f"Retrying {len(failed)} failed group(s) once more in {wait}s: "
+              + ", ".join(g["id"] for g in failed), file=sys.stderr)
+        sleep(wait)
+        for n, g in enumerate(failed):
+            if n:
+                sleep(round(rng.uniform(*QUERY_PAUSE), 1))
+            err = attempt(g, " (final retry)")
+            if err is not None:
+                errors.append(f"{g['id']}: {err}")
+    return fresh, errors
 
 
 def fetch_query(group, terms, days):
     q = f"({build_query(terms)}) when:{days}d"
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
         {"q": q, "hl": "en-US", "gl": "US", "ceid": "US:en"})
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (srta-tracker)"})
+    req = urllib.request.Request(url, headers=RSS_HEADERS)
     root = ET.fromstring(get_with_retry(req))
     items = []
     require = [s.lower() for s in group.get("require_any", [])]
@@ -227,16 +279,8 @@ def main():
     prev = json.loads(OUT.read_text()) if OUT.exists() else {"items": []}
     items = prev.get("items", [])
 
-    errors = []
-    fresh_all = []
-    for g in cfg["groups"]:
-        try:
-            got = fetch_group(g, days)
-            print(f"{g['id']}: {len(got)} items")
-            fresh_all.extend(got)
-        except Exception as e:  # noqa: BLE001
-            errors.append(f"{g['id']}: {e}")
-            print(f"{g['id']}: FAILED {e}", file=sys.stderr)
+    # A group that still fails keeps its last good items (merge below) and is reported in errors.
+    fresh_all, errors = fetch_all_groups(cfg["groups"], days)
 
     stamp = now.isoformat(timespec="seconds")
     for f in fresh_all:

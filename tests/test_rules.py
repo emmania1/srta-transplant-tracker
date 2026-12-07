@@ -78,6 +78,12 @@ class TestDigestHeadlines(unittest.TestCase):
 
 
 
+class FixedRng:
+    """Deterministic stand-in for random: uniform(a, b) always returns the lower bound."""
+    def uniform(self, a, b):
+        return a
+
+
 class TestNewsRetry(unittest.TestCase):
     def _err(self, code):
         import urllib.error
@@ -94,17 +100,90 @@ class TestNewsRetry(unittest.TestCase):
                 raise self._err(503)
             return io.BytesIO(b"<rss/>")
         with mock.patch("urllib.request.urlopen", fake_open):
-            self.assertEqual(fetch_news.get_with_retry("req", waits=(1, 2, 3), sleep=slept.append), b"<rss/>")
-        self.assertEqual((len(calls), slept), (3, [1, 2]))
+            out = fetch_news.get_with_retry("req", waits=(10, 30, 90), sleep=slept.append, rng=FixedRng())
+        self.assertEqual(out, b"<rss/>")
+        lo = fetch_news.JITTER[0]
+        self.assertEqual((len(calls), slept), (3, [10 * lo, 30 * lo]))
 
-    def test_404_not_retried(self):
+    def test_jitter_stays_in_range(self):
+        import random
+        rng = random.Random(7)
+        for base in (10, 30, 90):
+            for _ in range(50):
+                w = fetch_news.jittered(base, rng)
+                self.assertGreaterEqual(w, round(base * fetch_news.JITTER[0], 1))
+                self.assertLessEqual(w, round(base * fetch_news.JITTER[1], 1))
+
+    def test_429_retried_404_not(self):
         from unittest import mock
+        seen = []
 
         def fake_open(req, timeout):
+            seen.append(1)
             raise self._err(404)
         with mock.patch("urllib.request.urlopen", fake_open):
             with self.assertRaises(Exception):
-                fetch_news.get_with_retry("req", waits=(1,), sleep=lambda s: None)
+                fetch_news.get_with_retry("req", waits=(1,), sleep=lambda s: None, rng=FixedRng())
+        self.assertEqual(len(seen), 1)
+
+    def test_gives_up_after_all_waits(self):
+        from unittest import mock
+        seen = []
+
+        def fake_open(req, timeout):
+            seen.append(1)
+            raise self._err(503)
+        with mock.patch("urllib.request.urlopen", fake_open):
+            with self.assertRaises(Exception):
+                fetch_news.get_with_retry("req", waits=(1, 2, 3), sleep=lambda s: None, rng=FixedRng())
+        self.assertEqual(len(seen), 4)  # first try + 3 retries
+
+    def test_rss_request_uses_browser_user_agent(self):
+        from unittest import mock
+        captured = {}
+
+        def fake_get(req, *a, **k):
+            captured["ua"] = req.get_header("User-agent")
+            return b"<rss><channel/></rss>"
+        with mock.patch.object(fetch_news, "get_with_retry", fake_get):
+            fetch_news.fetch_query({"id": "x"}, ["TransMedics"], 90)
+        self.assertEqual(captured["ua"], fetch_news.BROWSER_UA["User-Agent"])
+
+
+class TestFetchAllGroups(unittest.TestCase):
+    groups = [{"id": "a"}, {"id": "b"}, {"id": "c"}]
+
+    def test_failed_group_recovers_in_final_pass(self):
+        tries = {"a": 0, "b": 0, "c": 0}
+
+        def fetch(g, days):
+            tries[g["id"]] += 1
+            if g["id"] == "b" and tries["b"] == 1:
+                raise RuntimeError("HTTP Error 503: Service Unavailable")
+            return [{"id": g["id"]}]
+        slept = []
+        fresh, errors = fetch_news.fetch_all_groups(self.groups, 90, fetch=fetch, sleep=slept.append, rng=FixedRng())
+        self.assertEqual(errors, [])
+        self.assertEqual(sorted(i["id"] for i in fresh), ["a", "b", "c"])
+        self.assertEqual(tries, {"a": 1, "b": 2, "c": 1})
+        # pauses between groups, then the jittered final-pass pause
+        q = fetch_news.QUERY_PAUSE[0]
+        self.assertEqual(slept, [q, q, fetch_news.FINAL_PASS_PAUSE * fetch_news.JITTER[0]])
+
+    def test_still_failing_group_recorded_as_error(self):
+        def fetch(g, days):
+            if g["id"] == "c":
+                raise RuntimeError("HTTP Error 503: Service Unavailable")
+            return [{"id": g["id"]}]
+        fresh, errors = fetch_news.fetch_all_groups(self.groups, 90, fetch=fetch, sleep=lambda s: None, rng=FixedRng())
+        self.assertEqual(errors, ["c: HTTP Error 503: Service Unavailable"])
+        self.assertEqual(sorted(i["id"] for i in fresh), ["a", "b"])
+
+    def test_no_final_pass_when_all_succeed(self):
+        slept = []
+        fresh, errors = fetch_news.fetch_all_groups(self.groups, 90, fetch=lambda g, d: [], sleep=slept.append, rng=FixedRng())
+        self.assertEqual(errors, [])
+        self.assertEqual(len(slept), 2)  # only the between-group pauses
 
 
 if __name__ == "__main__":
