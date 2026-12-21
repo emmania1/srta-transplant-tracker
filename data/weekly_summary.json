@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-14T10:35:20+00:00",
+  "generated_at": "2026-12-21T01:56:08+00:00",
   "price": {
-    "close": 4.8,
-    "date": "2026-12-11",
-    "week_ago_close": 4.84,
-    "week_ago_date": "2026-12-04",
-    "change_1w_pct": -0.8,
+    "close": 4.62,
+    "date": "2026-12-18",
+    "week_ago_close": 4.8,
+    "week_ago_date": "2026-12-11",
+    "change_1w_pct": -3.7,
     "stale": false
   },
   "prices": {
     "tickers": {
       "SRTA": {
-        "close": 4.8,
-        "date": "2026-12-11",
-        "week_ago_close": 4.84,
-        "week_ago_date": "2026-12-04",
-        "change_1w_pct": -0.8,
+        "close": 4.62,
+        "date": "2026-12-18",
+        "week_ago_close": 4.8,
+        "week_ago_date": "2026-12-11",
+        "change_1w_pct": -3.7,
         "stale": false
       },
       "TMDX": {
-        "close": 90.25,
-        "date": "2026-12-11",
-        "week_ago_close": 98.37,
-        "week_ago_date": "2026-12-04",
-        "change_1w_pct": -8.3,
+        "close": 94.51,
+        "date": "2026-12-18",
+        "week_ago_close": 90.25,
+        "week_ago_date": "2026-12-11",
+        "change_1w_pct": 4.7,
         "stale": false
       },
       "JOBY": {
-        "close": 3.67,
-        "date": "2026-12-11",
-        "week_ago_close": 3.74,
-        "week_ago_date": "2026-12-04",
-        "change_1w_pct": -1.9,
+        "close": 3.78,
+        "date": "2026-12-18",
+        "week_ago_close": 3.67,
+        "week_ago_date": "2026-12-11",
+        "change_1w_pct": 3.0,
         "stale": false
       }
     },
@@ -44,19 +44,14 @@
       "cap_source": "SRTA Q2 2026 10-Q (filed 2026-08-04): up to $35.0M additional consideration (cash or JOBY shares at Joby's election) + up to $10.0M indemnity holdbacks",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1779128/000162828026052256/srta-20260630.htm",
       "tag": "Manual",
-      "value": 8881400,
-      "value_week_ago": 9050800,
-      "change_1w_pct": -1.9,
-      "price_date": "2026-12-11"
+      "value": 9147600,
+      "value_week_ago": 8881400,
+      "change_1w_pct": 3.0,
+      "price_date": "2026-12-18"
     },
     "relative_3m": {
-      "base_date": "2026-09-11",
+      "base_date": "2026-09-18",
       "dates": [
-        "2026-09-11",
-        "2026-09-14",
-        "2026-09-15",
-        "2026-09-16",
-        "2026-09-17",
         "2026-09-18",
         "2026-09-21",
         "2026-09-22",
@@ -116,150 +111,159 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
       ],
       "SRTA": [
         100.0,
+        101.12,
+        102.62,
+        100.75,
+        98.69,
+        99.81,
+        97.94,
+        95.51,
+        95.69,
+        90.45,
+        88.58,
+        90.07,
+        88.95,
+        87.64,
+        83.71,
+        84.83,
+        85.02,
+        83.33,
+        80.15,
+        81.27,
+        85.02,
+        85.02,
+        87.83,
+        88.58,
+        88.2,
+        87.27,
+        89.14,
+        88.39,
+        89.14,
+        88.95,
+        83.15,
+        80.15,
+        83.15,
+        97.75,
+        98.5,
+        104.12,
+        113.3,
+        112.73,
+        112.55,
+        108.05,
         103.18,
-        101.83,
-        100.48,
-        103.56,
-        102.79,
-        103.95,
-        105.49,
-        103.56,
-        101.44,
-        102.6,
-        100.67,
-        98.17,
-        98.36,
-        92.97,
-        91.05,
-        92.59,
-        91.43,
-        90.09,
-        86.04,
-        87.2,
-        87.39,
-        85.66,
-        82.39,
-        83.54,
-        87.39,
-        87.39,
-        90.28,
-        91.05,
-        90.66,
-        89.7,
-        91.63,
-        90.86,
-        91.63,
-        91.43,
-        85.47,
-        82.39,
-        85.47,
-        100.48,
-        101.25,
-        107.03,
-        116.46,
-        115.88,
-        115.69,
-        111.07,
-        106.06,
-        104.33,
-        100.87,
-        95.48,
-        92.97,
-        87.78,
-        95.48,
-        92.11,
-        92.78,
-        92.4,
-        92.59,
-        100.48,
-        101.25,
-        99.9,
-        93.17,
-        89.32,
-        91.05,
-        91.82,
-        90.09,
-        92.4
+        101.5,
+        98.13,
+        92.88,
+        90.45,
+        85.39,
+        92.88,
+        89.61,
+        90.26,
+        89.89,
+        90.07,
+        97.75,
+        98.5,
+        97.19,
+        90.64,
+        86.89,
+        88.58,
+        89.33,
+        87.64,
+        89.89,
+        84.83,
+        84.83,
+        84.08,
+        87.45,
+        86.52
       ],
       "TMDX": [
         100.0,
-        104.48,
-        107.19,
-        106.55,
-        105.45,
-        105.16,
-        106.22,
-        107.17,
-        105.87,
-        102.09,
-        103.78,
+        101.01,
+        101.91,
         100.67,
-        102.3,
-        101.55,
-        95.69,
-        97.1,
-        100.99,
-        97.69,
+        97.08,
+        98.69,
+        95.73,
+        97.28,
+        96.56,
+        91.0,
+        92.33,
+        96.03,
+        92.9,
+        93.81,
+        91.41,
+        90.11,
+        90.45,
+        91.57,
+        87.39,
+        88.54,
+        81.9,
+        82.85,
+        86.5,
+        83.78,
+        83.38,
+        81.86,
+        81.73,
+        80.69,
+        77.41,
+        77.67,
+        76.36,
+        77.15,
+        77.92,
+        84.19,
+        79.82,
+        102.11,
+        108.53,
+        105.24,
+        106.47,
+        106.46,
+        105.74,
+        106.7,
+        108.67,
+        111.58,
+        108.79,
         98.65,
-        96.13,
-        94.76,
-        95.12,
-        96.29,
-        91.9,
-        93.11,
-        86.13,
-        87.13,
-        90.96,
-        88.1,
-        87.69,
-        86.08,
-        85.95,
-        84.85,
-        81.41,
-        81.67,
-        80.3,
-        81.13,
-        81.94,
-        88.53,
-        83.94,
-        107.37,
-        114.13,
-        110.67,
-        111.96,
-        111.95,
-        111.19,
-        112.2,
-        114.27,
-        117.34,
-        114.41,
-        103.74,
-        112.84,
-        113.68,
-        114.82,
-        117.04,
-        116.78,
-        117.62,
-        117.32,
-        116.54,
-        119.7,
-        114.94,
-        114.12,
-        111.97,
-        104.34,
-        109.82
+        107.3,
+        108.1,
+        109.19,
+        111.29,
+        111.05,
+        111.85,
+        111.56,
+        110.82,
+        113.83,
+        109.3,
+        108.52,
+        106.48,
+        99.22,
+        104.43,
+        110.07,
+        108.64,
+        104.62,
+        106.45,
+        109.36
       ],
-      "srta_minus_tmdx_pts": -17.4
+      "srta_minus_tmdx_pts": -22.8
     },
     "source": "Yahoo Finance chart API (query1.finance.yahoo.com/v8/finance/chart)"
   },
   "health": {
-    "checked_at": "2026-12-14T10:35:20+00:00",
-    "ok": true,
-    "issues": [],
+    "checked_at": "2026-12-21T01:56:08+00:00",
+    "ok": false,
+    "issues": [
+      "OPTN weekly transplants: latest complete week ended 2026-12-02 (19 days ago, limit 14). OPTN's dashboard returned identical data on 2026-12-14 and 2026-12-21, so OPTN has not published newer weeks.",
+      "OPTN weekly waitlist additions: latest complete week ended 2026-12-02 (19 days ago, limit 14).",
+      "OPTN weekly regions: latest complete week ended 2026-12-02 (19 days ago, limit 14)."
+    ],
     "notices": [],
     "thresholds": {
       "_note": "Fetcher health thresholds. A breach shows a warning banner on the page and a 'Data issue:' line at the top of summary/latest.md. The page keeps showing the last good data.",
@@ -283,8 +287,8 @@
   },
   "optn": {
     "status": "ok",
-    "data_as_of": "2026-12-14",
-    "raw_file": "2026-12-14_optn_metrics_tx_weekly_deceased_all.csv, 2026-12-14_optn_metrics_tx_weekly_deceased_heart.csv, 2026-12-14_optn_metrics_tx_weekly_deceased_kidney.csv, 2026-12-14_optn_metrics_tx_weekly_deceased_liver.csv, 2026-12-14_optn_metrics_tx_weekly_deceased_lung.csv",
+    "data_as_of": "2026-12-21",
+    "raw_file": "2026-12-21_optn_metrics_tx_weekly_deceased_all.csv, 2026-12-21_optn_metrics_tx_weekly_deceased_heart.csv, 2026-12-21_optn_metrics_tx_weekly_deceased_kidney.csv, 2026-12-21_optn_metrics_tx_weekly_deceased_liver.csv, 2026-12-21_optn_metrics_tx_weekly_deceased_lung.csv",
     "new_data_this_week": true,
     "organs": {
       "hll": {
@@ -472,40 +476,40 @@
   "donors": {
     "metrics": {
       "latest_week": {
-        "week_start": "2026-11-19",
-        "week_end": "2026-11-25",
-        "iso_week": 47,
-        "count": 312,
-        "prior_year_count": 309,
-        "yoy_pct": 1.0
+        "week_start": "2026-11-26",
+        "week_end": "2026-12-02",
+        "iso_week": 48,
+        "count": 274,
+        "prior_year_count": 258,
+        "yoy_pct": 6.2
       },
       "trailing_4wk": {
         "weeks": [
-          "2026-W44",
           "2026-W45",
           "2026-W46",
-          "2026-W47"
+          "2026-W47",
+          "2026-W48"
         ],
-        "total": 1233,
-        "prior_year_total": 1261,
-        "yoy_pct": -2.2
+        "total": 1198,
+        "prior_year_total": 1233,
+        "yoy_pct": -2.8
       },
       "ytd": {
-        "through_iso_week": 47,
+        "through_iso_week": 48,
         "year": 2026,
-        "total": 14994,
-        "prior_year_total": 15035,
-        "yoy_pct": -0.3,
-        "weeks_covered": 47,
-        "prior_weeks_covered": 47
+        "total": 15268,
+        "prior_year_total": 15293,
+        "yoy_pct": -0.2,
+        "weeks_covered": 48,
+        "prior_weeks_covered": 48
       }
     },
     "discard": {
       "year": 2026,
-      "through": "November 30",
-      "discard_rate_pct": 20.53,
-      "prior_year_discard_rate_pct": 19.73,
-      "change_pts": 0.8
+      "through": "December 07",
+      "discard_rate_pct": 20.54,
+      "prior_year_discard_rate_pct": 19.66,
+      "change_pts": 0.88
     }
   },
   "signals": {
@@ -577,17 +581,17 @@
     },
     "distance": {
       "heart": {
-        "value": -0.3,
+        "value": 0.0,
         "unit": "pts",
         "label": "flat"
       },
       "liver": {
-        "value": -1.9,
+        "value": -1.6,
         "unit": "pts",
         "label": "shorter"
       },
       "lung": {
-        "value": -3.6,
+        "value": -3.9,
         "unit": "pts",
         "label": "shorter"
       },
@@ -598,18 +602,18 @@
       }
     },
     "dcd_share": {
-      "value": 4.6,
+      "value": 4.8,
       "unit": "pts",
-      "current": 53.8,
+      "current": 54.0,
       "label": "rising",
-      "basis": "2026 YTD (Jan 1\u2013Oct 31) vs 2025 full year"
+      "basis": "2026 YTD (Jan 1\u2013Nov 30) vs 2025 full year"
     },
     "discard_rate": {
-      "value": 0.8,
+      "value": 0.88,
       "unit": "pts",
-      "current": 20.53,
+      "current": 20.54,
       "label": "rising",
-      "basis": "YTD through November 30 vs same period last year"
+      "basis": "YTD through December 07 vs same period last year"
     }
   },
   "waitlist": {
@@ -795,45 +799,45 @@
     }
   },
   "cdc_overdose": {
-    "period_end": "2026-06",
-    "predicted": 65724,
-    "reported": 64433,
-    "predicted_yoy_pct": -11.3,
-    "reported_yoy_pct": -12.8,
-    "dataset_updated": "2026-11-10"
+    "period_end": "2026-07",
+    "predicted": 65693,
+    "reported": 64229,
+    "predicted_yoy_pct": -10.3,
+    "reported_yoy_pct": -12.0,
+    "dataset_updated": "2026-12-16"
   },
   "sec": null,
   "donor_mix_and_distance": {
-    "current_label": "2026 YTD (Jan 1\u2013Oct 31)",
+    "current_label": "2026 YTD (Jan 1\u2013Nov 30)",
     "prior_label": "2025 full year",
-    "period_end": "2026-10-31",
-    "snapshot_downloaded": "2026-11-25",
+    "period_end": "2026-11-30",
+    "snapshot_downloaded": "2026-12-21",
     "comparison_note": "Mix comparison: shares of the current year to date vs. the prior full year. OPTN national reports are annual-only, so this is not a same-period volume comparison.",
     "dcd_share_donors": {
-      "current": 53.8,
+      "current": 54.0,
       "prior": 49.2,
-      "change_pts": 4.6
+      "change_pts": 4.8
     },
     "dcd_share_by_organ": {
       "heart": {
-        "current": 26.9,
+        "current": 26.8,
         "prior": 22.9,
-        "change_pts": 4.0
+        "change_pts": 3.9
       },
       "liver": {
-        "current": 47.0,
+        "current": 47.2,
         "prior": 39.3,
-        "change_pts": 7.7
+        "change_pts": 7.9
       },
       "lung": {
-        "current": 23.2,
+        "current": 23.8,
         "prior": 18.8,
-        "change_pts": 4.4
+        "change_pts": 5.0
       },
       "kidney": {
-        "current": 49.3,
+        "current": 49.5,
         "prior": 46.3,
-        "change_pts": 3.0
+        "change_pts": 3.2
       }
     },
     "long_bands": [
@@ -842,19 +846,19 @@
     ],
     "long_share_by_organ": {
       "heart": {
-        "current": 57.2,
+        "current": 57.5,
         "prior": 57.5,
-        "change_pts": -0.3
+        "change_pts": 0.0
       },
       "liver": {
-        "current": 27.7,
+        "current": 28.0,
         "prior": 29.6,
-        "change_pts": -1.9
+        "change_pts": -1.6
       },
       "lung": {
-        "current": 67.6,
+        "current": 67.3,
         "prior": 71.2,
-        "change_pts": -3.6
+        "change_pts": -3.9
       },
       "kidney": {
         "current": 18.7,
@@ -864,26 +868,26 @@
     },
     "est_avg_nm": {
       "heart": {
-        "current": 318.2,
+        "current": 319.1,
         "prior": 322.4,
-        "change_pct": -1.3
+        "change_pct": -1.0
       },
       "liver": {
-        "current": 193.8,
+        "current": 194.8,
         "prior": 200.8,
-        "change_pct": -3.5
+        "change_pct": -3.0
       },
       "lung": {
-        "current": 429.1,
+        "current": 425.3,
         "prior": 461.2,
-        "change_pct": -7.0
+        "change_pct": -7.8
       }
     },
     "current_year": 2026,
     "prior_year": 2025
   },
   "regions": {
-    "data_as_of": "2026-12-14",
+    "data_as_of": "2026-12-21",
     "regions": {
       "1": {
         "latest_week": {
@@ -1232,17 +1236,17 @@
   },
   "location": {
     "status": "ok",
-    "period_end": "2026-10-31",
+    "period_end": "2026-11-30",
     "yoy_available": false,
-    "yoy_note": "True YoY appears once a snapshot through 2025-10-31 exists; snapshots are saved monthly from 2026-08-31."
+    "yoy_note": "True YoY appears once a snapshot through 2025-11-30 exists; snapshots are saved monthly from 2026-08-31."
   },
   "news": {
-    "new_items_7d": 19,
+    "new_items_7d": 11,
     "by_category": {
-      "strata": 5,
-      "volumes": 10,
-      "opo_regulation": 3,
-      "competitors": 3,
+      "strata": 1,
+      "volumes": 7,
+      "opo_regulation": 1,
+      "competitors": 2,
       "tech_logistics": 0,
       "analyst": 0,
       "opinion": 0
@@ -1258,61 +1262,61 @@
     },
     "top_headlines": [
       {
-        "headline": "Strata Critical Medical Withholds 28,490 Wunsch Shares for Tax",
+        "headline": "51,353-share RSU grant to Strata Critical (SRTA) executive Scott Wunsch",
         "source": "StockTitan",
-        "date": "2026-12-10",
-        "url": "https://www.stocktitan.net/sec-filings/SRTA/form-4-strata-critical-medical-inc-insider-trading-activity-ddd2a0713701.html",
-        "google_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS3h6YzhiMTR3ZnFTOHM0dTFhMGZsWklkRi1uZVI4QVZtSjl3RVlXYnFRUlFETmYwZnhSb0p6Y3I5MkxhX1F1SVBVaFliX1dJNUljLVVJMkdHYkg4VVhYUjVlUlpqYUthMlFyS1ZIc2ZNUmU2Y2MtMEhpeFJHUmZ3RnROeDlZQklRbXRpb2YxQTUyT2VhTG1MZnJRWGdBSVNyeXZqZkYwWTdBNGxDRXR4UjFrMElTZTNCVVdCTnpB?oc=5",
+        "date": "2026-12-16",
+        "url": "https://www.stocktitan.net/sec-filings/SRTA/form-4-strata-critical-medical-inc-insider-trading-activity-226f43cb0f9f.html",
+        "google_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVmZydWlvLVlTcHhGU21PSUNZMkIzOGxNV3Y2QkNYSnBqanoxNl9aRDlIMnZGT0JlaGNhVXQweXhnSHE0ZHJfQ1VNbWR3M3JGWGd5N1ZXQmFXMnJ5b0R5Z3FDb01TUTRSMXZVYzJMOVNONi12Z2NzemE5TENnZDZyeTZvR0lCdXRyQXg2dlNqRlg4OFV1a1hjLXVsdmZGeXliZ0F6cUViZkYxQ29fV2FBcXdNbGZQUVVsWkNPNEFB?oc=5",
         "tags": [
           "strata"
         ]
       },
       {
-        "headline": "Strata Critical Medical Withholds 4,845 Cohen Shares for Tax",
-        "source": "StockTitan",
-        "date": "2026-12-10",
-        "url": "https://www.stocktitan.net/sec-filings/SRTA/form-4-strata-critical-medical-inc-insider-trading-activity-4f0768d41720.html",
-        "google_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaGxZZlhGRTkxbnRXNUZwVUVKMmluVHlPcjJyV2oydG9UNVpoZS1MU1RJZVJLcVlIYTdLWkNqTm1qeDV5bVV2VkZ0VlExd3MwZ1FWZXRMVlkwQzBBZllsTGRBNkpwLVNMSXJWZ0lZX3o0Uzl0TXp1V2MxLTR4OVJ0S0tQNjRwc3RxeTNnXzJ5dTBHZUloejNOS0VUaHRZLVJ0NDZETUh0MnVDQmROSUFEcEpKT09hMWx2clJDdlJR?oc=5",
+        "headline": "Iowa Donor Network says it won t expand despite federal OPO decertification push",
+        "source": "KGAN",
+        "date": "2026-12-18",
+        "url": "https://cbs2iowa.com/news/local/iowa-donor-network-says-it-wont-expand-despite-federal-opo-decertification-push",
+        "google_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZnBkT0xOUVlTQnAtN0xIRjQ2TEhrYlZJcFdRQ21tbC1oNjB2amgyUzRKXzZITUxQaXdlTFFfTFJ4UFhWVXNqcFdjV1ppMHhhaUxqbFZrV05YcFM0TEwyWVF3NFEtaWU0emRjS0QzazdVa0JLTmRpMjBOZ1BlUll5dU9fT2hHWlBEaTFtaVpsdWZYSEM3bzlwWXlXZzk1amRCekJIQjVKMTE3U1h1LXpLZg?oc=5",
         "tags": [
-          "strata"
+          "opo_regulation"
         ]
       },
       {
-        "headline": "Strata Critical Medical Withholds 1,424 Verdetto Shares for Tax",
-        "source": "StockTitan",
-        "date": "2026-12-10",
-        "url": "https://www.stocktitan.net/sec-filings/SRTA/form-4-strata-critical-medical-inc-insider-trading-activity-ec8828a7070d.html",
-        "google_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNck1xMkJ0bWhzNnhkTDdWZkt0UDYtRGVpaXhTTXFEZUJUM1B5aHBKR2lnYXRXd1FnN0FGQjNBcWNsSHBTTm9lQ2ZzR2VsRGg2ZzR0WWR5ZkxXaThTc0ExMWhWNjkyTnhVeHZkTXptLU1OLWgwM0czSjlDc1RucndDWm9lbzlUeFdDV1lCV1BXNkIyaURBbnZ6RFdkUUVVTGtqdmYxR3dNcFEtZU9pNExiNTF2X0xxcVNqa2NONEVn?oc=5",
+        "headline": "The Trump administration moves to replace underperforming organ procurement organizations",
+        "source": "NPR",
+        "date": "2026-12-15",
+        "url": "https://www.npr.org/2026/12/15/nx-s1-6070647/the-trump-administration-moves-to-replace-underperforming-organ-procurement-organizations",
+        "google_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQlcwWjZ0aWJ6eWJxY3d1WUFoYkZqOGlTdmVNUXNsNEc4M0M0XzVrV1ZRRFpXbEtCRGw0b05JUHFPWl9xZ0w4Qm1kZGpGZzd4dGZ3THhqUnVGOFFlZ1htaDNZMUhaM19pb25KdnNHTHNBOGNDOGhYdEY1bGxPZ2xRTUdRREl3OHZaVlp5djVxNG90UUlrRW5xUDVZc0pJMmRCRjBDbU9tODRhbnRZV3pUUkYtblhFbVBZaUlib3AyMHoyY1I1SHVBWnZlZXdsZDQ?oc=5",
         "tags": [
-          "strata"
+          "volumes"
         ]
       }
     ],
     "none_text": null,
-    "fetched_at": "2026-12-14T10:32:46+00:00"
+    "fetched_at": "2026-12-21T01:53:42+00:00"
   },
-  "issue_line": null,
+  "issue_line": "Data issue: OPTN weekly transplants: latest complete week ended 2026-12-02 (19 days ago, limit 14). OPTN's dashboard returned identical data on 2026-12-14 and 2026-12-21, so OPTN has not published newer weeks. OPTN weekly waitlist additions: latest complete week ended 2026-12-02 (19 days ago, limit 14). OPTN weekly regions: latest complete week ended 2026-12-02 (19 days ago, limit 14).",
   "bullets": [
-    "Flying demand: est. organ-miles roughly flat (\u22120.8%) YTD: volume +3.8%, but est. avg distance \u22124.5% (lung \u22127.0%, liver \u22123.5%, heart \u22121.3%).",
+    "Flying demand: est. organ-miles roughly flat (\u22121.1%) YTD: volume +3.4%, but est. avg distance \u22124.3% (lung \u22127.8%, liver \u22123.0%, heart \u22121.0%).",
     "Volumes: Heart + liver + lung (Strata's core flying organs) fell 5.0% over the last 4 weeks vs. last year; by organ, heart, liver, lung and kidney fell 11.9%, 3.1%, 2.8% and 8.5%.",
     "Quarter: Q3 heart+liver+lung \u25b2 5.2% YoY; \u25bc 5.8% vs Q2 (typical Q2\u2192Q3: \u25bc 4.2%); Q4 to date \u25bc 1.9% YoY.",
-    "Donors: Deceased donors recovered fell 2.2% over the last 4 weeks vs. last year, and 20.5% of recovered organs have been discarded so far this year (19.7% a year earlier). DCD donors are 53.8% of deceased donors so far this year, up from 49.2% in 2025.",
+    "Donors: Deceased donors recovered fell 2.8% over the last 4 weeks vs. last year, and 20.5% of recovered organs have been discarded so far this year (19.7% a year earlier). DCD donors are 54.0% of deceased donors so far this year, up from 49.2% in 2025.",
     "Waitlist: Heart+liver+lung waitlist additions rose (+2.3%) over the last 4 weeks vs. last year; by organ, heart and liver were roughly flat (0.0%, +1.2%); lung rose 9.8%; kidney fell 3.2%.",
     "Regions: biggest moves over the last 4 weeks vs. last year: New England (Region 1) \u25bc 38.8%, Central Plains (Region 8) \u25bc 26.0%, South Central (Region 4) \u25bc 15.7%."
   ],
   "this_week": [
-    "Flying demand: est. organ-miles roughly flat (\u22120.8%) YTD: volume +3.8%, but est. avg distance \u22124.5% (lung \u22127.0%, liver \u22123.5%, heart \u22121.3%).",
+    "Flying demand: est. organ-miles roughly flat (\u22121.1%) YTD: volume +3.4%, but est. avg distance \u22124.3% (lung \u22127.8%, liver \u22123.0%, heart \u22121.0%).",
     "Volumes: Heart + liver + lung (Strata's core flying organs) fell 5.0% over the last 4 weeks vs. last year; by organ, heart, liver, lung and kidney fell 11.9%, 3.1%, 2.8% and 8.5%.",
     "Quarter: Q3 heart+liver+lung \u25b2 5.2% YoY; \u25bc 5.8% vs Q2 (typical Q2\u2192Q3: \u25bc 4.2%); Q4 to date \u25bc 1.9% YoY.",
-    "Donors: Deceased donors recovered fell 2.2% over the last 4 weeks vs. last year, and 20.5% of recovered organs have been discarded so far this year (19.7% a year earlier). DCD donors are 53.8% of deceased donors so far this year, up from 49.2% in 2025.",
+    "Donors: Deceased donors recovered fell 2.8% over the last 4 weeks vs. last year, and 20.5% of recovered organs have been discarded so far this year (19.7% a year earlier). DCD donors are 54.0% of deceased donors so far this year, up from 49.2% in 2025.",
     "Waitlist: Heart+liver+lung waitlist additions rose (+2.3%) over the last 4 weeks vs. last year; by organ, heart and liver were roughly flat (0.0%, +1.2%); lung rose 9.8%; kidney fell 3.2%.",
     "Regions: biggest moves over the last 4 weeks vs. last year: New England (Region 1) \u25bc 38.8%, Central Plains (Region 8) \u25bc 26.0%, South Central (Region 4) \u25bc 15.7%."
   ],
   "this_week_items": [
     {
       "label": "Flying demand",
-      "text": "est. organ-miles roughly flat (\u22120.8%) YTD: volume +3.8%, but est. avg distance \u22124.5% (lung \u22127.0%, liver \u22123.5%, heart \u22121.3%).",
-      "through": "Oct 31, 2026",
+      "text": "est. organ-miles roughly flat (\u22121.1%) YTD: volume +3.4%, but est. avg distance \u22124.3% (lung \u22127.8%, liver \u22123.0%, heart \u22121.0%).",
+      "through": "Nov 30, 2026",
       "page": true
     },
     {
@@ -1329,8 +1333,8 @@
     },
     {
       "label": "Donors",
-      "text": "Deceased donors recovered fell 2.2% over the last 4 weeks vs. last year, and 20.5% of recovered organs have been discarded so far this year (19.7% a year earlier). DCD donors are 53.8% of deceased donors so far this year, up from 49.2% in 2025.",
-      "through": "Nov 25, 2026",
+      "text": "Deceased donors recovered fell 2.8% over the last 4 weeks vs. last year, and 20.5% of recovered organs have been discarded so far this year (19.7% a year earlier). DCD donors are 54.0% of deceased donors so far this year, up from 49.2% in 2025.",
+      "through": "Dec 2, 2026",
       "page": true
     },
     {
@@ -1589,57 +1593,57 @@
     "note": "Calendar quarters (Jan 1\u2013Mar 31 etc.). OPTN weeks don't line up with quarter ends, so a week that straddles a boundary is split by days (its count spread evenly over its 7 days). Typical seasonal change = average of the same quarter-over-quarter change in the prior 3 years. Recent weeks may be revised up as centers finish reporting."
   },
   "flying_demand": {
-    "period_end": "2026-10-31",
+    "period_end": "2026-11-30",
     "current_year": 2026,
     "prior_year": 2025,
-    "weeks": "OPTN weeks 1\u201343",
+    "weeks": "OPTN weeks 1\u201347",
     "volume": {
-      "current": 16932,
-      "prior": 16311,
-      "change_pct": 3.8
+      "current": 18460,
+      "prior": 17854,
+      "change_pct": 3.4
     },
     "distance": {
-      "current": 262.9,
+      "current": 263.3,
       "prior": 275.2,
-      "change_pct": -4.5,
+      "change_pct": -4.3,
       "basis": "2026 YTD vs full-year 2025"
     },
-    "organ_miles_change_pct": -0.8,
+    "organ_miles_change_pct": -1.1,
     "direction": "roughly flat",
     "distance_by_organ": {
       "heart": {
-        "current": 318.2,
+        "current": 319.1,
         "prior": 322.4,
-        "change_pct": -1.3
+        "change_pct": -1.0
       },
       "liver": {
-        "current": 193.8,
+        "current": 194.8,
         "prior": 200.8,
-        "change_pct": -3.5
+        "change_pct": -3.0
       },
       "lung": {
-        "current": 429.1,
+        "current": 425.3,
         "prior": 461.2,
-        "change_pct": -7.0
+        "change_pct": -7.8
       }
     },
     "note": "Est. organ-miles = transplants x estimated average distance. Distance is an estimate from OPTN distance bands (band midpoints), and compares the current year to date with the full prior year because OPTN's distance reports are annual; volume compares the same weeks."
   },
   "core_label": "Heart + liver + lung (Strata's core flying organs)",
-  "news_line": "19 new news items this week \u2014 Strata 5, Transplant volumes / donation 10, OPO & regulation 3, Competitors & industry 3.",
+  "news_line": "11 new news items this week \u2014 Strata 1, Transplant volumes / donation 7, OPO & regulation 1, Competitors & industry 2.",
   "markdown_lines": [
-    "*SRTA Transplant Tracker \u2014 week of Dec 14, 2026* \u00b7 SRTA $4.80 (\u25bc 0.8% 1-wk) \u00b7 TMDX $90.25 (\u25bc 8.3% 1-wk)",
-    "\u2022 *Flying demand:* est. organ-miles roughly flat (\u22120.8%) YTD: volume +3.8%, but est. avg distance \u22124.5% (lung \u22127.0%, liver \u22123.5%, heart \u22121.3%). (data through Oct 31, 2026)",
+    "\u26a0\ufe0f Data issue: OPTN weekly transplants: latest complete week ended 2026-12-02 (19 days ago, limit 14). OPTN's dashboard returned identical data on 2026-12-14 and 2026-12-21, so OPTN has not published newer weeks. OPTN weekly waitlist additions: latest complete week ended 2026-12-02 (19 days ago, limit 14). OPTN weekly regions: latest complete week ended 2026-12-02 (19 days ago, limit 14).",
+    "*SRTA Transplant Tracker \u2014 week of Dec 21, 2026* \u00b7 SRTA $4.62 (\u25bc 3.7% 1-wk) \u00b7 TMDX $94.51 (\u25b2 4.7% 1-wk)",
+    "\u2022 *Flying demand:* est. organ-miles roughly flat (\u22121.1%) YTD: volume +3.4%, but est. avg distance \u22124.3% (lung \u22127.8%, liver \u22123.0%, heart \u22121.0%). (data through Nov 30, 2026)",
     "\u2022 *Volumes:* Heart + liver + lung (Strata's core flying organs) fell 5.0% over the last 4 weeks vs. last year; by organ, heart, liver, lung and kidney fell 11.9%, 3.1%, 2.8% and 8.5%. (data through Dec 2, 2026)",
     "\u2022 *Quarter:* Q3 heart+liver+lung \u25b2 5.2% YoY; \u25bc 5.8% vs Q2 (typical Q2\u2192Q3: \u25bc 4.2%); Q4 to date \u25bc 1.9% YoY. (data through Sep 30, 2026)",
-    "\u2022 *Donors:* Deceased donors recovered fell 2.2% over the last 4 weeks vs. last year, and 20.5% of recovered organs have been discarded so far this year (19.7% a year earlier). DCD donors are 53.8% of deceased donors so far this year, up from 49.2% in 2025. (data through Nov 25, 2026)",
+    "\u2022 *Donors:* Deceased donors recovered fell 2.8% over the last 4 weeks vs. last year, and 20.5% of recovered organs have been discarded so far this year (19.7% a year earlier). DCD donors are 54.0% of deceased donors so far this year, up from 49.2% in 2025. (data through Dec 2, 2026)",
     "\u2022 *Waitlist:* Heart+liver+lung waitlist additions rose (+2.3%) over the last 4 weeks vs. last year; by organ, heart and liver were roughly flat (0.0%, +1.2%); lung rose 9.8%; kidney fell 3.2%. (data through Dec 2, 2026)",
     "\u2022 *Regions:* biggest moves over the last 4 weeks vs. last year: New England (Region 1) \u25bc 38.8%, Central Plains (Region 8) \u25bc 26.0%, South Central (Region 4) \u25bc 15.7%. (data through Dec 2, 2026)",
     "\u2022 *Signals:* Volumes down for heart+liver+lung, heart, liver, lung and kidney \u00b7 Long trips (251+ NM) flat for heart and kidney; shorter for liver and lung \u00b7 DCD share rising \u00b7 Discard rate rising.",
     "*Top headlines:*",
-    "  \u2013 <https://www.stocktitan.net/sec-filings/SRTA/form-4-strata-critical-medical-inc-insider-trading-activity-ddd2a0713701.html|Strata Critical Medical Withholds 28,490 Wunsch Shares for Tax> (StockTitan, Dec 10, 2026)",
-    "  \u2013 <https://www.stocktitan.net/sec-filings/SRTA/form-4-strata-critical-medical-inc-insider-trading-activity-4f0768d41720.html|Strata Critical Medical Withholds 4,845 Cohen Shares for Tax> (StockTitan, Dec 10, 2026)",
-    "  \u2013 <https://www.stocktitan.net/sec-filings/SRTA/form-4-strata-critical-medical-inc-insider-trading-activity-ec8828a7070d.html|Strata Critical Medical Withholds 1,424 Verdetto Shares for Tax> (StockTitan, Dec 10, 2026)",
+    "  \u2013 <https://www.stocktitan.net/sec-filings/SRTA/form-4-strata-critical-medical-inc-insider-trading-activity-226f43cb0f9f.html|51,353-share RSU grant to Strata Critical (SRTA) executive Scott Wunsch> (StockTitan, Dec 16, 2026)",
+    "  \u2013 <https://cbs2iowa.com/news/local/iowa-donor-network-says-it-wont-expand-despite-federal-opo-decertification-push|Iowa Donor Network says it won t expand despite federal OPO decertification push> (KGAN, Dec 18, 2026)",
     "Dashboard: https://emmania1.github.io/srta-transplant-tracker/"
   ]
 }

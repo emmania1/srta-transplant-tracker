@@ -2,12 +2,12 @@
   "title": "Deceased-donor transplants by donor-to-center distance band",
   "source": "OPTN national data reports (hrsa.unos.org/data/view-data-reports/national-data), fetched monthly by scripts/fetch_optn_national.py",
   "tag": "Live",
-  "ingested_at": "2026-12-14T10:35:20+00:00",
-  "period_end": "2026-10-31",
-  "data_as_of": "2026-11-23",
+  "ingested_at": "2026-12-21T01:56:08+00:00",
+  "period_end": "2026-11-30",
+  "data_as_of": "2026-12-17",
   "current_year": 2026,
   "prior_year": 2025,
-  "current_label": "2026 YTD (Jan 1\u2013Oct 31)",
+  "current_label": "2026 YTD (Jan 1\u2013Nov 30)",
   "prior_label": "2025 full year",
   "comparison_note": "Mix comparison: shares of the current year to date vs. the prior full year. OPTN national reports are annual-only, so this is not a same-period volume comparison.",
   "years": [
@@ -183,23 +183,23 @@
       },
       "2026": {
         "bands": {
-          "0\u2013150": 940,
-          "151\u2013200": 345,
-          "201\u2013250": 343,
-          "251\u2013500": 1598,
-          "500+": 574
+          "0\u2013150": 1007,
+          "151\u2013200": 375,
+          "201\u2013250": 375,
+          "251\u2013500": 1755,
+          "500+": 622
         },
-        "total": 3800,
+        "total": 4134,
         "unknown": 0,
         "shares_pct": {
-          "0\u2013150": 24.7,
+          "0\u2013150": 24.4,
           "151\u2013200": 9.1,
-          "201\u2013250": 9.0,
-          "251\u2013500": 42.1,
-          "500+": 15.1
+          "201\u2013250": 9.1,
+          "251\u2013500": 42.5,
+          "500+": 15.0
         },
-        "long_share_pct": 57.2,
-        "est_avg_nm": 318.2,
+        "long_share_pct": 57.5,
+        "est_avg_nm": 319.1,
         "bands_cover_total": true
       }
     },
@@ -353,23 +353,23 @@
       },
       "2026": {
         "bands": {
-          "0\u2013150": 5910,
-          "151\u2013200": 807,
-          "201\u2013250": 715,
-          "251\u2013500": 2299,
-          "500+": 549
+          "0\u2013150": 6417,
+          "151\u2013200": 886,
+          "201\u2013250": 783,
+          "251\u2013500": 2533,
+          "500+": 607
         },
-        "total": 10280,
+        "total": 11226,
         "unknown": 0,
         "shares_pct": {
-          "0\u2013150": 57.5,
+          "0\u2013150": 57.2,
           "151\u2013200": 7.9,
           "201\u2013250": 7.0,
-          "251\u2013500": 22.4,
-          "500+": 5.3
+          "251\u2013500": 22.6,
+          "500+": 5.4
         },
-        "long_share_pct": 27.7,
-        "est_avg_nm": 193.8,
+        "long_share_pct": 28.0,
+        "est_avg_nm": 194.8,
         "bands_cover_total": true
       }
     },
@@ -523,23 +523,23 @@
       },
       "2026": {
         "bands": {
-          "0\u2013150": 656,
-          "151\u2013200": 164,
-          "201\u2013250": 156,
-          "251\u2013500": 760,
-          "500+": 1281
+          "0\u2013150": 733,
+          "151\u2013200": 179,
+          "201\u2013250": 176,
+          "251\u2013500": 853,
+          "500+": 1382
         },
-        "total": 3017,
+        "total": 3323,
         "unknown": 0,
         "shares_pct": {
-          "0\u2013150": 21.7,
+          "0\u2013150": 22.1,
           "151\u2013200": 5.4,
-          "201\u2013250": 5.2,
-          "251\u2013500": 25.2,
-          "500+": 42.5
+          "201\u2013250": 5.3,
+          "251\u2013500": 25.7,
+          "500+": 41.6
         },
-        "long_share_pct": 67.6,
-        "est_avg_nm": 429.1,
+        "long_share_pct": 67.3,
+        "est_avg_nm": 425.3,
         "bands_cover_total": true
       }
     },
@@ -693,23 +693,23 @@
       },
       "2026": {
         "bands": {
-          "0\u2013150": 9243,
-          "151\u2013200": 2477,
-          "201\u2013250": 2137,
-          "251\u2013500": 1042,
-          "500+": 2155
+          "0\u2013150": 10054,
+          "151\u2013200": 2716,
+          "201\u2013250": 2339,
+          "251\u2013500": 1132,
+          "500+": 2341
         },
-        "total": 17054,
+        "total": 18582,
         "unknown": 0,
         "shares_pct": {
-          "0\u2013150": 54.2,
-          "151\u2013200": 14.5,
-          "201\u2013250": 12.5,
+          "0\u2013150": 54.1,
+          "151\u2013200": 14.6,
+          "201\u2013250": 12.6,
           "251\u2013500": 6.1,
           "500+": 12.6
         },
         "long_share_pct": 18.7,
-        "est_avg_nm": 205.6,
+        "est_avg_nm": 205.5,
         "bands_cover_total": true
       }
     }
@@ -802,29 +802,30 @@
     },
     "2026": {
       "bands": {
-        "0\u2013150": 7506,
-        "151\u2013200": 1316,
-        "201\u2013250": 1214,
-        "251\u2013500": 4657,
-        "500+": 2404
+        "0\u2013150": 8157,
+        "151\u2013200": 1440,
+        "201\u2013250": 1334,
+        "251\u2013500": 5141,
+        "500+": 2611
       },
-      "total": 17097,
-      "est_avg_nm": 262.9
+      "total": 18683,
+      "est_avg_nm": 263.3
     }
   },
   "hll_label": "Heart + liver + lung (Strata's core flying organs)",
-  "raw_file": "2026-11-25_optn_national_centers_heart_years_thru-2026-10-31.csv, 2026-11-25_optn_national_centers_heart_ytd_thru-2026-10-31.csv, 2026-11-25_optn_national_centers_liver_years_thru-2026-10-31.csv, 2026-11-25_optn_national_centers_liver_ytd_thru-2026-10-31.csv, 2026-11-25_optn_national_centers_lung_years_thru-2026-10-31.csv, 2026-11-25_optn_national_centers_lung_ytd_thru-2026-10-31.csv, 2026-11-25_optn_national_donors_dcd_thru-2026-10-31.csv, 2026-11-25_optn_national_tx_dcd_heart_thru-2026-10-31.csv, 2026-11-25_optn_national_tx_dcd_kidney_thru-2026-10-31.csv, 2026-11-25_optn_national_tx_dcd_liver_thru-2026-10-31.csv, 2026-11-25_optn_national_tx_dcd_lung_thru-2026-10-31.csv, 2026-11-25_optn_national_tx_distance_heart_thru-2026-10-31.csv, 2026-11-25_optn_national_tx_distance_kidney_thru-2026-10-31.csv, 2026-11-25_optn_national_tx_distance_liver_thru-2026-10-31.csv, 2026-11-25_optn_national_tx_distance_lung_thru-2026-10-31.csv, 2026-11-25_optn_national_tx_state_all_thru-2026-10-31.csv",
-  "snapshot_downloaded": "2026-11-25",
+  "raw_file": "2026-12-21_optn_national_centers_heart_years_thru-2026-11-30.csv, 2026-12-21_optn_national_centers_heart_ytd_thru-2026-11-30.csv, 2026-12-21_optn_national_centers_liver_years_thru-2026-11-30.csv, 2026-12-21_optn_national_centers_liver_ytd_thru-2026-11-30.csv, 2026-12-21_optn_national_centers_lung_years_thru-2026-11-30.csv, 2026-12-21_optn_national_centers_lung_ytd_thru-2026-11-30.csv, 2026-12-21_optn_national_donors_dcd_thru-2026-11-30.csv, 2026-12-21_optn_national_tx_dcd_heart_thru-2026-11-30.csv, 2026-12-21_optn_national_tx_dcd_kidney_thru-2026-11-30.csv, 2026-12-21_optn_national_tx_dcd_liver_thru-2026-11-30.csv, 2026-12-21_optn_national_tx_dcd_lung_thru-2026-11-30.csv, 2026-12-21_optn_national_tx_distance_heart_thru-2026-11-30.csv, 2026-12-21_optn_national_tx_distance_kidney_thru-2026-11-30.csv, 2026-12-21_optn_national_tx_distance_liver_thru-2026-11-30.csv, 2026-12-21_optn_national_tx_distance_lung_thru-2026-11-30.csv, 2026-12-21_optn_national_tx_state_all_thru-2026-11-30.csv",
+  "snapshot_downloaded": "2026-12-21",
   "parser": "optn_national_data",
   "same_period": {
     "available": false,
-    "needs_snapshot_through": "2025-10-31",
-    "note": "Same-period comparison appears once a snapshot through 2025-10-31 exists (snapshots saved monthly since 2026-08-31)."
+    "needs_snapshot_through": "2025-11-30",
+    "note": "Same-period comparison appears once a snapshot through 2025-11-30 exists (snapshots saved monthly since 2026-08-31)."
   },
   "snapshots_saved": [
     "2026-08-31",
     "2026-09-30",
-    "2026-10-31"
+    "2026-10-31",
+    "2026-11-30"
   ],
   "status": "ok",
   "unrecognised_files": [],

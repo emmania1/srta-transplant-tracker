@@ -1,7 +1,7 @@
 {
   "source": "Google News RSS search (news.google.com/rss/search)",
   "tag": "Live",
-  "fetched_at": "2026-12-14T10:32:46+00:00",
+  "fetched_at": "2026-12-21T01:53:42+00:00",
   "lookback_days": 90,
   "groups": [
     {
@@ -41,6 +41,127 @@
   "errors": [],
   "items": [
     {
+      "headline": "Iowa Donor Network says it won t expand despite federal OPO decertification push",
+      "source": "KGAN",
+      "date": "2026-12-18T23:19:41+00:00",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZnBkT0xOUVlTQnAtN0xIRjQ2TEhrYlZJcFdRQ21tbC1oNjB2amgyUzRKXzZITUxQaXdlTFFfTFJ4UFhWVXNqcFdjV1ppMHhhaUxqbFZrV05YcFM0TEwyWVF3NFEtaWU0emRjS0QzazdVa0JLTmRpMjBOZ1BlUll5dU9fT2hHWlBEaTFtaVpsdWZYSEM3bzlwWXlXZzk1amRCekJIQjVKMTE3U1h1LXpLZg?oc=5",
+      "tags": [
+        "opo_regulation"
+      ],
+      "first_seen": "2026-12-21T01:53:42+00:00",
+      "publisher_url": "https://cbs2iowa.com/news/local/iowa-donor-network-says-it-wont-expand-despite-federal-opo-decertification-push"
+    },
+    {
+      "headline": "TransMedics Group Inc. Advanced Charts | TMDX",
+      "source": "Barron's",
+      "date": "2026-12-18T20:44:17+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQms5M1VXQ3RKMTQwdjlhVUcyT0FoMU5tTXFodGUzLTVzWUxMWVlWV1A5WktmMHlCWTBKZGhUNm95RDg4dVYyTkZEVW1TLTExYjJYcVNPdFQ3Skk0SDBESEtLalllUjVsWUd4VU4zQnByUlZWSy1wSUJKNUlFenlOcGJ0ckdmcEE?oc=5",
+      "tags": [
+        "competitors"
+      ],
+      "first_seen": "2026-12-21T01:53:42+00:00",
+      "publisher_url": "https://www.barrons.com/market-data/stocks/tmdx/interactive-chart?countrycode=mx"
+    },
+    {
+      "headline": "TransMedics Group Inc. Financials | TMDX",
+      "source": "Barron's",
+      "date": "2026-12-18T20:29:33+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdHp3QzhzcW1zbENJeWNsZ0tqRmVvUTdodDFuMWdyM0dDbVB0Y2xhUWp5VVMxNGcxc2ZKRm5fVE9xcC1hQUE5bGJ5UThhc09Gek1OWVBCN1pmZXo0VTFLbDRMR3dJbjhFMG03cF8zVWttemlKZDIyTFdjNkh2NGQ0dmZGNkxhWHVHSUY2Wg?oc=5",
+      "tags": [
+        "competitors"
+      ],
+      "first_seen": "2026-12-21T01:53:42+00:00",
+      "publisher_url": "https://www.barrons.com/market-data/stocks/tmdx/financials?countrycode=mx&mod=quotes"
+    },
+    {
+      "headline": "51,353-share RSU grant to Strata Critical (SRTA) executive Scott Wunsch",
+      "source": "StockTitan",
+      "date": "2026-12-16T10:26:47+00:00",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVmZydWlvLVlTcHhGU21PSUNZMkIzOGxNV3Y2QkNYSnBqanoxNl9aRDlIMnZGT0JlaGNhVXQweXhnSHE0ZHJfQ1VNbWR3M3JGWGd5N1ZXQmFXMnJ5b0R5Z3FDb01TUTRSMXZVYzJMOVNONi12Z2NzemE5TENnZDZyeTZvR0lCdXRyQXg2dlNqRlg4OFV1a1hjLXVsdmZGeXliZ0F6cUViZkYxQ29fV2FBcXdNbGZQUVVsWkNPNEFB?oc=5",
+      "tags": [
+        "strata"
+      ],
+      "first_seen": "2026-12-21T01:53:42+00:00",
+      "publisher_url": "https://www.stocktitan.net/sec-filings/SRTA/form-4-strata-critical-medical-inc-insider-trading-activity-226f43cb0f9f.html"
+    },
+    {
+      "headline": "The Trump administration moves to replace underperforming organ procurement organizations",
+      "source": "NPR",
+      "date": "2026-12-15T22:09:20+00:00",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQlcwWjZ0aWJ6eWJxY3d1WUFoYkZqOGlTdmVNUXNsNEc4M0M0XzVrV1ZRRFpXbEtCRGw0b05JUHFPWl9xZ0w4Qm1kZGpGZzd4dGZ3THhqUnVGOFFlZ1htaDNZMUhaM19pb25KdnNHTHNBOGNDOGhYdEY1bGxPZ2xRTUdRREl3OHZaVlp5djVxNG90UUlrRW5xUDVZc0pJMmRCRjBDbU9tODRhbnRZV3pUUkYtblhFbVBZaUlib3AyMHoyY1I1SHVBWnZlZXdsZDQ?oc=5",
+      "tags": [
+        "volumes"
+      ],
+      "first_seen": "2026-12-21T01:53:42+00:00",
+      "publisher_url": "https://www.npr.org/2026/12/15/nx-s1-6070647/the-trump-administration-moves-to-replace-underperforming-organ-procurement-organizations"
+    },
+    {
+      "headline": "Richmond-based UNOS mourns death of CEO",
+      "source": "WRIC ABC 8News",
+      "date": "2026-12-15T20:07:59+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR2QwUElobjFXRFhlVGxrVDlCLVB2OC1mdmI2b1A1ZFo2Nk5MUzFGcWN2V0tMaDNDR1ZmeVBoTHktXzhta0U0eU1zMXdPQjJSZGRPZFRYTC16VzViblc5RDBGSDVrbmp1MUh0SWJlOVpqajV1MHZldFJ2QXVoSDFUcGtsc9IBiAFBVV95cUxPZ0cwMFg5MWpWRkUwRG9xSjRSb21XZHZMNzR4ZEVrcGQ0VHQtNFEzaGNrRk1QcFBrUlJjN2dLaFVJVUpUaVhSS0pkWVpnaS1DNGtiNV9ydndZZDRBM04tRlZ1cmVvaEhrbWhOZXJKeThuamRpRE5jci1hUG5YaXY1TWVZRTZic0RW?oc=5",
+      "tags": [
+        "volumes"
+      ],
+      "first_seen": "2026-12-21T01:53:42+00:00",
+      "publisher_url": "https://www.wric.com/news/local-news/richmond/unos-ceo-mark-johnson-obituary/"
+    },
+    {
+      "headline": "UNOS Board appoints Dale Smith as interim CEO",
+      "source": "UNOS | United Network for Organ Sharing",
+      "date": "2026-12-15T17:51:17+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQkNmcXltR3IwaGJUaWxYckFUa01NY1o2R2JTOVpTRWR6dUxKVGJoMjQ2cnRmQXZmY1lFb2NkYklFMkdVNi1PNFhfRjFqdERwOTRpQ3BweXB3UTdLR1lWM1hxYS1OSXFsa1I5TE1zNThTOW9jM2J3OGE3NjJSTFM5eGNFWFdyVHhNNmxobUtZNV9tUQ?oc=5",
+      "tags": [
+        "volumes"
+      ],
+      "first_seen": "2026-12-21T01:53:42+00:00",
+      "publisher_url": "https://unos.org/media-resources/releases/unos-board-appoints-dale-smith-as-interim-ceo/"
+    },
+    {
+      "headline": "Trump Administration Moves to Decertify 10 Organ Procurement Organizations",
+      "source": "Law Commentary",
+      "date": "2026-12-14T23:29:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWU9zVXQ4eWg4ZlZZX0hERENBRmF0dkh4aXhybUVaWGFkY3k4UGFxUW5mS2VaaHM3S2NXa19pYWNLbG1oLWFLaTBhcjFoY3l6MHg2Y1lCOHZxcDNaN1Q3YnI5YnBMQWZ6VGhWUXFhOGpyd1RYZ1d4SVVfbXhnY19wRWhzZEtNNnRNWmpZZkhLMEV0RnBOcHZr?oc=5",
+      "tags": [
+        "volumes"
+      ],
+      "first_seen": "2026-12-21T01:53:42+00:00",
+      "publisher_url": "https://www.lawcommentary.com/articles/trump-organ-procurement-organizations-decertification"
+    },
+    {
+      "headline": "Organ procurement group OneLegacy to be shut down",
+      "source": "Los Angeles Times",
+      "date": "2026-12-14T23:19:12+00:00",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcEg3LUFqd0d6TnNtakllMzlaTHVReEJjcU51cFRVUnFKZmJkUkFmUWkzU0t0bmE2YllhUTdpdmxHa0xOaHgxSGJ0T3ZMYnk4UGpZYXFJRzh6bHMyYWJqYW9KVWVZSmwxMlJNSkN0YnJTS1hqaXd3aUtHU1dwaUtDellKRWdNLUFFMmhlUzk4TVVmOWZxTVhubk1Gc1RRcXUt?oc=5",
+      "tags": [
+        "volumes"
+      ],
+      "first_seen": "2026-12-21T01:53:42+00:00",
+      "publisher_url": "https://www.latimes.com/business/story/2026-12-14/organ-procurement-group-onelegacy-to-be-shut-down"
+    },
+    {
+      "headline": "UNOS mourns the death of CEO Mark Johnson",
+      "source": "UNOS | United Network for Organ Sharing",
+      "date": "2026-12-14T21:17:27+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNkF6cFZwNU5hTl9HTENhbGEwUktQLXJ2UjJLR3pNTlhvVEVYYVNRbEVySnhoQU50QkZQX3IzQ0EtRVNPRzdBNnlMOEUxSndZN2Ntb0xhcHhQbHFmX3RJb19HaElELXpSY2V6M1pWb0VoLVRSRXVFMTdqcnZuLTBjMWV3bUJPODVja0ZfTQ?oc=5",
+      "tags": [
+        "volumes"
+      ],
+      "first_seen": "2026-12-21T01:53:42+00:00",
+      "publisher_url": "https://unos.org/media-resources/releases/unos-mourns-the-death-of-ceo-mark-johnson/"
+    },
+    {
+      "headline": "Trump administration plans to decertify 10 organ procurement organizations that didn't meet performance standards",
+      "source": "Fierce Healthcare",
+      "date": "2026-12-14T15:20:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOME10MEtRTUJFeVlYeFpENzBmZHl2UUNVb2F4bWFKd3ZBRTcxdG1wRHBmWDZHckVQYnhXaVBic2dwb0hmaDF3TWR4T3RGaTNtcmtqWnY3ODZOTFFOWDFtcnpiQVZSX25kWDlsUTJ0ZzJ0ZUdkM0lBbDZzRW1VcjhON1Q5LVhRZzJwU2hrMVdUMXY4OEpDOTdaRUp5Si1pTDRIbHZPREprT20zZnVoSzVJbWxSY3VLbXE1aEt5YXFvTGNObGJJ?oc=5",
+      "tags": [
+        "volumes"
+      ],
+      "first_seen": "2026-12-21T01:53:42+00:00",
+      "publisher_url": "https://www.fiercehealthcare.com/regulatory/trump-administration-plans-decertify-10-organ-procurement-organizations-didnt-meet"
+    },
+    {
       "headline": "Liver transplants can give patients second chance at life: UPMC Surgeon",
       "source": "WHP Harrisburg",
       "date": "2026-12-13T22:50:16+00:00",
@@ -75,16 +196,6 @@
       "publisher_url": "https://www.medicaldaily.com/cms-decertify-organ-procurement-organizations-482379"
     },
     {
-      "headline": "TransMedics Group Inc (8T8.DE) Recent Insider Transactions - Yahoo Finance",
-      "source": "Yahoo! Finance Canada",
-      "date": "2026-12-12T03:26:36+00:00",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJTWNfMjJ1YTgtampwNDBzTF9XWkNPeHVVdDJMaUNyM3JtdUpZRnpheG1rLXR4VjVyZi1XQzVZb0ZhVFoxRl95Z25EVnQxclNhSERaMzZieHkwaVF3d3ZiWjlyUnhMRFlzY05peWFNT0g?oc=5",
-      "tags": [
-        "competitors"
-      ],
-      "first_seen": "2026-12-14T10:32:46+00:00"
-    },
-    {
       "headline": "How CMS and HHS came to target organ procurement groups for shutdown",
       "source": "qz.com",
       "date": "2026-12-11T21:04:34+00:00",
@@ -115,8 +226,7 @@
         "volumes"
       ],
       "first_seen": "2026-12-14T10:32:46+00:00",
-      "publisher_url": null,
-      "resolve_error": "HTTP Error 429: Too Many Requests"
+      "publisher_url": "https://www.clarin.com/us-news/which-organ-procurement-organizations-are-closing-one-by-one-the-10-tier-3-groups-facing-federal-decertification_0_usTnyuZk3i.html"
     },
     {
       "headline": "Organ Procurement Organization Lawsuit: What Happens When a Service Area Loses Its Designated Organization",
@@ -126,7 +236,8 @@
       "tags": [
         "opo_regulation"
       ],
-      "first_seen": "2026-12-14T10:32:46+00:00"
+      "first_seen": "2026-12-14T10:32:46+00:00",
+      "publisher_url": "https://kohenavocats.com/en/organ-procurement-organization-lawsuit-medicare-decertification/"
     },
     {
       "headline": "Organ Procurement Organizations Face Major U.S. Overhaul as 14 Groups Rank in Lowest Tier",
@@ -137,7 +248,8 @@
         "opo_regulation",
         "volumes"
       ],
-      "first_seen": "2026-12-14T10:32:46+00:00"
+      "first_seen": "2026-12-14T10:32:46+00:00",
+      "publisher_url": "https://aktualita.co/en/us/organ-procurement-organization-cms-transplant-reform"
     },
     {
       "headline": "Trump Administration Moves to Close 14 Organ Procurement Groups",
@@ -147,7 +259,8 @@
       "tags": [
         "volumes"
       ],
-      "first_seen": "2026-12-14T10:32:46+00:00"
+      "first_seen": "2026-12-14T10:32:46+00:00",
+      "publisher_url": "https://beritajejaring.co.id/en/trump-closes-organ-procurement-groups"
     },
     {
       "headline": "TransMedics Group, Inc. Common Stock (TMDX) Stock Price and Data",
@@ -157,7 +270,8 @@
       "tags": [
         "competitors"
       ],
-      "first_seen": "2026-12-14T10:32:46+00:00"
+      "first_seen": "2026-12-14T10:32:46+00:00",
+      "publisher_url": "https://www.businessinsider.com/markets/stocks/tmdx-stock"
     },
     {
       "headline": "Strata Critical Medical Withholds 28,490 Wunsch Shares for Tax",
@@ -222,7 +336,8 @@
       "tags": [
         "competitors"
       ],
-      "first_seen": "2026-12-14T10:32:46+00:00"
+      "first_seen": "2026-12-14T10:32:46+00:00",
+      "publisher_url": "https://www.marketscreener.com/news/xvivo-perfusion-has-a-new-public-short-seller-ce7850dbde88f526"
     },
     {
       "headline": "UNOS Tools got a new home this year. That was just the start.",
@@ -335,6 +450,17 @@
       "publisher_url": "https://ca.investing.com/news/stock-market-news/strata-critical-medical-director-andrew-lauck-buys-23849-in-stock-93CH-4988107"
     },
     {
+      "headline": "Strata critical medical co-CEO buys $100,000 in stock By Investing.com",
+      "source": "Investing.com UK",
+      "date": "2026-12-01T13:46:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSTZqTTA1QmRKYkFfVHUtZ0RUN0JvOVlKbkN6WjVEYWdGN1V5aVVSTWVlRVdfdGpyV1pQRjVVZzl4T1g5TnVuU1VPdTBub1hkRGV1TVl3QnNiRXJhYjFzNWdXQnZUd0x5NkxBZEkycmZsdXV3R1k4V1hTZDR4Z1RHNHROZUpVdzk0T3FSRHhJZngxQ1dVLWliTTB6eXNiTzkxYUZVYXRmdkVUVTVxY01YNw?oc=5",
+      "tags": [
+        "strata"
+      ],
+      "first_seen": "2026-12-21T01:53:42+00:00",
+      "publisher_url": "https://uk.investing.com/news/stock-market-news/strata-critical-medical-coceo-buys-100000-in-stock-93CH-5011240"
+    },
+    {
       "headline": "Organ procurement company sues hospital to force donation against a family's wishes",
       "source": "Live Action",
       "date": "2026-11-27T19:00:00+00:00",
@@ -413,6 +539,17 @@
       "publisher_url": "https://www.nationalreview.com/corner/do-organ-procurement-organizations-own-donors-bodies"
     },
     {
+      "headline": "Learn Why The Bull Case For TransMedics Group Stock Could Change Following Product Recalls",
+      "source": "Webull",
+      "date": "2026-11-24T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CU29CZFJLV1VxbDdVZWZhZThHWm1mRzI5ZDlJamxzMmJkeG5qeEtDZUpEWS1CMG5raThyb0FxSUNXUlhhS3VlVDZjdE0zSHR0T0JrNVdYaEE?oc=5",
+      "tags": [
+        "competitors"
+      ],
+      "first_seen": "2026-12-21T01:53:42+00:00",
+      "publisher_url": "https://www.webull.com/news/15979852698313728"
+    },
+    {
       "headline": "North Texas hospital sued for refusing to allow organ transplants from brain-dead woman",
       "source": "CBS News",
       "date": "2026-11-24T02:18:52+00:00",
@@ -469,6 +606,18 @@
       "publisher_url": "https://www.investing.com/news/analyst-ratings/stifel-raises-transmedics-stock-price-target-on-mixed-results-93CH-5041978"
     },
     {
+      "headline": "New Analyst Forecast: $TMDX Given $80 Price Target",
+      "source": "Quiver Quantitative",
+      "date": "2026-11-20T14:21:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVpQMXYyYnRRZ0FQNkxVeXZBTktneHBRZ19TUjNHa0c3ZkNCbENuOThXLXhhbllkYWlkR0tLQkptdDVZVlFpWU9sV1VCQy1NcmdrenRER2o2ODFzclpNVjByUXItV3ROdkRDWlRwSHNjU3dpMkxCN1pBdW5lNnlWMUZKa3JGajgyLW9LbEtlQkphRnM?oc=5",
+      "tags": [
+        "analyst",
+        "competitors"
+      ],
+      "first_seen": "2026-12-21T01:53:42+00:00",
+      "publisher_url": "https://www.quiverquant.com/news/New+Analyst+Forecast%3A+%24TMDX+Given+%2480+Price+Target"
+    },
+    {
       "headline": "Stifel maintains TransMedics Group at Hold, raises price target to $80 from $70",
       "source": "TradingView",
       "date": "2026-11-20T13:32:13+00:00",
@@ -497,6 +646,7 @@
       "date": "2026-11-18T08:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2o4YjZFTDhjdGx4Sy1LeFB5dGJ0SUZjY0JHUzlSZXFXT0pPWlRCcG9lSERQb21IVEt3SkRHLTZ4NU5tUU1ZWVRNOTVfTC0wWjdzeUVhd0hMbWtTMGlKdUtCWEhSX0FsQ1AzMktZN0tuaWdnNWJFS3dMLXNtN1lIaGctZFJ4R0VxcTRvSw?oc=5",
       "tags": [
+        "opo_regulation",
         "volumes"
       ],
       "first_seen": "2026-12-07T18:34:12+00:00",
@@ -942,7 +1092,8 @@
       "tags": [
         "competitors"
       ],
-      "first_seen": "2026-12-14T10:32:46+00:00"
+      "first_seen": "2026-12-14T10:32:46+00:00",
+      "publisher_url": "https://www.tradingview.com/news/tradingview:c2f1fa9c69f85:0-transmedics-group-inc-tmdx-raises-2026-revenue-guidance-to-764m-774m/"
     },
     {
       "headline": "Reasons to Retain TransMedics Stock in Your Portfolio for Now",
@@ -1109,6 +1260,17 @@
       ],
       "first_seen": "2026-12-14T10:32:46+00:00",
       "publisher_url": "https://www.nasdaq.com/articles/strata-critical-medical-inc-reports-q3-2026-financial-results-503-revenue-growth-and"
+    },
+    {
+      "headline": "Strata Critical Medical Q3 revenue beats estimates; announces buyback",
+      "source": "Webull",
+      "date": "2026-11-03T08:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11ZXFPZUtsQTdPX3lsQ2pOQUJuXzM3ZGhiWmxYWWlZZTdSUFRCM0t4ZkNKbDQ1SzBBYXEyYXFFNGlkWWNZMDYzQ1l1UTFVN1Z0RHV1RU11a24?oc=5",
+      "tags": [
+        "strata"
+      ],
+      "first_seen": "2026-12-21T01:53:42+00:00",
+      "publisher_url": "https://www.webull.com/news/15859800346551296"
     },
     {
       "headline": "Earnings To Watch: Strata Critical Medical Inc (SRTA) Q3 2026 -- GF Value Sees 30% Upside",
@@ -1785,39 +1947,6 @@
       ],
       "first_seen": "2026-10-07T19:20:35+00:00",
       "publisher_url": "https://pluang.com/en/news-feed/apakah-direksi-transmedics-group-melanggar-tugas-fidusia"
-    },
-    {
-      "headline": "TransMedics' growth slows, relying more on inte...",
-      "source": "Pluang",
-      "date": "2026-09-18T07:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zRXdMLUxiZldLNmVkc2NMWXVpX01hT0hyTjNSSHVueE9tNFJYSjl3cU91blRjNnBTaTRoYWNXWkdxOVFNcTRBbHVEYVV3dXVaeVRMdnF0Y2E5R3FVNUtYbmlrNUhVWjdTUmZaQWIteVhwMjM3cUY5M25oZmJXS00?oc=5",
-      "tags": [
-        "competitors"
-      ],
-      "first_seen": "2026-10-07T19:16:34+00:00",
-      "publisher_url": "https://pluang.com/en/news-feed/transmedics-tmdx-menunggu-katalisator-2027"
-    },
-    {
-      "headline": "SRTA: Strata Critical Medical Inc Latest Stock Price, Analysis, News and Trading Ideas",
-      "source": "Stocktwits",
-      "date": "2026-09-18T07:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE82NFNIRzFfdUxkeXBmc1g2cEpuY0FydkZSZm1oME5DQ2xCS1dUZm1BbVFzNTVqblYyUlVwUUZMcE1NVDN1UVVYNnBR?oc=5",
-      "tags": [
-        "strata"
-      ],
-      "first_seen": "2026-10-12T02:09:48+00:00",
-      "publisher_url": "https://stocktwits.com/symbol/SRTA"
-    },
-    {
-      "headline": "Work begins on $56 million buildout for TransMedics in Somerville",
-      "source": "The Business Journals",
-      "date": "2026-09-16T07:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWDhRdEtoUzFJbzI5N0I1cGdMbElBVWNhdGQ2V2VWemF5aGEtcVB2cHNORnFZeVloUlU0eFZucVNuR01ublNuUTMtUEFyZWowWlpWb3duc3hMeUtSSHJhWjlSZGZlU3lCSkgyS2tRWTA3b1pjX3BSU1BacDUxNjdhRVN2ZU9JaUdJeHdCTzY1cVhOUHdudTgwYTlydkR6V3BLUlNVRnhkbTI?oc=5",
-      "tags": [
-        "competitors"
-      ],
-      "first_seen": "2026-10-07T19:16:34+00:00",
-      "publisher_url": "https://www.bizjournals.com/boston/news/2026/09/16/life-sciences-tower-work-begins-with-56-million-b.html"
     }
   ]
 }

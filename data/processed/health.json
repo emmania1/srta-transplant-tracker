@@ -1,7 +1,11 @@
 {
-  "checked_at": "2026-12-14T10:35:20+00:00",
-  "ok": true,
-  "issues": [],
+  "checked_at": "2026-12-21T01:56:08+00:00",
+  "ok": false,
+  "issues": [
+    "OPTN weekly transplants: latest complete week ended 2026-12-02 (19 days ago, limit 14). OPTN's dashboard returned identical data on 2026-12-14 and 2026-12-21, so OPTN has not published newer weeks.",
+    "OPTN weekly waitlist additions: latest complete week ended 2026-12-02 (19 days ago, limit 14).",
+    "OPTN weekly regions: latest complete week ended 2026-12-02 (19 days ago, limit 14)."
+  ],
   "notices": [],
   "thresholds": {
     "_note": "Fetcher health thresholds. A breach shows a warning banner on the page and a 'Data issue:' line at the top of summary/latest.md. The page keeps showing the last good data.",

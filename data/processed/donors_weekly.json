@@ -2,7 +2,7 @@
   "title": "Weekly deceased donors recovered + YTD all-organs discard rate",
   "source": "OPTN metrics dashboard, Transplant Details > Download Data (insights.unos.org/OPTN-metrics), fetched by scripts/fetch_optn.py",
   "tag": "Live",
-  "ingested_at": "2026-12-14T10:35:20+00:00",
+  "ingested_at": "2026-12-21T01:56:08+00:00",
   "donors": [
     {
       "yr": 2023,
@@ -1424,63 +1424,70 @@
       "week_start": "2026-11-19",
       "week_end": "2026-11-25",
       "count": 312
+    },
+    {
+      "yr": 2026,
+      "week": 48,
+      "week_start": "2026-11-26",
+      "week_end": "2026-12-02",
+      "count": 274
     }
   ],
   "excluded_incomplete_weeks": [
-    "2026-W48"
+    "2026-W49"
   ],
-  "raw_file": "2026-12-14_optn_metrics_don_weekly_deceased.csv",
-  "data_as_of": "2026-12-14",
+  "raw_file": "2026-12-21_optn_metrics_don_weekly_deceased.csv",
+  "data_as_of": "2026-12-21",
   "parser": "optn_metrics_don_weekly",
   "donor_type": "Deceased Donors",
   "region": "National",
   "ytd_table": [
     {
       "yr": 2021,
-      "ytd_deceased_donors": 12743,
-      "ytd_pct_chg": 10.73,
-      "discard_rate_pct": 17.52,
-      "utilization_rate_pct": 39.45
+      "ytd_deceased_donors": 12999,
+      "ytd_pct_chg": 10.41,
+      "discard_rate_pct": 17.54,
+      "utilization_rate_pct": 39.44
     },
     {
       "yr": 2022,
-      "ytd_deceased_donors": 13530,
-      "ytd_pct_chg": 6.18,
-      "discard_rate_pct": 18.85,
-      "utilization_rate_pct": 38.51
+      "ytd_deceased_donors": 13833,
+      "ytd_pct_chg": 6.42,
+      "discard_rate_pct": 18.86,
+      "utilization_rate_pct": 38.47
     },
     {
       "yr": 2023,
-      "ytd_deceased_donors": 14847,
-      "ytd_pct_chg": 9.73,
+      "ytd_deceased_donors": 15160,
+      "ytd_pct_chg": 9.59,
       "discard_rate_pct": 19.23,
-      "utilization_rate_pct": 38.34
+      "utilization_rate_pct": 38.33
     },
     {
       "yr": 2024,
-      "ytd_deceased_donors": 15591,
+      "ytd_deceased_donors": 15919,
       "ytd_pct_chg": 5.01,
-      "discard_rate_pct": 20.77,
-      "utilization_rate_pct": 38.02
+      "discard_rate_pct": 20.75,
+      "utilization_rate_pct": 38.03
     },
     {
       "yr": 2025,
-      "ytd_deceased_donors": 15212,
-      "ytd_pct_chg": -2.43,
-      "discard_rate_pct": 19.73,
-      "utilization_rate_pct": 39.82
+      "ytd_deceased_donors": 15507,
+      "ytd_pct_chg": -2.59,
+      "discard_rate_pct": 19.66,
+      "utilization_rate_pct": 39.89
     },
     {
       "yr": 2026,
-      "ytd_deceased_donors": 15184,
-      "ytd_pct_chg": -0.18,
-      "discard_rate_pct": 20.53,
-      "utilization_rate_pct": 39.67
+      "ytd_deceased_donors": 15312,
+      "ytd_pct_chg": -1.26,
+      "discard_rate_pct": 20.54,
+      "utilization_rate_pct": 39.46
     }
   ],
-  "ytd_through": "November 30",
-  "ytd_table_file": "2026-12-14_optn_metrics_don_table_deceased.csv",
-  "ytd_table_as_of": "2026-12-14",
+  "ytd_through": "December 07",
+  "ytd_table_file": "2026-12-21_optn_metrics_don_table_deceased.csv",
+  "ytd_table_as_of": "2026-12-21",
   "discard_rate_definition": "OPTN metrics dashboard 'All Organs Discard Rate' for deceased donors recovered year to date",
   "status": "ok",
   "unrecognised_files": [],
